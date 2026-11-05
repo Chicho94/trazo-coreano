@@ -1,0 +1,131 @@
+{
+  "id": "c-026",
+  "type": "conversation",
+  "title": "Cultura: el transporte público en Corea",
+  "titleKr": "한국의 대중교통",
+  "level": "beginner",
+  "prerequisites": [
+    "c-025"
+  ],
+  "source": "King Sejong 2 · 문화 2",
+  "bookPage": 74,
+  "explanation": "Corea tiene un sistema de transporte público muy desarrollado. Los medios más populares son el autobús y el taxi; en las ciudades también se usa mucho el metro, y el metro de Seúl conecta con ciudades vecinas. Para las largas distancias se usan aviones o el KTX, el tren de alta velocidad.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Libro",
+        "kr": "한국은 대중교통이 잘 발달되어 있습니다. 대중교통을 이용하여 어디든지 편리하게 이동할 수 있습니다.",
+        "es": "Corea tiene un sistema de transporte público bien desarrollado. Puedes ir fácilmente a cualquier parte usando el transporte público."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "버스와 택시는 가장 일반적인 대중교통 수단입니다.",
+        "es": "Los medios más populares son el autobús y el taxi."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "도시에서는 지하철도 많이 이용합니다. 특히 서울의 지하철은 근처 도시까지 연결되어 있어 편리합니다.",
+        "es": "En algunas ciudades suele usarse también el metro. Las líneas de metro en Seúl son especialmente convenientes: conectan Seúl con otras ciudades vecinas."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "그리고 먼 거리를 이동할 때는 비행기나 KTX(고속철도)를 탑니다.",
+        "es": "Para largas distancias, la gente puede usar aviones o el KTX (tren de alta velocidad)."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "대중교통",
+      "es": "transporte público"
+    },
+    {
+      "kr": "수단",
+      "es": "medio / medio de transporte"
+    },
+    {
+      "kr": "이용하다",
+      "es": "usar / utilizar"
+    },
+    {
+      "kr": "이동하다",
+      "es": "desplazarse / moverse"
+    },
+    {
+      "kr": "편리하다",
+      "es": "ser conveniente / práctico"
+    },
+    {
+      "kr": "비행기",
+      "es": "avión"
+    },
+    {
+      "kr": "고속철도",
+      "es": "tren de alta velocidad"
+    },
+    {
+      "kr": "연결되어 있다",
+      "es": "estar conectado"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "multiple-choice",
+      "prompt": "Según la 문화 2, ¿cuáles son los medios de transporte más populares en Corea?",
+      "answer": "버스와 택시",
+      "options": [
+        "버스와 택시",
+        "지하철과 버스",
+        "택시와 비행기",
+        "KTX와 지하철"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué se usa para los trayectos largos según el texto?",
+      "answer": "비행기나 KTX",
+      "options": [
+        "비행기나 KTX",
+        "버스나 택시",
+        "지하철",
+        "자전거"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "phrase-card",
+      "prompt": "Di: «Puedes moverte fácilmente a cualquier parte usando el transporte público».",
+      "answer": "대중교통을 이용하여 어디든지 편리하게 이동할 수 있습니다."
+    },
+    {
+      "id": "ex-4",
+      "kind": "dialogue-completion",
+      "prompt": "특히 서울의 지하철은 근처 도시까지 ___ 있어 편리합니다.",
+      "answer": "연결되어"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «대중교통이 잘 발달되어 있습니다»?",
+      "answer": "El transporte público está muy desarrollado.",
+      "options": [
+        "El transporte público está muy desarrollado.",
+        "El transporte público es caro.",
+        "El transporte público es antiguo.",
+        "El transporte público es rápido pero caro."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-023",
+      "note": "교통 — medios de transporte"
+    },
+    {
+      "ref": "c-027",
+      "note": "외모 — describir personas"
+    }
+  ]
+}

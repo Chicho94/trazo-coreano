@@ -1,0 +1,165 @@
+{
+  "id": "g-037",
+  "type": "grammar",
+  "title": "Concesión: A/V–지만 («pero»)",
+  "titleKr": "–지만",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-036"
+  ],
+  "source": "Grammar in Use · Beginner U4-03",
+  "bookPage": 125,
+  "audioTrack": 75,
+  "explanation": "–지만 se añade a la raíz de verbos y adjetivos cuando la información de la segunda cláusula es opuesta o contraria a la primera; equivale a «pero» en español. En pasado se añade a la forma –았/었–: 먹다 → 먹었지만. Ambas cláusulas llevan su propia conjugación: 한국말은 어렵지만 재미있어요 (el coreano es difícil pero divertido).",
+  "structure": [
+    {
+      "kr": "A/V–지만",
+      "es": "«pero»",
+      "glue": "–지만",
+      "result": "사다 → 사지만 (compro pero)"
+    },
+    {
+      "kr": "V–았/었지만",
+      "es": "«pero» en pasado",
+      "glue": "–았/었지만",
+      "result": "만나다 → 만났지만 (quedé pero)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "한국말은 어렵지만 재미있어요.",
+      "es": "El coreano es difícil pero divertido."
+    },
+    {
+      "kr": "형은 크지만 동생은 작아요.",
+      "es": "Mi hermano mayor es grande, pero mi hermano menor es pequeño."
+    },
+    {
+      "kr": "하영 씨는 많이 먹지만 날씬해요.",
+      "es": "Hayoung come mucho, pero está delgada."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "오늘 날씨가 어때요?",
+        "es": "¿Qué tal el tiempo hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "바람이 불지만 춥지는 않아요.",
+        "es": "Hace viento, pero no hace frío."
+      },
+      {
+        "speaker": "A",
+        "kr": "요코 씨, 아파트가 어때요?",
+        "es": "Yoko, ¿qué tal tu apartamento?"
+      },
+      {
+        "speaker": "B",
+        "kr": "작지만 깨끗해요.",
+        "es": "Es pequeño pero limpio."
+      },
+      {
+        "speaker": "A",
+        "kr": "덴 씨가 한국말을 잘해요?",
+        "es": "¿Dane habla bien coreano?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 외국 사람이지만 한국말을 잘해요.",
+        "es": "Sí, es extranjero, pero habla bien coreano."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "재미있다",
+      "es": "ser divertido",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "날씬하다",
+      "es": "ser delgado/a",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "불다",
+      "es": "soplar (el viento)",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "깨끗하다",
+      "es": "ser limpio",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "외국 사람",
+      "es": "extranjero",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U4-04",
+      "note": "–(으)ㄴ/는데 ① también expresa contraste, con matiz explicativo"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–지만 equivale en español a…",
+      "options": [
+        "pero",
+        "y",
+        "o",
+        "porque"
+      ],
+      "answer": "pero",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma correcta de 먹다 + pasado + –지만?",
+      "options": [
+        "먹었지만",
+        "먹지만",
+        "먹는데",
+        "먹고"
+      ],
+      "answer": "먹었지만",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 요코 씨, 아파트가 어때요? — 작___ 깨끗해요.",
+      "answer": "작지만 깨끗해요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «El coreano es difícil pero divertido.»",
+      "answer": "한국말은 어렵지만 재미있어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Es extranjero, pero habla bien coreano»…",
+      "options": [
+        "외국 사람이지만 한국말을 잘해요.",
+        "외국 사람이고 한국말을 잘해요.",
+        "외국 사람이거나 한국말을 잘해요.",
+        "외국 사람인데 한국말을 잘해요."
+      ],
+      "answer": "외국 사람이지만 한국말을 잘해요.",
+      "id": "ex-5"
+    }
+  ]
+}

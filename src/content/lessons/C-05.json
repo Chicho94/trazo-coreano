@@ -1,0 +1,151 @@
+{
+  "id": "c-005",
+  "type": "conversation",
+  "title": "Ubicación: ¿dónde está?",
+  "titleKr": "위치",
+  "level": "beginner",
+  "prerequisites": [
+    "g-002"
+  ],
+  "source": "King Sejong 1 · U3",
+  "bookPage": 56,
+  "explanation": "Para localizar cosas: N이/가 + 있어요/없어요 (hay / no hay), y las posiciones 위 (encima), 아래/밑 (debajo), 안 (dentro), 옆 (al lado), 뒤 (detrás). La pregunta es «N이/가 어디에 있어요?».",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "마크",
+        "kr": "가방이 어디에 있어요?",
+        "es": "¿Dónde está la mochila?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "책상 밑에 있어요.",
+        "es": "Está debajo del escritorio."
+      },
+      {
+        "speaker": "마크",
+        "kr": "책이 책상 위에 있어요?",
+        "es": "¿El libro está encima del escritorio?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "아니요, 책상 위에 없어요. 가방 안에 있어요.",
+        "es": "No, no está encima. Está dentro de la mochila."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "어디",
+      "es": "dónde"
+    },
+    {
+      "kr": "책상",
+      "es": "escritorio"
+    },
+    {
+      "kr": "의자",
+      "es": "silla"
+    },
+    {
+      "kr": "침대",
+      "es": "cama"
+    },
+    {
+      "kr": "가방",
+      "es": "bolso / mochila"
+    },
+    {
+      "kr": "책",
+      "es": "libro"
+    },
+    {
+      "kr": "위",
+      "es": "encima"
+    },
+    {
+      "kr": "아래",
+      "es": "debajo"
+    },
+    {
+      "kr": "안",
+      "es": "dentro"
+    },
+    {
+      "kr": "옆",
+      "es": "al lado"
+    },
+    {
+      "kr": "있어요",
+      "es": "hay / está"
+    },
+    {
+      "kr": "없어요",
+      "es": "no hay / no está"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—가방이 어디에 있어요? —___ (Está dentro del escritorio.)",
+      "answer": "책상 안에 있어요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U3: ¿dónde está la 책?",
+      "answer": "가방 안",
+      "options": [
+        "가방 안",
+        "책상 위",
+        "책상 밑",
+        "방 뒤"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «책상 위에 없어요»?",
+      "answer": "No está encima del escritorio.",
+      "options": [
+        "No está encima del escritorio.",
+        "Está encima del escritorio.",
+        "Está debajo del escritorio.",
+        "No hay escritorio."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pregunta dónde está la silla.",
+      "answer": "의자가 어디에 있어요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "Escoge la posición correcta: 펜이 책상 ___ 있어요 (el bolígrafo está AL LADO del escritorio).",
+      "answer": "옆에",
+      "options": [
+        "옆에",
+        "안에",
+        "위에",
+        "밑에"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-002",
+      "note": "있다 — hay / está"
+    },
+    {
+      "ref": "g-020",
+      "note": "에 — lugar"
+    },
+    {
+      "ref": "g-012",
+      "note": "없다 — no hay"
+    }
+  ]
+}

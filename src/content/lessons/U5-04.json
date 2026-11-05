@@ -1,0 +1,176 @@
+{
+  "id": "g-042",
+  "type": "grammar",
+  "title": "Secuencia de acciones: V–아/어서",
+  "titleKr": "–아/어서",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-041"
+  ],
+  "source": "Grammar in Use · Beginner U5-04",
+  "bookPage": 139,
+  "audioTrack": 85,
+  "explanation": "–아/어서 es un conector que indica que la acción de la segunda cláusula ocurre después de la primera; ambas están tan relacionadas que la segunda no ocurre sin la primera. Equivale a «y» o «para» en español. Formación: raíz en ㅏ/ㅗ → –아서 (가다 → 가서); otras vocales → –어서 (씻다 → 씻어서); 하다 → 해서. A menudo puede omitirse 서 (–아/어), pero no con 가다, 오다 ni 서다. El tiempo solo se expresa en el segundo verbo (어제 친구를 만나서 영화를 봤어요), y ambos verbos comparten sujeto.",
+  "structure": [
+    {
+      "kr": "V(ㅏ/ㅗ)–아서",
+      "es": "raíz en ㅏ/ㅗ",
+      "glue": "–아서",
+      "result": "가다 → 가서"
+    },
+    {
+      "kr": "V(otra vocal)–어서",
+      "es": "resto de raíces",
+      "glue": "–어서",
+      "result": "씻다 → 씻어서"
+    },
+    {
+      "kr": "하다 → 해서",
+      "es": "verbo 하다",
+      "glue": "–해서",
+      "result": "결혼하다 → 결혼해서"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "바나나를 까서 먹었어요.",
+      "es": "Pelé un plátano y me lo comí."
+    },
+    {
+      "kr": "네 시간 동안 공원에 앉아서 이야기했어요.",
+      "es": "Estamos sentadas en el parque cuatro horas y estuvimos hablando."
+    },
+    {
+      "kr": "여자 친구에게 목걸이를 사서 주었어요.",
+      "es": "Le compré un collar a mi novia y se lo di."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "왜 사과를 깎지 않고 먹어요?",
+        "es": "¿Por qué comes la manzana sin pelarla?"
+      },
+      {
+        "speaker": "B",
+        "kr": "사과를 깎아서 먹으면 맛이 없어요.",
+        "es": "Si la pela y te la comes, no sabe igual."
+      },
+      {
+        "speaker": "A",
+        "kr": "오늘 학교에 지하철로 왔어요?",
+        "es": "¿Viniste hoy a la escuela en metro?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 그런데 한 시간 동안 서서 와서 다리가 아파요.",
+        "es": "Sí, pero estuve de pie una hora hasta llegar y me duelen las piernas."
+      },
+      {
+        "speaker": "A",
+        "kr": "왜 아르바이트를 해요?",
+        "es": "¿Por qué haces ese trabajo a tiempo parcial?"
+      },
+      {
+        "speaker": "B",
+        "kr": "돈을 벌어서 카메라를 살 거예요.",
+        "es": "Voy a ganar dinero y comprarme una cámara."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "까다",
+      "es": "pelar",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "목걸이",
+      "es": "collar",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "지하철",
+      "es": "metro",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "벌다",
+      "es": "ganar (dinero)",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "서다",
+      "es": "estar de pie",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-03",
+      "note": "–고 나서 enfatiza que la primera acción terminó; –아/어서 une acciones encadenadas"
+    },
+    {
+      "ref": "U4-01",
+      "note": "–고 también conecta acciones en secuencia"
+    }
+  ],
+  "differenceNote": "–고 conecta dos acciones secuenciales NO relacionadas (과일을 씻고 다른 음식을 먹어요: lavé la fruta y luego comí otra cosa), mientras –아/어서 une acciones muy relacionadas (과일을 씻어서 그 과일을 먹어요: lavé la fruta para comérmela). Además, con verbos de ponerse ropa o accesorios (입다, 쓰다, 끼다, 신다…) se usa –고 en lugar de –아/어서: 코트를 입고 공부해요, 사람들이 우산을 쓰고 가요, 아이가 안경을 쓰고 책을 봐요.",
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "가다 + –아/어서 es…",
+      "options": [
+        "가서",
+        "가어서",
+        "가해서",
+        "가니서"
+      ],
+      "answer": "가서",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Con qué verbos NO se puede omitir 서 (dejando solo –아/어)?",
+      "options": [
+        "가다, 오다, 서다",
+        "먹다, 마시다, 자다",
+        "하다, 되다, 보다",
+        "Todos los verbos"
+      ],
+      "answer": "가다, 오다, 서다",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 왜 아르바이트를 해요? — 돈을 벌___ 카메라를 살 거예요.",
+      "answer": "돈을 벌어서 카메라를 살 거예요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Le compré un collar a mi novia y se lo di.»",
+      "answer": "여자 친구에게 목걸이를 사서 주었어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál frase es correcta?",
+      "options": [
+        "어제 친구를 만나서 영화를 봤어요.",
+        "어제 친구를 만났어서 영화를 봤어요.",
+        "어제 친구를 만나고 영화를 봤어요.",
+        "어제 친구를 만나서 친구는 영화를 봤어요."
+      ],
+      "answer": "어제 친구를 만나서 영화를 봤어요.",
+      "id": "ex-5"
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "id": "g-053",
+  "type": "grammar",
+  "title": "Obligación: A/V–아/어야 되다/하다",
+  "titleKr": "–아/어야 되다/하다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-052"
+  ],
+  "source": "Grammar in Use · Beginner U7-03",
+  "bookPage": 171,
+  "audioTrack": 107,
+  "explanation": "–아/어야 되다/하다 expresa obligación o necesidad de hacer algo, o la necesidad de cierta condición: equivale a «deber / tener que». Formación: raíz en ㅏ/ㅗ → –아야 되다 (앉다 → 앉아야); otras vocales → –어야 되다 (기다리다 → 기다려야); verbos en 하다 → 해야 되다 (공부하다 → 공부해야). Pasado: –아/어야 했어요/됐어요. Las dos negaciones: –지 않아도 되다 (no es necesario) y –(으)면 안 되다 (prohibición).",
+  "structure": [
+    {
+      "kr": "A/V(ㅏㅗ)–아야 되다",
+      "es": "raíz en ㅏ/ㅗ",
+      "glue": "–아야 되다/하다",
+      "result": "앉다 → 앉아야 돼요"
+    },
+    {
+      "kr": "A/V(otra)–어야 되다",
+      "es": "otras vocales",
+      "glue": "–어야 되다/하다",
+      "result": "기다리다 → 기다려야 돼요"
+    },
+    {
+      "kr": "하다 → 해야 되다",
+      "es": "verbos 하다",
+      "glue": "–해야 되다/하다",
+      "result": "공부하다 → 공부해야 돼요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "내일 시험이 있어요. 그래서 공부해야 돼요.",
+      "es": "Mañana tengo examen. Así que tengo que estudiar."
+    },
+    {
+      "kr": "여자 친구 생일이라서 선물을 사야 돼요.",
+      "es": "Es el cumpleaños de mi novia, así que tengo que comprarle un regalo."
+    },
+    {
+      "kr": "먹기 전에 돈을 내야 해요.",
+      "es": "Tienes que pagar antes de comer."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "주말에 같이 영화 볼까요?",
+        "es": "¿Vemos una película el fin de semana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 어머니 생신이라서 고향에 가야 돼요.",
+        "es": "Lo siento. Es el cumpleaños de mi madre y tengo que ir a mi pueblo."
+      },
+      {
+        "speaker": "A",
+        "kr": "여름에 제주도에 가려고 해요.",
+        "es": "Pienso ir a la isla de Jeju en verano."
+      },
+      {
+        "speaker": "B",
+        "kr": "비행기 표를 예약했어요? 사람이 많아서 미리 예약해야 돼요.",
+        "es": "¿Reservaste el billete de avión? Hay mucha gente, así que tienes que reservar con antelación."
+      },
+      {
+        "speaker": "A",
+        "kr": "어제 왜 파티에 안 오셨어요?",
+        "es": "¿Por qué no viniste a la fiesta ayer?"
+      },
+      {
+        "speaker": "B",
+        "kr": "일이 많아서 회사에서 일해야 됐어요.",
+        "es": "Tenía mucho trabajo y tuve que quedarme en la oficina."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "생신",
+      "es": "cumpleaños (de un mayor)",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "미리",
+      "es": "de antemano / con antelación",
+      "pos": "adverbio",
+      "fromExample": false
+    },
+    {
+      "kr": "예약(하다)",
+      "es": "reserva / reservar",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "제주도",
+      "es": "isla de Jeju",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "표",
+      "es": "billete / entrada",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U7-05",
+      "note": "–(으)면 안 되다 es la negación de prohibición"
+    },
+    {
+      "ref": "U7-06",
+      "note": "–지 않아도 되다 es la negación de «no es necesario»"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "공부하다 + obligación es…",
+      "options": [
+        "공부해야 돼요",
+        "공부아야 돼요",
+        "공부어야 돼요",
+        "공부어야 해요"
+      ],
+      "answer": "공부해야 돼요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Tienes que pagar antes de comer»…",
+      "options": [
+        "먹기 전에 돈을 내야 해요.",
+        "먹기 전에 돈을 내지 않아도 돼요.",
+        "먹기 전에 돈을 낸 지 돼요.",
+        "먹기 전에 돈을 낼 수 없어요."
+      ],
+      "answer": "먹기 전에 돈을 내야 해요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 주말에 같이 영화 볼까요? — 미안해요. 어머니 생신이라서 고향에 가___ .",
+      "answer": "고향에 가야 돼요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Mañana tengo examen, así que tengo que estudiar.»",
+      "answer": "내일 시험이 있어요. 그래서 공부해야 돼요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "El pasado de –아/어야 되다 es…",
+      "options": [
+        "–아/어야 됐어요/했어요",
+        "–았/었어야 돼요",
+        "–아/어야 돌았어요",
+        "no tiene pasado"
+      ],
+      "answer": "–아/어야 됐어요/했어요",
+      "id": "ex-5"
+    }
+  ]
+}

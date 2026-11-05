@@ -1,0 +1,189 @@
+{
+  "id": "g-111",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Irregularidad en ㅎ",
+  "titleKr": "'ㅎ' 불규칙",
+  "bookPage": 339,
+  "audioTrack": 223,
+  "source": "Grammar in Use · Beginner U24-06",
+  "prerequisites": [
+    "g-110"
+  ],
+  "explanation": "Cuando una raíz de adjetivo que termina en ㅎ se añade a una terminación que empieza con vocal, la ㅎ se omite. Con terminaciones que empiezan en vocal distinta de –아/어, la ㅎ simplemente desaparece (하얗다→하얀, 까맣다→까마니까). Con –아/어, la ㅎ desaparece y se añade ㅏ: 까맣다+–아서→까마+ㅏ+서→까매서, 하얗다+–아요→하야+ㅏ+요→하얘요.",
+  "structure": [
+    {
+      "kr": "하얗다 + –(으)ㄴ → 하얀",
+      "glue": "ㅎ se omite",
+      "result": "blanco (modificador)",
+      "es": "blanco (modificador)"
+    },
+    {
+      "kr": "까맣다 + –(으)니까 → 까마니까",
+      "glue": "ㅎ se omite",
+      "result": "como es negro",
+      "es": "como es negro"
+    },
+    {
+      "kr": "까맣다 + –아서 → 까매서",
+      "glue": "ㅎ se omite + ㅏ",
+      "result": "porque es negro",
+      "es": "porque es negro"
+    },
+    {
+      "kr": "하얗다 + –아요 → 하얘요",
+      "glue": "ㅎ se omite + ㅏ",
+      "result": "es blanco",
+      "es": "es blanco"
+    },
+    {
+      "kr": "백설공주는 머리는 까맣고 피부는 하얘요",
+      "glue": "까맣다→까맣고, 하얗다→하얘요",
+      "result": "Blancanieves tiene el pelo negro y la piel blanca",
+      "es": "Blancanieves tiene el pelo negro y la piel blanca"
+    },
+    {
+      "kr": "왕자는 크고 파란 눈으로 공주를 봤어요",
+      "glue": "파랗다 → 파란",
+      "result": "El príncipe miró a la princesa con sus ojos azules",
+      "es": "El príncipe miró a la princesa con sus ojos azules"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "왕비는 백설 공주에게 빨간 사과를 줬어요",
+      "es": "La reina dio a Blancanieves una manzana roja"
+    },
+    {
+      "kr": "가을 하늘이 정말 파래요",
+      "es": "El cielo otoñal es muy azul"
+    },
+    {
+      "kr": "하늘은 파랗고 구름은 하얘서 그림 같아요",
+      "es": "El cielo es azul y las nubes blancas, como un cuadro"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "보세요! 가을 하늘이 정말 파래요.",
+        "es": "¡Mira! El cielo otoñal es muy azul."
+      },
+      {
+        "speaker": "B",
+        "kr": "하늘은 파랗고 구름은 하얘서 그림 같아요.",
+        "es": "El cielo es azul y las nubes blancas, como un cuadro."
+      },
+      {
+        "speaker": "A",
+        "kr": "얼굴이 많이 까매졌네요.",
+        "es": "Te has puesto muy moreno."
+      },
+      {
+        "speaker": "B",
+        "kr": "휴가 때 바다에 갔다 와서 그래요.",
+        "es": "Es porque fui a la playa de vacaciones."
+      },
+      {
+        "speaker": "A",
+        "kr": "파란 티셔츠 입은 남자가 누군지 아세요?",
+        "es": "¿Sabes quién es ese chico de la camiseta azul?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 제 동생이에요. 관심 있어요?",
+        "es": "Sí, es mi hermano pequeño. ¿Te interesa?"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "까맣다",
+      "es": "ser negro",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "하얗다",
+      "es": "ser blanco",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "파랗다",
+      "es": "ser azul",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "노랗다",
+      "es": "ser amarillo",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "빨갛다",
+      "es": "ser rojo",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "그렇다",
+      "es": "ser así",
+      "pos": "adj",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tabla: 까맣다→까만/까매요/까맸어요, 노랗다→노란/노래요/노랬어요, 파랗다→파란/파래요/파랬어요, 빨갛다→빨간/빨개요/빨갰어요, 하얗다→하얀/하얘요/하얬어요, 이렇다→이런/이래요, 그렇다→그런/그래요, 저렇다→저런/저래요, 어떻다→어떤/어때요. Regular (sin cambio): 좋다→좋아요, 많다, 낳다, 넣다. 이렇다/그렇다/저렇다/어떻다 + –아/어 → 이래, 그래, 저래, 어때 (X 날씨가 어떄요? → O 날씨가 어때요?)."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (하얗다 + –아요)",
+      "options": [
+        "하얘요",
+        "하여요",
+        "하야요"
+      ],
+      "answer": "하얘요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (파랗다 + –(으)ㄴ)",
+      "options": [
+        "파란",
+        "파랗은",
+        "파란은"
+      ],
+      "answer": "파란",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 얼굴이 많이 까매___네요 (moreno)",
+      "answer": "졌",
+      "hint": "까매지다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: (노랗다) 노란 리본",
+      "answer": "노란",
+      "hint": "노랗다 + –(으)ㄴ → 노란",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "하늘은 파랗고 구름은 하얘서 그림 같아요",
+      "es": "El cielo es azul y las nubes blancas, como un cuadro",
+      "id": "ex-5",
+      "prompt": "하늘은 파랗고 구름은 하얘서 그림 같아요",
+      "answer": "El cielo es azul y las nubes blancas, como un cuadro"
+    }
+  ]
+}

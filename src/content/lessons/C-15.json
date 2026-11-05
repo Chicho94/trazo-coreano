@@ -1,0 +1,131 @@
+{
+  "id": "c-015",
+  "type": "conversation",
+  "title": "Cultura: los saludos en Corea",
+  "titleKr": "한국인의 인사법",
+  "level": "beginner",
+  "prerequisites": [
+    "g-001"
+  ],
+  "source": "King Sejong 1 · 문화 1",
+  "bookPage": 66,
+  "explanation": "En Corea el saludo por excelencia es la reverencia (절): cuanto más respeto, más profunda. La primera vez se estrecha la mano o se intercambian tarjetas (명함), con compañeros se inclina la cabeza, y con amigos cercanos basta un gesto. En 설날 (Año Nuevo lunar) los jóvenes hacen 세배, la reverencia especial a los mayores.",
+  "vocabulary": [
+    {
+      "kr": "인사",
+      "es": "saludo"
+    },
+    {
+      "kr": "절",
+      "es": "reverencia"
+    },
+    {
+      "kr": "세배",
+      "es": "reverencia de Año Nuevo"
+    },
+    {
+      "kr": "설날",
+      "es": "Año Nuevo lunar"
+    },
+    {
+      "kr": "악수",
+      "es": "apretón de manos"
+    },
+    {
+      "kr": "명함",
+      "es": "tarjeta de visita"
+    },
+    {
+      "kr": "처음",
+      "es": "primera vez"
+    },
+    {
+      "kr": "동료",
+      "es": "compañero de trabajo"
+    },
+    {
+      "kr": "존경",
+      "es": "respeto"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Libro",
+        "kr": "한국에서는 특별한 날에 아랫사람들이 윗사람에게 절을 합니다.",
+        "es": "En Corea, en los días especiales, los jóvenes hacen reverencia a los mayores."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "한국의 설날에는 가족들이 모두 한자리에 모여서 어른들에게 절을 합니다.",
+        "es": "En Seollal, la familia se reúne y hace reverencias a los mayores."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué saludo es típico en Corea?",
+      "answer": "절 (la reverencia)",
+      "options": [
+        "절 (la reverencia)",
+        "dos besos",
+        "apretón de manos siempre",
+        "chocar los cinco"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué se hace en 설날?",
+      "answer": "세배 — reverencia a los mayores",
+      "options": [
+        "세배 — reverencia a los mayores",
+        "intercambio de regalos solo",
+        "se cierran las tiendas",
+        "cena de pavo"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "Al conocer a alguien por primera vez en un contexto de negocios, ¿qué es común?",
+      "answer": "명함을 주고받기",
+      "options": [
+        "명함을 주고받기",
+        "abrazar",
+        "besar la mejilla",
+        "no saludar"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di el saludo de cortesía al llegar a clase.",
+      "answer": "안녕하세요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Con quién se hace una reverencia más profunda?",
+      "answer": "윗사람 (los mayores / superiores)",
+      "options": [
+        "윗사람 (los mayores / superiores)",
+        "amigos cercanos",
+        "niños pequeños",
+        "mascotas"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-001",
+      "note": "이다 — presentarse"
+    },
+    {
+      "ref": "g-006",
+      "note": "–(스)ㅂ니다 — formal"
+    }
+  ]
+}

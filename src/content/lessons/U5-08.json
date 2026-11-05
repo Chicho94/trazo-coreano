@@ -1,0 +1,165 @@
+{
+  "id": "g-046",
+  "type": "grammar",
+  "title": "«En cuanto»: V–자마자",
+  "titleKr": "–자마자",
+  "level": "beginner",
+  "difficulty": "basic",
+  "prerequisites": [
+    "g-045"
+  ],
+  "source": "Grammar in Use · Beginner U5-08",
+  "bookPage": 151,
+  "audioTrack": 93,
+  "explanation": "–자마자 se añade al verbo para indicar que algo ocurre inmediatamente después de que termina un evento o acción: equivale a «en cuanto / justo después de». Los sujetos de ambas cláusulas pueden ser iguales o distintos. El verbo de la primera cláusula no lleva tiempo verbal (✗집에 갔자마자 ✓집에 가자마자); el tiempo se expresa en la segunda cláusula (자마자 잤어요 / 자마자 잘 거예요).",
+  "structure": [
+    {
+      "kr": "V–자마자",
+      "es": "«en cuanto V»",
+      "glue": "–자마자",
+      "result": "먹다 → 먹자마자 (en cuanto como)"
+    },
+    {
+      "kr": "Vst–자마자 + oración conjugada",
+      "es": "primera cláusula sin tiempo",
+      "glue": "–자마자",
+      "result": "집에 가자마자 잤어요 (en cuanto llegué a casa, me dormí)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "너무 피곤해서 집에 오자마자 잤어요.",
+      "es": "Estaba tan cansado que en cuanto llegué a casa me dormí."
+    },
+    {
+      "kr": "불이 나자마자 소방차가 왔어요.",
+      "es": "En cuanto empezó el fuego llegó el camión de bomberos."
+    },
+    {
+      "kr": "수업이 끝나자마자 학생들은 교실을 나갔어요.",
+      "es": "En cuanto terminó la clase, los estudiantes salieron del aula."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "정아 씨와 언제 결혼할 거예요?",
+        "es": "¿Cuándo te casarás con Jeonga?"
+      },
+      {
+        "speaker": "B",
+        "kr": "대학교를 졸업하자마자 결혼할 거예요.",
+        "es": "Nos casaremos en cuanto nos graduemos de la universidad."
+      },
+      {
+        "speaker": "A",
+        "kr": "오늘 왜 기분이 안 좋아요?",
+        "es": "¿Por qué estás de mal humor hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "어제 우산을 샀어요. 그런데 우산을 사자마자 잃어버렸어요.",
+        "es": "Ayer compré un paraguas. Pero en cuanto lo compré, lo perdí."
+      },
+      {
+        "speaker": "A",
+        "kr": "배가 너무 불러요. 누워서 좀 자고 싶어요.",
+        "es": "Tengo la barriga muy llena. Quiero tumbarme y dormir un rato."
+      },
+      {
+        "speaker": "B",
+        "kr": "밥을 먹자마자 누우면 건강에 안 좋아요.",
+        "es": "No es bueno para la salud tumbarse justo después de comer."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "소방차",
+      "es": "camión de bomberos",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "불",
+      "es": "fuego / incendio",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "졸업(하다)",
+      "es": "graduarse",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "잃어버리다",
+      "es": "perder (algo)",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "눕다",
+      "es": "tumbarse",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-03",
+      "note": "–고 나서 también marca «después», sin la inmediatez de –자마자"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–자마자 equivale a…",
+      "options": [
+        "«en cuanto / justo después de»",
+        "«mientras»",
+        "«antes de»",
+        "«hasta que»"
+      ],
+      "answer": "«en cuanto / justo después de»",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "집에 가자마자 잤어요.",
+        "집에 갔자마자 잤어요.",
+        "집에 가고자마자 잤어요.",
+        "집에 가서자마자 잤어요."
+      ],
+      "answer": "집에 가자마자 잤어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 정아 씨와 언제 결혼할 거예요? — 대학교를 졸업___ 결혼할 거예요.",
+      "answer": "대학교를 졸업하자마자 결혼할 거예요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «En cuanto terminó la clase, los estudiantes salieron del aula.»",
+      "answer": "수업이 끝나자마자 학생들은 교실을 나갔어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Con –자마자, el tiempo verbal va…",
+      "options": [
+        "en la segunda cláusula; la primera va en raíz",
+        "en la primera cláusula",
+        "en ambas cláusulas",
+        "en ninguna"
+      ],
+      "answer": "en la segunda cláusula; la primera va en raíz",
+      "id": "ex-5"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "g-025",
+  "type": "grammar",
+  "title": "También: 도",
+  "level": "beginner",
+  "prerequisites": ["g-024"],
+  "source": "Grammar in Use · Beginner U3-11",
+  "titleKr": "N도",
+  "explanation": "도 significa «también/incluso» y se añade tras el sustantivo (sin otra partícula): 친구도 한국 사람이에요 «mi amigo también es coreano». Si el sustantivo llevaría 이/가 o 을/를, esas partículas se OMITEN: 나는 사과를 좋아해요 → 나는 딸기도 좋아해요. Con otras partículas (에, 에서, 에게) la partícula se MANTIENE y 도 va detrás: 미국에도 친구가 있어요, 도서관에서도 공부해요, 동생에게도 선물을 주었어요.",
+  "examples": [
+    { "kr": "무쿨 씨는 인도 사람이에요. 그리고 친구도 인도 사람이에요.", "es": "Mukul es indio, y su amigo también es indio." },
+    { "kr": "나는 사과를 좋아해요. 그리고 딸기도 좋아해요.", "es": "Me gustan las manzanas y también las fresas." },
+    { "kr": "미국에도 친구가 있어요.", "es": "También tengo amigos en EE. UU." }
+  ],
+  "structure": [
+    { "kr": "친구도", "es": "sustantivo solo + 도", "glue": "N + 도 (sin 이/가, 을/를)", "result": "친구도 왔어요" },
+    { "kr": "미국에도", "es": "partícula mantenida", "glue": "N + 에 + 도", "result": "미국에도 친구가 있어요" },
+    { "kr": "도서관에서도", "es": "partícula mantenida", "glue": "N + 에서 + 도", "result": "도서관에서도 공부해요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "무엇을 먹을 거예요?", "es": "¿Qué vas a comer?" },
+      { "speaker": "B", "kr": "비빔밥을 먹을 거예요. 그리고 된장찌개도 먹을 거예요.", "es": "Bibimbap, y también sopa de miso." },
+      { "speaker": "A", "kr": "요즘 무엇을 배워요?", "es": "¿Qué estás aprendiendo estos días?" },
+      { "speaker": "B", "kr": "한국어를 배워요. 그리고 태권도도 배워요.", "es": "Coreano, y también taekwondo." },
+      { "speaker": "A", "kr": "어제 생일 파티에 누가 왔어요?", "es": "¿Quién vino ayer a la fiesta?" },
+      { "speaker": "B", "kr": "마틴 씨가 왔어요. 그리고 요코 씨도 왔어요.", "es": "Vino Martin, y Yoko también." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "인도", "es": "India", "pos": "sustantivo", "fromExample": true },
+    { "kr": "된장찌개", "es": "sopa de miso", "pos": "sustantivo", "fromExample": true },
+    { "kr": "태권도", "es": "taekwondo", "pos": "sustantivo", "fromExample": true },
+    { "kr": "그리고", "es": "y", "pos": "conjunción", "fromExample": true },
+    { "kr": "생일", "es": "cumpleaños", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-01", "note": "이/가 se omiten cuando entra 도." },
+    { "ref": "U3-12", "note": "만 es la contraparte restrictiva: «solo», frente a 도 «también»." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 94,
+  "audioTrack": 52,
+  "items": [
+    { "id": "g025-ex1", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "딸기도 좋아해요.", "options": ["딸기도 좋아해요.", "딸기를도 좋아해요.", "딸기가도 좋아해요.", "딸기의도 좋아해요."] },
+    { "id": "g025-ex2", "kind": "hangul-writing", "prompt": "Escribe «también tengo amigos en Japón» (일본).", "answer": "일본에도 친구가 있어요." },
+    { "id": "g025-ex3", "kind": "multiple-choice", "prompt": "Con partículas como 에/에서/에게, 도 va…", "answer": "después de la partícula (에도)", "options": ["después de la partícula (에도)", "antes de la partícula (도에)", "reemplazando todo", "imposible combinar"] },
+    { "id": "g025-ex4", "kind": "dialogue-completion", "prompt": "B comerá 비빔밥 y también 된장찌개.", "answer": "비빔밥을 먹을 거예요. 그리고 된장찌개도 먹을 거예요." },
+    { "id": "g025-ex5", "kind": "multiple-choice", "prompt": "«동생에게도 선물을 주었어요» significa…", "answer": "También le di un regalo a mi hermano pequeño.", "options": ["También le di un regalo a mi hermano pequeño.", "Le di un regalo solo a mi hermano pequeño.", "Di un regalo a mi hermano mayor.", "Recibí un regalo de mi hermano."] }
+  ],
+  "usageNotes": [
+    "도 equivale a «también» postpuesto en español: 친구도 왔어요 «vino también mi amigo».",
+    "Las partículas de sujeto/objeto desaparecen con 도; las de lugar/destino se quedan."
+  ]
+}

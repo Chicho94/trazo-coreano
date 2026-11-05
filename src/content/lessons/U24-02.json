@@ -1,0 +1,183 @@
+{
+  "id": "g-107",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Irregularidad en ㄹ",
+  "titleKr": "'ㄹ' 불규칙",
+  "bookPage": 329,
+  "audioTrack": 215,
+  "source": "Grammar in Use · Beginner U24-02",
+  "prerequisites": [
+    "g-106"
+  ],
+  "explanation": "Con raíces que terminan en ㄹ, esta consonante se omite sin excepción al añadir terminaciones que empiezan con ㄴ, ㅂ o ㅅ. Sin embargo, cuando la terminación empieza con –으 (como –(으)ㄹ 때, –(으)ㄹ게요, –(으)ㄹ래요?), aunque la ㄹ permanezca como consonante final, se trata como vocal, y por tanto se omite el –으.",
+  "structure": [
+    {
+      "kr": "팔다 + –(으)려고 → 팔려고",
+      "glue": "X 팔으려고",
+      "result": "con intención de vender",
+      "es": "con intención de vender"
+    },
+    {
+      "kr": "만들다 + –(으)세요 → 만드세요",
+      "glue": "X 만들으세요",
+      "result": "por favor haz",
+      "es": "por favor haz"
+    },
+    {
+      "kr": "살다 + –(스)ㅂ니다 → 삽니다",
+      "glue": "X 삽니다",
+      "result": "vivo",
+      "es": "vivo"
+    },
+    {
+      "kr": "알다 + –는 → 아는",
+      "glue": "X 알는",
+      "result": "que conoce",
+      "es": "que conoce"
+    },
+    {
+      "kr": "살다 + –(으)ㄹ 때 → 살 때",
+      "glue": "–(으)ㄹ se une directamente",
+      "result": "al vivir",
+      "es": "al vivir"
+    },
+    {
+      "kr": "만들다 + –(으)ㄹ래요? → 만들래요?",
+      "glue": "–(으)ㄹ se une directamente",
+      "result": "¿quieres hacer?",
+      "es": "¿quieres hacer?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "아이가 혼자서 잘 놉니다",
+      "es": "La niña juega bien sola"
+    },
+    {
+      "kr": "백화점이 몇 시에 여는지 알고 싶어요",
+      "es": "Quiero saber a qué hora abren los grandes almacenes"
+    },
+    {
+      "kr": "지금 만드는 게 뭐예요?",
+      "es": "¿Qué estás haciendo ahora?"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "살을 좀 빼고 싶어요.",
+        "es": "Quiero adelgazar un poco."
+      },
+      {
+        "speaker": "B",
+        "kr": "그러면 케이크나 초콜릿 같은 단 음식을 먹지 마세요.",
+        "es": "En ese caso, deja de comer dulces como la tarta y el chocolate."
+      },
+      {
+        "speaker": "A",
+        "kr": "전자 사전을 어디에서 싸게 파는지 아세요?",
+        "es": "¿Sabes dónde venden barato el diccionario electrónico?"
+      },
+      {
+        "speaker": "B",
+        "kr": "용산에서 전자 제품을 싸게 파니까 가 보세요.",
+        "es": "Ve a Yongsan, allí venden los productos electrónicos baratos."
+      },
+      {
+        "speaker": "A",
+        "kr": "우리 집은 머니까 학교 다니기 힘들어요.",
+        "es": "Nuestra casa está lejos, así que me cuesta ir a la escuela."
+      },
+      {
+        "speaker": "B",
+        "kr": "학교 근처로 이사 오는 게 어때요?",
+        "es": "¿Entonces por qué no te mudas cerca de la escuela?"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "살을 빼다",
+      "es": "adelgazar",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "전자 사전",
+      "es": "diccionario electrónico",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "싸게 파다",
+      "es": "vender barato",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "힘들어요",
+      "es": "ser difícil, duro",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "초콜릿",
+      "es": "chocolate",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tabla: 살다→살아요/삽니다/사세요/삽시다/사니까/사는, 팔다→팔아요/팝니다/파세요/팝시다/파니까/파는, 만들다→만들어요/만듭니다/만드세요/만듭시다/만드니까/만드는, 열다→열어요/엽니다/여세요/엽시다/여니까/여는, 놀다→놀아요/놉니다/노세요/놉시다/노니까/노는, 알다→알아요/압니다/아세요/압시다/아니까/아는, 멀다→멀어요/멉니다/머세요/머니까/먼, 달다→달아요/답니다/다세요/다니까/단. Con –(으)ㄹ (때/게요/래요) la ㄹ permanece y se omite –으: 살 때, 만들래요."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (살다 + –(스)ㅂ니다)",
+      "options": [
+        "삽니다",
+        "살습니다",
+        "살슴니다"
+      ],
+      "answer": "삽니다",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (만들다 + –(으)ㄹ 때)",
+      "options": [
+        "만들 때",
+        "만드을 때",
+        "만들을 때"
+      ],
+      "answer": "만들 때",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 백화점이 몇 시에 여___지 알고 싶어요 (abrir)",
+      "answer": "는",
+      "hint": "열다 + –는 → 여는",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: (알다 + –(스)ㅂ니다) ___니다",
+      "answer": "압",
+      "hint": "알다 → 압니다",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "용산에서 전자 제품을 싸게 파니까 가 보세요",
+      "es": "Ve a Yongsan, allí venden los productos electrónicos baratos",
+      "id": "ex-5",
+      "prompt": "용산에서 전자 제품을 싸게 파니까 가 보세요",
+      "answer": "Ve a Yongsan, allí venden los productos electrónicos baratos"
+    }
+  ]
+}

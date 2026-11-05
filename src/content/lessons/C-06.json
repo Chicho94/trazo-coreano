@@ -1,0 +1,145 @@
+{
+  "id": "c-006",
+  "type": "conversation",
+  "title": "De compras 1: pedir y preguntar precio",
+  "titleKr": "물건 사기 1",
+  "level": "beginner",
+  "prerequisites": [
+    "g-017",
+    "g-003"
+  ],
+  "source": "King Sejong 1 · U4",
+  "bookPage": 68,
+  "explanation": "En la tienda: objeto + 을/를 사요 para decir qué compras, 얼마예요? para preguntar el precio, y «N 주세요» para pedir algo. Los números sinocoreanos se usan con precios: 칠백 원 = 700 won.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "유키",
+        "kr": "무엇을 사요?",
+        "es": "¿Qué compras?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "펜을 사요.",
+        "es": "Compro un bolígrafo."
+      },
+      {
+        "speaker": "민수",
+        "kr": "펜은 얼마예요?",
+        "es": "¿Cuánto cuesta el bolígrafo?"
+      },
+      {
+        "speaker": "가게 주인",
+        "kr": "칠백 원이에요.",
+        "es": "700 won."
+      },
+      {
+        "speaker": "민수",
+        "kr": "그럼, 펜 주세요.",
+        "es": "Entonces, deme el bolígrafo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "물건",
+      "es": "cosa / artículo"
+    },
+    {
+      "kr": "펜",
+      "es": "bolígrafo"
+    },
+    {
+      "kr": "책",
+      "es": "libro"
+    },
+    {
+      "kr": "빵",
+      "es": "pan"
+    },
+    {
+      "kr": "오렌지",
+      "es": "naranja"
+    },
+    {
+      "kr": "얼마",
+      "es": "cuánto (precio)"
+    },
+    {
+      "kr": "사다",
+      "es": "comprar"
+    },
+    {
+      "kr": "주세요",
+      "es": "deme / por favor"
+    },
+    {
+      "kr": "원",
+      "es": "won (moneda)"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—무엇을 사요? —___ (Compro pan.)",
+      "answer": "빵을 사요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U4: ¿cuánto cuesta el 우유?",
+      "answer": "2,350원",
+      "options": [
+        "2,350원",
+        "700원",
+        "1,500원",
+        "1,800원"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «사과를 주세요»?",
+      "answer": "Deme una manzana, por favor.",
+      "options": [
+        "Deme una manzana, por favor.",
+        "Compro una manzana.",
+        "¿Cuánto cuesta la manzana?",
+        "Vendo manzanas."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pregunta el precio de la naranja.",
+      "answer": "오렌지는 얼마예요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "Escoge la partícula correcta: 펜 ___ 사요 (comprar un bolígrafo).",
+      "answer": "을",
+      "options": [
+        "을",
+        "가",
+        "에서",
+        "에게"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-017",
+      "note": "을/를 — objeto"
+    },
+    {
+      "ref": "g-003",
+      "note": "Números sinocoreanos"
+    },
+    {
+      "ref": "g-062",
+      "note": "주세요 — pídelo"
+    }
+  ]
+}

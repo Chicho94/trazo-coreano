@@ -1,0 +1,173 @@
+{
+  "id": "g-091",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Verbos de sensación A–아/어하다",
+  "titleKr": "A–아/어하다",
+  "bookPage": 281,
+  "audioTrack": 183,
+  "source": "Grammar in Use · Beginner U18-04",
+  "prerequisites": [
+    "g-090"
+  ],
+  "explanation": "–아/어하다 se añade al final de algunos adjetivos para convertirlos en verbos que expresan la sensación u observación del hablante sobre una acción o apariencia externa. Equivale a 'parecer' o 'sentirse' en español. Si la raíz termina en las vocales ㅏ o ㅗ se usa –아하다; en caso contrario, –어하다. Con adjetivos en –하다, la forma cambia a –해하다.",
+  "structure": [
+    {
+      "kr": "좋아하다",
+      "glue": "좋다 + –아하다",
+      "result": "gustar (a alguien)",
+      "es": "gustar (a alguien)"
+    },
+    {
+      "kr": "예뻐하다",
+      "glue": "예쁘다 + –어하다 → 예뻐하다",
+      "result": "querer bien, tratar con cariño",
+      "es": "querer bien, tratar con cariño"
+    },
+    {
+      "kr": "미안해하다",
+      "glue": "미안하다 + –해하다",
+      "result": "sentirlo / disculparse",
+      "es": "sentirlo / disculparse"
+    },
+    {
+      "kr": "배고파해요",
+      "glue": "배고프다 + –아해요",
+      "result": "(los niños) tienen hambre",
+      "es": "(los niños) tienen hambre"
+    },
+    {
+      "kr": "피곤해하세요",
+      "glue": "피곤하다 + –해하다",
+      "result": "(mi padre) parece cansado",
+      "es": "(mi padre) parece cansado"
+    },
+    {
+      "kr": "무서워해요",
+      "glue": "무섭다 + –어해요 → 무서워해요",
+      "result": "le da miedo",
+      "es": "le da miedo"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "아이들이 배고파해요",
+      "es": "Los niños tienen hambre"
+    },
+    {
+      "kr": "요즘 아버지가 피곤해하세요",
+      "es": "Últimamente mi padre parece cansado"
+    },
+    {
+      "kr": "아이가 심심해해요",
+      "es": "El niño está aburrido"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "왜 부디 씨는 롤러코스터를 안 타요?",
+        "es": "¿Por qué no monta Budi en la montaña rusa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "부디 씨는 롤러코스터를 무서워해요.",
+        "es": "A Budi le dan miedo las montañas rusas."
+      },
+      {
+        "speaker": "A",
+        "kr": "아이들이 이 게임을 좋아해요?",
+        "es": "¿A los niños les gusta este juego?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 재미있어 해요.",
+        "es": "Sí, lo encuentran divertido."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "배고프다",
+      "es": "tener hambre",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "피곤하다",
+      "es": "estar cansado",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "심심하다",
+      "es": "estar aburrido",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "무섭다",
+      "es": "dar miedo",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "롤러코스터",
+      "es": "montaña rusa",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "La negación usa –아/어하지 마세요 (무서워하지 마세요 'no le tengas miedo'; X 무섭지 마세요). Irregulares ㅂ: 덥다 → 더워하다, 춥다 → 추워하다, 즐겁다 → 즐거워하다. Con 예쁘다 y 귀엽다, 예뻐하다 y 귀여워하다 significan 'querer bien, tratar con cariño': 할아버지는 나를 귀여워하세요; 동생이 강아지를 예뻐해요."
+  ],
+  "items": [
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe la forma verbo de 무섭다 (le da miedo)",
+      "answer": "무서워하다",
+      "hint": "irregular ㅂ: 무서워 + 하다",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'Los niños tienen hambre'",
+      "options": [
+        "아이들이 배고파해요",
+        "아이들이 배고프해요",
+        "아이들이 배고피해요"
+      ],
+      "answer": "아이들이 배고파해요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cómo se niega correctamente 'no le tengas miedo'?",
+      "options": [
+        "무서워하지 마세요",
+        "무섭지 마세요",
+        "무서워 마세요"
+      ],
+      "answer": "무서워하지 마세요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 요즘 아버지가 피___해세요 (cansado)",
+      "answer": "곤",
+      "hint": "피곤하다 + –해하다",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "할아버지는 나를 귀여워하세요",
+      "es": "Mi abuelo me quiere mucho (me trata con cariño)",
+      "id": "ex-5",
+      "prompt": "할아버지는 나를 귀여워하세요",
+      "answer": "Mi abuelo me quiere mucho (me trata con cariño)"
+    }
+  ]
+}

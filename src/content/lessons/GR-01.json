@@ -1,0 +1,252 @@
+{
+  "id": "g-001",
+  "type": "grammar",
+  "title": "이다 (to be) — «es / soy / está»",
+  "level": "beginner",
+  "prerequisites": [],
+  "source": "Grammar in Use · Beginner GR-01",
+  "titleKr": "N이다 / N예요·이에요",
+  "explanation": "이다 se pega al final de un sustantivo para decir qué es algo o quién es alguien. Es como poner una etiqueta que dice «es». Tiene dos registros: el formal de cortesía (습니다/입니까) para situaciones serias, y el informal de cortesía (예요/이에요), que es el que más se usa en la vida diaria con amigos y familia. Si la palabra termina en vocal, lleva 예요; si termina en consonante, 이에요. La forma negativa es 아니다 (lo verás en la unidad de negación).",
+  "examples": [
+    {
+      "kr": "무엇입니까? (= 뭐예요?)",
+      "es": "¿Qué es esto?"
+    },
+    {
+      "kr": "의자입니다. (= 의자예요.)",
+      "es": "Es una silla."
+    },
+    {
+      "kr": "한국 사람입니까? (= 한국 사람이에요?)",
+      "es": "¿Es (ella) coreana?"
+    },
+    {
+      "kr": "네, 한국 사람입니다. (= 한국 사람이에요.)",
+      "es": "Sí, es coreana."
+    },
+    {
+      "kr": "어디입니까? (= 어디예요?)",
+      "es": "¿Qué lugar es?"
+    },
+    {
+      "kr": "한국입니다. (= 한국이에요.)",
+      "es": "Es Corea."
+    }
+  ],
+  "structure": [
+    {
+      "kr": "의자",
+      "es": "termina en vocal",
+      "glue": "+ 예요",
+      "result": "의자예요 (es una silla)"
+    },
+    {
+      "kr": "책상",
+      "es": "termina en consonante",
+      "glue": "+ 이에요",
+      "result": "책상이에요 (es un escritorio)"
+    },
+    {
+      "kr": "학생",
+      "es": "formal de cortesía",
+      "glue": "+ 입니다",
+      "result": "학생입니다 (soy estudiante)"
+    },
+    {
+      "kr": "학생",
+      "es": "pregunta formal",
+      "glue": "+ 입니까?",
+      "result": "학생입니까? (¿eres estudiante?)"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "무엇입니까?",
+        "es": "¿Qué es esto?"
+      },
+      {
+        "speaker": "B",
+        "kr": "가방입니다.",
+        "es": "Es una mochila."
+      },
+      {
+        "speaker": "A",
+        "kr": "학생입니까?",
+        "es": "¿Eres estudiante?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 학생입니다.",
+        "es": "Sí, soy estudiante."
+      },
+      {
+        "speaker": "A",
+        "kr": "누구예요?",
+        "es": "¿Quién es (esa persona)?"
+      },
+      {
+        "speaker": "B",
+        "kr": "친구예요.",
+        "es": "Es mi amigo."
+      },
+      {
+        "speaker": "A",
+        "kr": "고향이 어디예요?",
+        "es": "¿De dónde eres?"
+      },
+      {
+        "speaker": "B",
+        "kr": "서울이에요.",
+        "es": "De Seúl."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "의자",
+      "es": "silla",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "가방",
+      "es": "mochila / bolso",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "학생",
+      "es": "estudiante",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "친구",
+      "es": "amigo/a",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "한국",
+      "es": "Corea",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "고향",
+      "es": "ciudad / pueblo de origen",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "서울",
+      "es": "Seúl",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "시계",
+      "es": "reloj",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "모자",
+      "es": "sombrero / gorra",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "가수",
+      "es": "cantante",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "선생님",
+      "es": "profesor/a",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "무엇",
+      "es": "qué / cuál",
+      "pos": "sustantivo",
+      "fromExample": true
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U2-01",
+      "note": "La negación de 이다 es 아니다 (Word Negation)."
+    },
+    {
+      "ref": "U1-01",
+      "note": "El presente formal A/V-(스)ㅂ니다 comparte el registro formal de 입니다."
+    }
+  ],
+  "difficulty": "basic",
+  "bookPage": 26,
+  "audioTrack": 1,
+  "items": [
+    {
+      "id": "g001-ex1",
+      "kind": "hangul-writing",
+      "prompt": "Completa con la forma correcta de 이다: 책상______ (escritorio)",
+      "answer": "책상이에요.",
+      "hint": "책상 termina en consonante."
+    },
+    {
+      "id": "g001-ex2",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma correcta de «es una silla» (의자)?",
+      "answer": "의자예요.",
+      "options": [
+        "의자예요.",
+        "의자이에요.",
+        "의자입니다요.",
+        "의자에요."
+      ],
+      "hint": "의자 termina en vocal."
+    },
+    {
+      "id": "g001-ex3",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «누구예요?» (¿quién es?): B: ______ (es mi amigo)",
+      "answer": "친구예요."
+    },
+    {
+      "id": "g001-ex4",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «¿Eres estudiante?» en el registro formal de cortesía.",
+      "answer": "학생입니까?",
+      "hint": "학생 + 입니까?"
+    },
+    {
+      "id": "g001-ex5",
+      "kind": "hangul-writing",
+      "prompt": "Pasa al registro informal de cortesía: 한국입니다.",
+      "answer": "한국이에요.",
+      "hint": "한국 termina en consonante."
+    },
+    {
+      "id": "g001-ex6",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la NEGACIÓN de 학생이다 («es estudiante»)?",
+      "answer": "학생이 아니다",
+      "options": [
+        "학생이 아니다",
+        "학생이 없다",
+        "안 학생이다",
+        "학생 안이다"
+      ],
+      "hint": "La negación de 이다 es 아니다, que verás en la Unidad 2."
+    }
+  ],
+  "usageNotes": [
+    "La forma interrogativa y la declarativa informal son iguales por escrito; se distinguen por la entonación (pregunta = voz ascendente).",
+    "무엇입니까? se usa mucho en su forma corta 뭐예요? en la vida diaria."
+  ]
+}

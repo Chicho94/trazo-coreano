@@ -1,0 +1,145 @@
+{
+  "id": "c-021",
+  "type": "conversation",
+  "title": "Pedir comida y expresar gustos",
+  "titleKr": "음식",
+  "level": "beginner",
+  "prerequisites": [
+    "c-020"
+  ],
+  "source": "King Sejong 2 · U3",
+  "bookPage": 32,
+  "explanation": "Para proponer comida se usa «-을/를 먹을래요?» (¿quieres comer...?) y para sugerir «-이/가 어때요?» (¿qué te parece...?). «먹을 거예요» es el futuro (voy a comer). «아주 잘해요» significa que un restaurante prepara muy bien un plato.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "치엔 씨, 저녁에 무슨 음식을 먹을래요?",
+        "es": "Chien, ¿qué quieres cenar?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "오늘은 한국 음식이 어때요?",
+        "es": "¿Qué te parece comida coreana hoy?"
+      },
+      {
+        "speaker": "치엔",
+        "kr": "좋아요. 뭐 먹을래요?",
+        "es": "Suena bien. ¿Qué tienes en mente?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "저는 삼계탕을 좋아해요. 치엔 씨는요?",
+        "es": "Me gusta el samgyetang. ¿Y a ti, Chien?"
+      },
+      {
+        "speaker": "치엔",
+        "kr": "저도 좋아해요.",
+        "es": "A mí también me gusta."
+      },
+      {
+        "speaker": "유키",
+        "kr": "그러면 서울식당에 가요. 삼계탕을 아주 잘해요.",
+        "es": "Entonces vayamos al restaurante Seoul. Sirven un samgyetang muy bueno."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "음식",
+      "es": "comida"
+    },
+    {
+      "kr": "불고기",
+      "es": "bulgogi"
+    },
+    {
+      "kr": "냉면",
+      "es": "naengmyeon (fideos fríos)"
+    },
+    {
+      "kr": "된장찌개",
+      "es": "guiso de pasta de soja"
+    },
+    {
+      "kr": "김밥",
+      "es": "gimbap"
+    },
+    {
+      "kr": "라면",
+      "es": "ramyeon"
+    },
+    {
+      "kr": "삼계탕",
+      "es": "samgyetang (pollo con ginseng)"
+    },
+    {
+      "kr": "짜다",
+      "es": "ser salado"
+    },
+    {
+      "kr": "식당",
+      "es": "restaurante"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—오늘은 한국 음식이 ___? (¿Qué te parece comida coreana hoy?)",
+      "answer": "어때요"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U3: ¿a qué restaurante van a ir?",
+      "answer": "서울식당",
+      "options": [
+        "서울식당",
+        "부산식당",
+        "세종식당",
+        "집"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "«김밥은 맛있었어요. 그런데 라면은 조금 짰어요.» — ¿qué significa «짰어요»?",
+      "answer": "estaba salado",
+      "options": [
+        "estaba salado",
+        "estaba picante",
+        "estaba dulce",
+        "estaba frío"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di que vas a comer samgyetang.",
+      "answer": "저는 삼계탕을 먹을 거예요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la pregunta correcta para «¿qué quieres cenar?»?",
+      "answer": "저녁에 뭐 먹을래요?",
+      "options": [
+        "저녁에 뭐 먹을래요?",
+        "저녁에 뭐 먹었어요?",
+        "저녁에 먹었어요?",
+        "저녁을 먹을까요?"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-020",
+      "note": "취미 활동 — proponer planes con -을까요"
+    },
+    {
+      "ref": "c-022",
+      "note": "문화 1 — comida coreana"
+    }
+  ]
+}

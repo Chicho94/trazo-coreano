@@ -1,0 +1,128 @@
+{
+  "id": "c-002",
+  "type": "conversation",
+  "title": "Expresiones útiles: saludos y clase",
+  "titleKr": "유용한 표현",
+  "level": "beginner",
+  "prerequisites": [],
+  "source": "King Sejong 1 · 예비편",
+  "bookPage": 33,
+  "audioTrack": 18,
+  "explanation": "Fórmulas fijas para saludar y para seguir una clase en coreano. Se dividen en 인사말 (saludos) y 교실 표현 (expresiones de aula). Fíjate en la pareja 안녕히 계세요 / 안녕히 가세요: quien se queda dice 계세요 y quien se marcha dice 가세요.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Estudiante",
+        "kr": "안녕하세요?",
+        "es": "¡Hola! / ¿Cómo estás?"
+      },
+      {
+        "speaker": "Profesora",
+        "kr": "안녕하세요? 잘 들으세요.",
+        "es": "Hola. Escuchen bien."
+      },
+      {
+        "speaker": "Estudiante",
+        "kr": "네, 알겠어요.",
+        "es": "Sí, entendido."
+      },
+      {
+        "speaker": "Estudiante",
+        "kr": "안녕히 가세요.",
+        "es": "Adiós (me voy)."
+      },
+      {
+        "speaker": "Profesora",
+        "kr": "안녕히 계세요.",
+        "es": "Adiós (quédese bien)."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "안녕하세요?",
+      "es": "hola / ¿cómo estás?"
+    },
+    {
+      "kr": "감사합니다",
+      "es": "gracias"
+    },
+    {
+      "kr": "고맙습니다",
+      "es": "gracias (más coloquial)"
+    },
+    {
+      "kr": "미안합니다",
+      "es": "lo siento"
+    },
+    {
+      "kr": "죄송합니다",
+      "es": "lo siento (más formal)"
+    },
+    {
+      "kr": "안녕히 계세요",
+      "es": "adiós (dice quien se va)"
+    },
+    {
+      "kr": "안녕히 가세요",
+      "es": "adiós (dice quien se queda)"
+    },
+    {
+      "kr": "따라 하세요",
+      "es": "repitan después de mí"
+    },
+    {
+      "kr": "질문 있어요?",
+      "es": "¿hay preguntas?"
+    },
+    {
+      "kr": "알겠어요?",
+      "es": "¿entendisteis?"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "phrase-card",
+      "prompt": "¿Cómo se dice ‘gracias’ en clase?",
+      "answer": "감사합니다."
+    },
+    {
+      "id": "ex-2",
+      "kind": "phrase-card",
+      "prompt": "Tu amigo se va a casa y te despides. ¿Qué dices si TÚ te quedas?",
+      "answer": "안녕히 가세요.",
+      "hint": "가세요 va con quien se marcha."
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "El profesor pide ‘Open your book’. ¿Qué oyes?",
+      "answer": "책을 피세요.",
+      "options": [
+        "책을 피세요.",
+        "책을 보세요.",
+        "읽으세요.",
+        "쓰세요."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —안녕하세요? —___ (responde el saludo).",
+      "answer": "안녕하세요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué expresión significa ‘repitan después de mí’?",
+      "answer": "따라 하세요.",
+      "options": [
+        "따라 하세요.",
+        "잘 들으세요.",
+        "대답하세요.",
+        "질문하세요."
+      ]
+    }
+  ]
+}

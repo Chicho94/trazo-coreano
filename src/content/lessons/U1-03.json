@@ -1,0 +1,87 @@
+{
+  "id": "g-008",
+  "type": "grammar",
+  "title": "Pretérito –았/었어요",
+  "level": "beginner",
+  "prerequisites": ["g-007"],
+  "source": "Grammar in Use · Beginner U1-03",
+  "titleKr": "A/V–았/었어요",
+  "explanation": "El pasado sobre la base -아/어: raíz con ㅏ/ㅗ → -았어요 (앉다→앉았어요, 만나다→만났어요, 보다→봤어요); otra vocal → -었어요 (먹다→먹었어요, 쓰다→썼어요, 있다→있었어요). Los verbos 하다 → 했어요 (공부했어요, 청소했어요). Para 이다 → 였어요/이었어요; 아니다 → 가/이 아니었어요. Ojo: los verbos como 오다+아요 se contraen (왔어요, *오았어요 ✗), pero 주다 → 줬어요 o 주었어요, ambas correctas.",
+  "examples": [
+    { "kr": "어제 뭐 했어요? / 공부했어요.", "es": "¿Qué hiciste ayer? / Estudié." },
+    { "kr": "토요일에 영화를 봤어요? / 네, 봤어요. 재미있었어요.", "es": "¿Viste una película el sábado? / Sí, la vi. Estuvo divertida." },
+    { "kr": "주말에 음악을 들었어요.", "es": "El fin de semana escuché música." }
+  ],
+  "structure": [
+    { "kr": "만났어요", "es": "raíz con ㅏ/ㅗ", "glue": "만나 + 았어요", "result": "만나다 → 만났어요" },
+    { "kr": "먹었어요", "es": "raíz con otra vocal", "glue": "먹 + 었어요", "result": "먹다 → 먹었어요" },
+    { "kr": "공부했어요", "es": "verbos 하다", "glue": "공부하 + 였어요 → 했어요", "result": "공부하다 → 공부했어요" },
+    { "kr": "학생이었어요", "es": "이다 en pasado", "glue": "consonante + 이었어요 / vocal + 였어요", "result": "의사였어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "어제 뭐 했어요?", "es": "¿Qué hiciste ayer?" },
+      { "speaker": "B", "kr": "공부했어요.", "es": "Estudié." },
+      { "speaker": "A", "kr": "토요일에 영화를 봤어요?", "es": "¿Viste una película el sábado?" },
+      { "speaker": "B", "kr": "네, 봤어요. 재미있었어요.", "es": "Sí, la vi. Estuvo divertida." },
+      { "speaker": "A", "kr": "주말에 뭐 했어요?", "es": "¿Qué hiciste el fin de semana?" },
+      { "speaker": "B", "kr": "음악을 들었어요.", "es": "Escuché música." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "어제", "es": "ayer", "pos": "adverbio", "fromExample": true },
+    { "kr": "영화", "es": "película", "pos": "sustantivo", "fromExample": true },
+    { "kr": "음악", "es": "música", "pos": "sustantivo", "fromExample": true },
+    { "kr": "주말", "es": "fin de semana", "pos": "sustantivo", "fromExample": true },
+    { "kr": "청소하다", "es": "limpiar", "pos": "verbo", "fromExample": false },
+    { "kr": "재미있다", "es": "ser divertido", "pos": "adjetivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U1-02", "note": "El pretérito se construye sobre la misma división vocal -아/어 del presente." },
+    { "ref": "U1-06", "note": "El pasado remoto -았/었었어요 se usa cuando la acción pasada ya no continúa." },
+    { "ref": "U1-05", "note": "El progresivo pasado -고 있었어요 para lo que estaba ocurriendo en un momento del pasado." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 49,
+  "audioTrack": 18,
+  "items": [
+    {
+      "id": "g008-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma pasada de 먹다 («comer»)?",
+      "answer": "먹었어요",
+      "options": ["먹었어요", "먹았어요", "먹해요", "먹었습니다"]
+    },
+    {
+      "id": "g008-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «estudié» (공부하다).",
+      "answer": "공부했어요"
+    },
+    {
+      "id": "g008-ex3",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál de estas formas es INCORRECTA?",
+      "answer": "오았어요",
+      "options": ["오았어요", "봤어요", "줬어요", "만났어요"]
+    },
+    {
+      "id": "g008-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «주말에 뭐 했어요?» diciendo que escuchó música (음악을 듣다).",
+      "answer": "음악을 들었어요."
+    },
+    {
+      "id": "g008-ex5",
+      "kind": "multiple-choice",
+      "prompt": "Completa: 토요일에 영화를 ______. («vi una película», 보다)",
+      "answer": "봤어요",
+      "options": ["봤어요", "봤어요요", "보었어요요", "보았어요"]
+    }
+  ],
+  "usageNotes": [
+    "Con ㅏ/ㅗ la contracción es común: 만났어요, 닫았어요, 알았어요.",
+    "봤어요 y 보았어요 son ambas válidas; 줬어요 y 주었어요 también.",
+    "El pasado simple describe hechos pasados sin implicar si siguen vigentes; para lo contrario véase U1-06."
+  ]
+}

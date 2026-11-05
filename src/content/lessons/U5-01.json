@@ -1,0 +1,172 @@
+{
+  "id": "g-039",
+  "type": "grammar",
+  "title": "«Antes de»: N 전에, V–기 전에",
+  "titleKr": "전에",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-038"
+  ],
+  "source": "Grammar in Use · Beginner U5-01",
+  "bookPage": 130,
+  "audioTrack": 79,
+  "explanation": "전에 significa «antes de (cierto momento o acción)» y equivale a «before / ago». Se usa después de una hora (1시간 전에), un sustantivo (식사 전에) o un verbo en forma –기 (식사하기 전에). N 전에 funciona sobre todo con sustantivos que forman verbo con 하다 (식사 전에 = 식사하기 전에); con cualquier otro verbo solo se puede usar –기 전에. La forma del verbo no cambia: la cláusula con 전에 va en raíz + 기, y el tiempo de la oración va en la cláusula principal.",
+  "structure": [
+    {
+      "kr": "Time + 전에",
+      "es": "«hace X tiempo»",
+      "glue": "전에",
+      "result": "2년 전에 한국에 왔습니다 (vine a Corea hace dos años)"
+    },
+    {
+      "kr": "N + 전에",
+      "es": "«antes de N»",
+      "glue": "전에",
+      "result": "식사 전에 이 약을 드세요 (toma esta medicina antes de las comidas)"
+    },
+    {
+      "kr": "V–기 전에",
+      "es": "«antes de V»",
+      "glue": "–기 전에",
+      "result": "수영하기 전에 준비운동을 해요 (antes de nadar, hago calentamiento)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "2년 전에 한국에 왔습니다.",
+      "es": "Vine a Corea hace dos años."
+    },
+    {
+      "kr": "식사 전에 이 약을 드세요.",
+      "es": "Toma esta medicina antes de las comidas."
+    },
+    {
+      "kr": "수영하기 전에 준비운동을 해요.",
+      "es": "Hago ejercicios de calentamiento antes de nadar."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "같이 점심식사해요.",
+        "es": "Comamos juntos."
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 1시간 전에 식사했어요.",
+        "es": "Lo siento. Comí hace una hora."
+      },
+      {
+        "speaker": "A",
+        "kr": "한국에서는 결혼하기 전에 남자가 집을 준비해요.",
+        "es": "En Corea, antes de casarse, el novio prepara una casa."
+      },
+      {
+        "speaker": "B",
+        "kr": "우리나라에서도 같아요.",
+        "es": "En mi país es igual."
+      },
+      {
+        "speaker": "A",
+        "kr": "한국에 오기 전에 어디에 살았어요?",
+        "es": "¿Dónde vivías antes de venir a Corea?"
+      },
+      {
+        "speaker": "B",
+        "kr": "뉴욕에서 살았어요.",
+        "es": "Vivía en Nueva York."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "식사(하다)",
+      "es": "comida / comer",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "약",
+      "es": "medicina",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "준비운동",
+      "es": "calentamiento",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "결혼(하다)",
+      "es": "boda / casarse",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "태어나다",
+      "es": "nacer",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-02",
+      "note": "후에 es el opuesto temporal: «después de»"
+    }
+  ],
+  "differenceNote": "1시 전에 (antes de la 1:00) permite venir a cualquier hora anterior, p. ej. las 12:50 o las 11:00. 1시간 전에 (una hora antes) significa exactamente 60 minutos antes de una hora dada: si la cita es a las 3:00, hay que venir a las 2:00.",
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Antes de venir a Corea» se dice…",
+      "options": [
+        "한국에 오기 전에",
+        "한국에 온 전에",
+        "한국에 가기 전에",
+        "한국에 오는 전에"
+      ],
+      "answer": "한국에 오기 전에",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué diferencia hay entre 1시 전에 y 1시간 전에?",
+      "options": [
+        "1시 전에 = antes de la 1:00 (cualquier hora anterior); 1시간 전에 = exactamente una hora antes de la hora dada",
+        "Son intercambiables",
+        "1시 전에 significa «hace una hora»",
+        "1시간 전에 se usa solo con verbos"
+      ],
+      "answer": "1시 전에 = antes de la 1:00 (cualquier hora anterior); 1시간 전에 = exactamente una hora antes de la hora dada",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 한국에 오___ 어디에 살았어요? — 뉴욕에서 살았어요.",
+      "answer": "한국에 오기 전에 어디에 살았어요?",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Vine a Corea hace dos años.»",
+      "answer": "2년 전에 한국에 왔습니다.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Toma esta medicina antes de las comidas»…",
+      "options": [
+        "식사 전에 이 약을 드세요.",
+        "식사 후에 이 약을 드세요.",
+        "식사하기 전에 이 약을 드세요.",
+        "Las dos primeras opciones no: solo 식사 전에 es correcto."
+      ],
+      "answer": "식사 전에 이 약을 드세요.",
+      "id": "ex-5"
+    }
+  ]
+}

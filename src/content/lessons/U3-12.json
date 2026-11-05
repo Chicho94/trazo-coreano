@@ -1,0 +1,53 @@
+{
+  "id": "g-026",
+  "type": "grammar",
+  "title": "Solo: 만",
+  "level": "beginner",
+  "prerequisites": ["g-025"],
+  "source": "Grammar in Use · Beginner U3-12",
+  "titleKr": "N만",
+  "explanation": "만 expresa exclusión: «solo/solamente» (o «mínimo» tras números: 다섯 명만 «cinco personas como mínimo»). Puede reemplazar a 이/가, 은/는, 을/를: 오늘 학교에 캐럴 씨만 왔어요 «hoy solo vino Carol al cole». O puede ir junto a ellas, uniéndose primero: 준호만이 대학에 입학했어요 = 준호만 대학에 입학했어요. Con otras partículas, 만 va DESPUÉS: 학교에서만 공부해요, 준호 씨에게만 선물을 줬어요, 12시까지만 공부하고 자요.",
+  "examples": [
+    { "kr": "오늘 학교에 캐럴 씨만 왔어요.", "es": "Hoy solo vino Carol al colegio." },
+    { "kr": "댄 씨는 야채는 안 먹어요. 고기만 먹어요.", "es": "Dane no come verduras; solo come carne." },
+    { "kr": "5분만 기다려 주세요.", "es": "Espere solo cinco minutos." }
+  ],
+  "structure": [
+    { "kr": "캐럴 씨만", "es": "en lugar de 이/가", "glue": "N + 만", "result": "캐럴 씨만 왔어요" },
+    { "kr": "준호만이", "es": "junto a la partícula", "glue": "N + 만 + 이", "result": "준호만이 입학했어요" },
+    { "kr": "학교에서만", "es": "después de otra partícula", "glue": "N + 에서 + 만", "result": "학교에서만 공부해요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "학생들이 다 왔어요?", "es": "¿Han llegado todos los estudiantes?" },
+      { "speaker": "B", "kr": "부디 씨만 안 왔어요. 다른 학생들은 다 왔어요.", "es": "Solo falta Budi; el resto ha llegado." },
+      { "speaker": "A", "kr": "커피에 설탕과 크림 다 넣으세요?", "es": "¿Le pones azúcar y nata al café?" },
+      { "speaker": "B", "kr": "설탕만 넣어 주세요.", "es": "Solo azúcar, por favor." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "야채", "es": "verduras", "pos": "sustantivo", "fromExample": true },
+    { "kr": "설탕", "es": "azúcar", "pos": "sustantivo", "fromExample": true },
+    { "kr": "크림", "es": "nata", "pos": "sustantivo", "fromExample": true },
+    { "kr": "넣다", "es": "poner dentro", "pos": "verbo", "fromExample": true },
+    { "kr": "입학하다", "es": "entrar (a la universidad)", "pos": "verbo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "U3-13", "note": "밖에 es «solo» solo en frases NEGATIVAS; 만 vale también en afirmativas." },
+    { "ref": "U3-11", "note": "도 «también» frente a 만 «solo»." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 97,
+  "audioTrack": 54,
+  "items": [
+    { "id": "g026-ex1", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "고기만 먹어요.", "options": ["고기만 먹어요.", "고기를만 먹어요.", "고기가만 먹어요.", "고기는만 먹어요."] },
+    { "id": "g026-ex2", "kind": "hangul-writing", "prompt": "Escribe «solo vino Carol al colegio hoy».", "answer": "오늘 학교에 캐럴 씨만 왔어요." },
+    { "id": "g026-ex3", "kind": "multiple-choice", "prompt": "Con partículas como 에서/에게, 만 va…", "answer": "después: 에서만", "options": ["después: 에서만", "antes: 만에서", "reemplazando", "no se combina"] },
+    { "id": "g026-ex4", "kind": "dialogue-completion", "prompt": "B pide solo azúcar en el café (설탕).", "answer": "설탕만 넣어 주세요." },
+    { "id": "g026-ex5", "kind": "multiple-choice", "prompt": "«5분만 기다려 주세요» significa…", "answer": "Espere solo cinco minutos.", "options": ["Espere solo cinco minutos.", "Espere cinco minutos como mínimo, quizá más.", "Espere hasta las cinco.", "No espere ni cinco minutos."] }
+  ],
+  "usageNotes": [
+    "Tras números, 만 indica el mínimo: 세 사람만 오세요 «vengan al menos tres personas».",
+    "Con 이/가, 은/는, 을/를: 만 puede sustituirlas o unirse formando 만이, 만은, 만을."
+  ]
+}

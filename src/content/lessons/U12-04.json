@@ -1,0 +1,152 @@
+{
+  "id": "g-069",
+  "type": "grammar",
+  "title": "V–(으)시겠어요?",
+  "titleKr": "도넛 좀 드시겠어요?",
+  "level": "beginner",
+  "prerequisites": [
+    "g-068"
+  ],
+  "source": "Grammar in Use · Beginner U12-04",
+  "bookPage": 217,
+  "audioTrack": 139,
+  "difficulty": "core",
+  "explanation": "–(으)시겠어요? se usa para sugerir algo cortésmente al oyente o preguntar por su preferencia o intención («¿querría (usted)…? / ¿le apetece…?»). Es mucho más formal y cortés que –(으)ㄹ래요?/–(으)실래요?. Raíz en vocal → –시겠어요?; raíz en consonante → –으시겠어요?.",
+  "structure": [
+    {
+      "kr": "가다 + 시겠어요",
+      "es": "ir",
+      "glue": "+",
+      "result": "가시겠어요?"
+    },
+    {
+      "kr": "읽다 + 으시겠어요",
+      "es": "leer",
+      "glue": "+",
+      "result": "읽으시겠어요?"
+    },
+    {
+      "kr": "앉다 + 으시겠어요",
+      "es": "sentarse",
+      "glue": "+",
+      "result": "앉으시겠어요?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "도넛 좀 드시겠어요?",
+      "es": "¿Quiere una donut?"
+    },
+    {
+      "kr": "방을 예약하시겠어요?",
+      "es": "¿Quiere reservar una habitación?"
+    },
+    {
+      "kr": "커피에 설탕을 넣으시겠어요?",
+      "es": "¿Le pongo azúcar en el café?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "내일 몇 시에 오시겠어요?",
+        "es": "¿A qué hora vendrá mañana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "3시까지 갈게요.",
+        "es": "Estaré allí antes de las tres."
+      },
+      {
+        "speaker": "A",
+        "kr": "여보세요. 조엘 씨, 저 리라예요. 지금 통화 괜찮아요?",
+        "es": "¿Hola? Joel, soy Lila. ¿Puedes hablar ahora?"
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 지금 회의 중이에요. 30분 후에 다시 전화해 주시겠어요?",
+        "es": "Lo siento, estoy en medio de una reunión. ¿Me llamaría de nuevo en 30 minutos?"
+      },
+      {
+        "speaker": "A",
+        "kr": "한국의 전통 기념품을 사고 싶어요.",
+        "es": "Quiero comprar un recuerdo tradicional coreano."
+      },
+      {
+        "speaker": "B",
+        "kr": "그럼, 인사동에 가 보시겠어요?",
+        "es": "Entonces, ¿por qué no va a Insadong?"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "예약하다",
+      "es": "reservar",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "설탕",
+      "es": "azúcar",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "기념품",
+      "es": "recuerdo, souvenir",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Forma cortés de preguntar preferencias al cliente o a una persona de mayor estatus; para ofrecimientos cotidianos entre iguales basta –(으)실래요?."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-070",
+      "note": "–(으)ㄹ래요? ①: ¿quieres…? informal"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Quiere reservar una habitación?»",
+      "options": [
+        "방을 예약하시겠어요?",
+        "방을 예약할래요?",
+        "방을 예약하세요.",
+        "방을 예약하십시오."
+      ],
+      "answer": "방을 예약하시겠어요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Le pongo azúcar en el café?»",
+      "options": [
+        "커피에 설탕을 넣으시겠어요?",
+        "커피에 설탕을 넣으세요.",
+        "커피에 설탕을 넣을까요?",
+        "커피에 설탕을 넣읍시다."
+      ],
+      "answer": "커피에 설탕을 넣으시겠어요?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 내일 몇 시에 ___? (¿a qué hora vendrá mañana?)",
+      "answer": "오시겠어요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "도넛 좀 드시겠어요?",
+      "es": "¿Quiere una donut?",
+      "id": "ex-4",
+      "prompt": "도넛 좀 드시겠어요?",
+      "answer": "¿Quiere una donut?"
+    }
+  ]
+}

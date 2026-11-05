@@ -1,0 +1,56 @@
+{
+  "id": "g-024",
+  "type": "grammar",
+  "title": "Destinatario: 에게/한테",
+  "level": "beginner",
+  "prerequisites": ["g-023"],
+  "source": "Grammar in Use · Beginner U3-10",
+  "titleKr": "N에게/한테",
+  "explanation": "에게/한테 marcan el DESTINATARIO o blanco de una acción («a»): 재준 씨가 캐럴 씨에게 선물을 줍니다 «Jaejun da un regalo a Carol». 한테 es más coloquial. Solo con personas/animales; para cosas, plantas y lugares se usa 에: 나무에 물을 줘요. Verbos que lo usan: 주다, 선물하다, 던지다, 본내다, 부치다, 붙이다, 쓰다, 전화하다, 묻다, 가르치다, 말하다, 팔다, 가다, 오다. Al recibir de alguien: 에게서/한테서 받다 «recibir de».",
+  "examples": [
+    { "kr": "선생님이 학생들에게 한국어를 가르칩니다.", "es": "El profesor enseña coreano a los estudiantes." },
+    { "kr": "동생이 개한테 밥을 줘요.", "es": "Mi hermano pequeño da de comer al perro." },
+    { "kr": "친구에게 선물을 받았어요.", "es": "Recibí un regalo de un amigo." }
+  ],
+  "structure": [
+    { "kr": "캐럴 씨에게", "es": "persona destino", "glue": "persona + 에게/한테", "result": "선물을 줍니다" },
+    { "kr": "개한테", "es": "animal destino", "glue": "animal + 한테", "result": "밥을 줘요" },
+    { "kr": "나무에", "es": "cosa/planta → 에", "glue": "cosa + 에", "result": "나무에 물을 줘요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "누구한테 편지를 써요?", "es": "¿A quién le escribes una carta?" },
+      { "speaker": "B", "kr": "고향 친구한테 편지를 써요.", "es": "Le escribo a un amigo de mi pueblo." },
+      { "speaker": "A", "kr": "왜 꽃을 샀어요?", "es": "¿Por qué compraste flores?" },
+      { "speaker": "B", "kr": "여자 친구한테 선물할 거예요.", "es": "Se las regalaré a mi novia." },
+      { "speaker": "A", "kr": "남산 도서관 전화번호가 몇 번이에요?", "es": "Profesor, ¿cuál es el teléfono de la biblioteca de Namsan?" },
+      { "speaker": "B", "kr": "미안해요. 잘 몰라요. 114에 전화해 보세요.", "es": "Lo siento, no lo sé. Llame al 114." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "선물", "es": "regalo", "pos": "sustantivo", "fromExample": true },
+    { "kr": "편지", "es": "carta", "pos": "sustantivo", "fromExample": true },
+    { "kr": "전화번호", "es": "número de teléfono", "pos": "sustantivo", "fromExample": true },
+    { "kr": "가르치다", "es": "enseñar", "pos": "verbo", "fromExample": true },
+    { "kr": "받다", "es": "recibir", "pos": "verbo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-03", "note": "을/를 es el objeto; 에게/한테 el destinatario de la acción." },
+    { "ref": "Korean-5", "note": "Con personas de mayor rango se usa el honorífico 께 en lugar de 에게/한테." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 91,
+  "audioTrack": 50,
+  "items": [
+    { "id": "g024-ex1", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "동생이 개한테 밥을 줘요.", "options": ["동생이 개한테 밥을 줘요.", "동생이 개에 밥을 줘요.", "동생이 개를 밥을 줘요.", "동생이 개가 밥을 줘요."] },
+    { "id": "g024-ex2", "kind": "hangul-writing", "prompt": "Escribe «el profesor enseña coreano a los estudiantes».", "answer": "선생님이 학생들에게 한국어를 가르칩니다." },
+    { "id": "g024-ex3", "kind": "multiple-choice", "prompt": "«나무에 물을 줘요»: ¿por qué va 에 y no 에게?", "answer": "나무 es cosa/planta, no persona ni animal", "options": ["나무 es cosa/planta, no persona ni animal", "porque 물은 líquido", "에 es más formal", "에게 solo se usa con 주다"] },
+    { "id": "g024-ex4", "kind": "dialogue-completion", "prompt": "B responde a «누구한테 편지를 써요?»: a un amigo de su pueblo (고향 친구).", "answer": "고향 친구한테 편지를 써요." },
+    { "id": "g024-ex5", "kind": "multiple-choice", "prompt": "«친구에게서 선물을 받았어요» significa…", "answer": "Recibí un regalo de un amigo.", "options": ["Recibí un regalo de un amigo.", "Di un regalo a un amigo.", "Compré un regalo para un amigo.", "Pedí un regalo a un amigo."] }
+  ],
+  "usageNotes": [
+    "에게서/한테서 = «de» (origen) al recibir o aprender: 선생님한테서 배워요.",
+    "한테 se oye más en conversación; 에게 en registros neutros.",
+    "Con mayores rango: 께 드립니다 (véase Honorific Expressions)."
+  ]
+}

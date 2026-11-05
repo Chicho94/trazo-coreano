@@ -1,0 +1,155 @@
+{
+  "id": "g-056",
+  "type": "grammar",
+  "title": "«No es necesario»: A/V–지 않아도 되다",
+  "titleKr": "–지 않아도 되다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-055"
+  ],
+  "source": "Grammar in Use · Beginner U7-06",
+  "bookPage": 179,
+  "audioTrack": 113,
+  "explanation": "–지 않아도 되다 es la negativa de –아/어야 되다: expresa que un comportamiento no es necesario; equivale a «no tener que / no hace falta». Se forma añadiendo –지 않아도 되다 a la raíz (가다 → 가지 않아도 되다), o bien 안 –아/어도 되다 con la conjugación –아/어도 (가다 → 안 가도 되다, 먹다 → 안 먹어도 된다).",
+  "structure": [
+    {
+      "kr": "V–지 않아도 되다",
+      "es": "«no hace falta V»",
+      "glue": "–지 않아도 되다",
+      "result": "기다리지 않아도 돼요 (no hace falta esperar)"
+    },
+    {
+      "kr": "안 A/V–아/어도 되다",
+      "es": "variante con 안",
+      "glue": "안 –아/어도 되다",
+      "result": "안 가도 돼요 (no hace falta ir)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "유치원생은 버스 요금을 내지 않아도 돼요.",
+      "es": "Los niños de guardería no tienen que pagar el billete de autobús."
+    },
+    {
+      "kr": "평일이니까 영화표를 미리 사지 않아도 돼요.",
+      "es": "Como es entre semana, no hace falta comprar las entradas con antelación."
+    },
+    {
+      "kr": "금요일에는 정장을 입지 않아도 돼요.",
+      "es": "Los viernes no hace falta llevar traje."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "오늘 회식에 꼭 가야 돼요?",
+        "es": "¿Tengo que ir sí o sí a la cena de empresa hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "바쁘면 안 가도 돼요.",
+        "es": "Si estás ocupado, no hace falta que vayas."
+      },
+      {
+        "speaker": "A",
+        "kr": "저는 다이어트해야 돼요!",
+        "es": "¡Tengo que hacer dieta!"
+      },
+      {
+        "speaker": "B",
+        "kr": "지금도 날씬해요. 다이어트하지 않아도 돼요.",
+        "es": "Ya estás delgada. No hace falta que hagas dieta."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "요금",
+      "es": "tarifa / precio (del servicio)",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "유치원생",
+      "es": "niño de guardería",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "평일",
+      "es": "día entre semana",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "정장",
+      "es": "traje (formal)",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "다이어트(하다)",
+      "es": "dieta / hacer dieta",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U7-03",
+      "note": "–아/어야 되다 es la obligación; –지 않아도 되다 su negativa de necesidad"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–지 않아도 되다 equivale a…",
+      "options": [
+        "«no hace falta / no es necesario»",
+        "«está prohibido»",
+        "«hay que»",
+        "«se puede»"
+      ],
+      "answer": "«no hace falta / no es necesario»",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la variante con 안 de 가지 않아도 돼요?",
+      "options": [
+        "안 가도 돼요.",
+        "안 가도 안 돼요.",
+        "안 가지 않아도 돼요.",
+        "안 가서도 돼요."
+      ],
+      "answer": "안 가도 돼요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 오늘 회식에 꼭 가야 돼요? — 바쁘면 안 ___ .",
+      "answer": "바쁘면 안 가도 돼요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Los viernes no hace falta llevar traje.»",
+      "answer": "금요일에는 정장을 입지 않아도 돼요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«No hace falta comprar las entradas con antelación»…",
+      "options": [
+        "영화표를 미리 사지 않아도 돼요.",
+        "영화표를 미리 사야 돼요.",
+        "영화표를 미리 사면 안 돼요.",
+        "영화표를 미리 살 수 없어요."
+      ],
+      "answer": "영화표를 미리 사지 않아도 돼요.",
+      "id": "ex-5"
+    }
+  ]
+}

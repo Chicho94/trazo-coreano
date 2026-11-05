@@ -1,0 +1,146 @@
+{
+  "id": "c-032",
+  "type": "conversation",
+  "title": "Quedar con amigos",
+  "titleKr": "모임",
+  "level": "beginner",
+  "prerequisites": [
+    "c-031"
+  ],
+  "source": "King Sejong 2 · U11",
+  "bookPage": 118,
+  "explanation": "Para quedar con alguien: «만나다» (quedar/verse), «초대하다» (invitar), «예약하다» (reservar). Para proponer hora y lugar: «N시에 N앞에서 만나요. 어때요?». «-ㄹ까요?» propone; «그러면» conecta la propuesta con la acción.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "kr": "투이 씨, 이번 주 토요일에 친구들하고 같이 만나요.",
+        "es": "Tui, quedemos con algunos amigos este sábado."
+      },
+      {
+        "speaker": "투이",
+        "kr": "네, 좋아요. 영화도 보고 밥도 먹어요.",
+        "es": "Suena bien. Veamos una película y vayamos a cenar."
+      },
+      {
+        "speaker": "민수",
+        "kr": "그래요. 토요일 몇 시가 좋아요?",
+        "es": "Ok. ¿A qué hora te viene bien el sábado?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "3시에 세종학당 앞에서 만나요. 어때요?",
+        "es": "Veámonos a las 3 delante del Instituto Sejong. ¿Te parece bien?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "네, 좋아요. 그러면 제가 친구들에게 연락할게요.",
+        "es": "Está bien. Entonces contactaré a nuestros otros amigos."
+      },
+      {
+        "speaker": "투이",
+        "kr": "식당은 제가 예약할게요. 그런데 영화는 뭘 볼까요?",
+        "es": "Haré una reserva en el restaurante. ¿Qué película podría estar bien?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "그건 토요일에 만나서 이야기해요.",
+        "es": "Decidamos el sábado."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "모임",
+      "es": "quedada / reunión"
+    },
+    {
+      "kr": "초대하다",
+      "es": "invitar"
+    },
+    {
+      "kr": "만나다",
+      "es": "quedar / encontrarse"
+    },
+    {
+      "kr": "영화",
+      "es": "película"
+    },
+    {
+      "kr": "식당",
+      "es": "restaurante"
+    },
+    {
+      "kr": "예약하다",
+      "es": "reservar"
+    },
+    {
+      "kr": "연락하다",
+      "es": "contactar / ponerse en contacto"
+    },
+    {
+      "kr": "밥을 먹다",
+      "es": "comer (arroz/comida)"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "식당은 제가 ___할게요. (Haré la reserva del restaurante.)",
+      "answer": "예약"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U11: ¿dónde y cuándo quedan?",
+      "answer": "3시에 세종학당 앞",
+      "options": [
+        "3시에 세종학당 앞",
+        "2시에 세종학당 앞",
+        "3시에 식당 앞",
+        "5시에 영화관 앞"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «그러면 제가 친구들에게 연락할게요»?",
+      "answer": "Entonces contactaré a nuestros amigos.",
+      "options": [
+        "Entonces contactaré a nuestros amigos.",
+        "Entonces invitaré a nuestros amigos.",
+        "Entonces reservaré con nuestros amigos.",
+        "Entonces esperaré a nuestros amigos."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Propón quedar a las 3 delante del instituto.",
+      "answer": "3시에 세종학당 앞에서 만나요. 어때요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «영화도 보고 밥도 먹어요»?",
+      "answer": "Veremos una película y también cenaremos.",
+      "options": [
+        "Veremos una película y también cenaremos.",
+        "Sólo veremos una película.",
+        "Sólo cenaremos.",
+        "Compraremos comida para la película."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-033",
+      "note": "고향 — hablar de tu ciudad"
+    },
+    {
+      "ref": "c-034",
+      "note": "문화 4 — reuniones sociales en Corea"
+    }
+  ]
+}

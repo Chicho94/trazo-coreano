@@ -1,0 +1,146 @@
+{
+  "id": "c-031",
+  "type": "conversation",
+  "title": "La salud y el cuerpo",
+  "titleKr": "건강",
+  "level": "beginner",
+  "prerequisites": [
+    "c-030"
+  ],
+  "source": "King Sejong 2 · U10",
+  "bookPage": 108,
+  "explanation": "Para decir que algo duele: «몸이 아파요» (me siento mal), «눈이 아파요» (me duele el ojo). Las causas: «감기에 걸리다» (coger un resfriado), «열이 나다» (tener fiebre). «-아/어서» une causa y resultado. Para dar consejos: «-지 말고 -세요».",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "왜 그래요? 얼굴이 안 좋아요.",
+        "es": "Chien, ¿estás bien? No tienes buen aspecto."
+      },
+      {
+        "speaker": "유키",
+        "kr": "몸이 좀 아파요.",
+        "es": "No me siento bien."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "그래요? 어디가 아파요?",
+        "es": "¿En serio? ¿Qué te duele?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "감기에 걸려서 열이 많이 나요.",
+        "es": "Tengo un resfriado y fiebre alta."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "병원에는 갔어요?",
+        "es": "¿Fuiste a ver a un médico?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "아니요, 아직 안 갔어요.",
+        "es": "No, todavía no."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "알겠어요. 오늘은 수업에 오지 말고 빨리 병원에 가 보세요.",
+        "es": "Entiendo, Yuki. No te preocupes hoy por la clase y vete a ver a un médico lo antes posible."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "건강",
+      "es": "salud"
+    },
+    {
+      "kr": "아프다",
+      "es": "estar enfermo / doler"
+    },
+    {
+      "kr": "감기",
+      "es": "resfriado"
+    },
+    {
+      "kr": "감기에 걸리다",
+      "es": "coger un resfriado"
+    },
+    {
+      "kr": "열",
+      "es": "fiebre"
+    },
+    {
+      "kr": "열이 나다",
+      "es": "tener fiebre"
+    },
+    {
+      "kr": "병원",
+      "es": "hospital"
+    },
+    {
+      "kr": "얼굴",
+      "es": "cara / rostro"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "감기에 ___ 열이 많이 나요. (Tengo un resfriado y fiebre alta.)",
+      "answer": "걸려서"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U10: ¿qué le duele a 유키?",
+      "answer": "몸이 아파요",
+      "options": [
+        "몸이 아파요",
+        "머리가 아파요",
+        "눈이 아파요",
+        "배가 아파요"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «열이 많이 나요»?",
+      "answer": "Tengo mucha fiebre.",
+      "options": [
+        "Tengo mucha fiebre.",
+        "Tengo mucho calor.",
+        "Estoy sudando.",
+        "Me duele mucho."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Aconseja a alguien ir rápido al hospital.",
+      "answer": "빨리 병원에 가 보세요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "«왜 그래요? 얼굴이 안 좋아요.» — ¿qué significa «얼굴이 안 좋아요»?",
+      "answer": "No tienes buen aspecto.",
+      "options": [
+        "No tienes buen aspecto.",
+        "Tu cara no es bonita.",
+        "Estás muy moreno.",
+        "Tienes la cara roja."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-035",
+      "note": "기분과 감정 — sentimientos"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

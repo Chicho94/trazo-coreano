@@ -1,0 +1,146 @@
+{
+  "id": "g-066",
+  "type": "grammar",
+  "title": "V–(으)ㄹ까요? ① (sugerencia)",
+  "titleKr": "같이 농구할까요?",
+  "level": "beginner",
+  "prerequisites": [
+    "g-065"
+  ],
+  "source": "Grammar in Use · Beginner U12-01",
+  "bookPage": 210,
+  "audioTrack": 133,
+  "difficulty": "basic",
+  "explanation": "–(으)ㄹ까요? ① se usa para proponer hacer algo junto con el oyente o para preguntar su preferencia («¿(te parece si) hacemos…?»). El sujeto es 우리 («nosotros»), que suele omitirse. Para responder se usa la forma propositiva –(으)ㅂ시다 o –아/어요. Raíz en vocal o ㄹ → –ㄹ까요?; raíz en consonante → –을까요?.",
+  "structure": [
+    {
+      "kr": "가다 + ㄹ까요",
+      "es": "ir",
+      "glue": "+",
+      "result": "갈까요?"
+    },
+    {
+      "kr": "먹다 + 을까요",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹을까요?"
+    },
+    {
+      "kr": "열다 + ㄹ까요",
+      "es": "abrir",
+      "glue": "+",
+      "result": "열까요?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "같이 농구할까요?",
+      "es": "¿Jugamos un baloncesto?"
+    },
+    {
+      "kr": "여기에서 좀 쉴까요?",
+      "es": "¿Descansamos un rato aquí?"
+    },
+    {
+      "kr": "무슨 영화를 볼까요?",
+      "es": "¿Qué película vemos?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "주말에 같이 노래방에 갈까요?",
+        "es": "¿Vamos al karaoke el fin de semana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 좋아요. 같이 가요.",
+        "es": "Sí, me parece bien. Vamos."
+      },
+      {
+        "speaker": "A",
+        "kr": "퇴근 후에 술 한 잔 할까요?",
+        "es": "¿Nos tomamos una copa después del trabajo?"
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 오늘 약속이 있어요. 다음에 같이 해요.",
+        "es": "Lo siento, hoy tengo otro plan. Lo hacemos otro día."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "농구하다",
+      "es": "jugar al baloncesto",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "쉬다",
+      "es": "descansar",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "영화",
+      "es": "película",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "No confundir con –(으)ㄹ까요? ② (U12-02), que pregunta la intención de la primera persona, ni con la conjetura de U17."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-067",
+      "note": "–(으)ㄹ까요? ②: ¿vas a…? / intención del oyente"
+    },
+    {
+      "ref": "g-068",
+      "note": "–(으)ㅂ시다: forma propositiva"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Jugamos un baloncesto?»",
+      "options": [
+        "같이 농구할까요?",
+        "같이 농구할 거예요?",
+        "같이 농구해요?",
+        "같이 농구합시다?"
+      ],
+      "answer": "같이 농구할까요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Elige la forma correcta de 먹다 en «¿Qué comemos?»",
+      "options": [
+        "뭘 먹을까요?",
+        "뭘 먹ㄹ까요?",
+        "뭘 먹를까요?",
+        "뭘 먹까요?"
+      ],
+      "answer": "뭘 먹을까요?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 여기에서 좀 ___? (¿descansamos aquí?)",
+      "answer": "쉴까요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "무슨 영화를 볼까요?",
+      "es": "¿Qué película vemos?",
+      "id": "ex-4",
+      "prompt": "무슨 영화를 볼까요?",
+      "answer": "¿Qué película vemos?"
+    }
+  ]
+}

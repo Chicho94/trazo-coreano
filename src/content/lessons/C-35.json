@@ -1,0 +1,151 @@
+{
+  "id": "c-035",
+  "type": "conversation",
+  "title": "Expresar sentimientos y emociones",
+  "titleKr": "기분과 감정",
+  "level": "beginner",
+  "prerequisites": [
+    "c-034"
+  ],
+  "source": "King Sejong 2 · U13",
+  "bookPage": 140,
+  "explanation": "Para expresar emociones: «기분이 좋다 / 안 좋다» (estar de buen/mal humor), «화가 나다» (enfadarse), «즐겁다» (estar contento), «힘들다» (estar agotado). «-ㄹ 때» significa «cuando». «그냥» = simplemente / así sin más. «전혀» = en absoluto.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "로라",
+        "kr": "투이 씨, 잘 지냈어요? 회사 일이 힘들지요?",
+        "es": "Tui, ¿cómo has estado? ¿Estás teniendo problemas en tu compañía?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "아니요, 전혀 안 힘들어요.",
+        "es": "No, en absoluto. Todo va bien."
+      },
+      {
+        "speaker": "로라",
+        "kr": "그래요? 다행이에요.",
+        "es": "¿Ah, sí? Me alegro mucho de oír eso."
+      },
+      {
+        "speaker": "투이",
+        "kr": "일도 재미있고 회사 사람들도 좋아서 요즘 즐거워요.",
+        "es": "Estoy tan contento. Me gusta mi trabajo y mis compañeros en la compañía."
+      },
+      {
+        "speaker": "로라",
+        "kr": "민수 씨, 어제 왜 축구하러 안 왔어요?",
+        "es": "Minsoo, ¿por qué no viniste a jugar al fútbol?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "기분 나쁜 일이 좀 있었어요. 그래서 그냥 집에 있었어요.",
+        "es": "Tuve una incidencia que me puso de mal humor. Por eso me quedé en casa."
+      },
+      {
+        "speaker": "로라",
+        "kr": "민수 씨는 기분이 안 좋을 때 보통 집에 혼자 있어요?",
+        "es": "¿Normalmente te quedas en casa cuando estás de mal humor?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "네. 저는 기분이 나쁠 때는 사람들을 안 만나고 싶어요.",
+        "es": "Sí. No quiero ver gente cuando estoy de mal humor."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "기분",
+      "es": "humor / estado de ánimo"
+    },
+    {
+      "kr": "감정",
+      "es": "emoción / sentimiento"
+    },
+    {
+      "kr": "즐겁다",
+      "es": "estar contento / divertirse"
+    },
+    {
+      "kr": "힘들다",
+      "es": "estar agotado / ser duro"
+    },
+    {
+      "kr": "기분이 나쁘다",
+      "es": "estar de mal humor"
+    },
+    {
+      "kr": "화가 나다",
+      "es": "enfadarse"
+    },
+    {
+      "kr": "전혀",
+      "es": "en absoluto / para nada"
+    },
+    {
+      "kr": "그냥",
+      "es": "simplemente / así sin más"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "아니요, ___ 안 힘들어요. (No, en absoluto no es duro.)",
+      "answer": "전혀"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U13: ¿por qué no fue 민수 a jugar al fútbol?",
+      "answer": "기분 나쁜 일이 있어서",
+      "options": [
+        "기분 나쁜 일이 있어서",
+        "일이 많아서",
+        "아파서",
+        "비가 와서"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «그래서 그냥 집에 있었어요»?",
+      "answer": "Por eso me quedé en casa sin más.",
+      "options": [
+        "Por eso me quedé en casa sin más.",
+        "Por eso salí de casa.",
+        "Por eso llamé a casa.",
+        "Por eso fui a casa de un amigo."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di que estás muy contento porque el trabajo es divertido.",
+      "answer": "일도 재미있어서 요즘 즐거워요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma correcta: «cuando estoy de mal humor»?",
+      "answer": "기분이 나쁠 때",
+      "options": [
+        "기분이 나쁠 때",
+        "기분이 나쁘면 때",
+        "기분이 나쁘 때는",
+        "기분이 안 좋을 때"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-019",
+      "note": "안부 — cómo estás"
+    },
+    {
+      "ref": "c-036",
+      "note": "미래 — planes futuros"
+    }
+  ]
+}

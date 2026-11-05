@@ -1,0 +1,122 @@
+{
+  "id": "c-001",
+  "type": "conversation",
+  "title": "El alfabeto coreano: jamo y sílabas",
+  "titleKr": "한글 자모",
+  "level": "beginner",
+  "prerequisites": [],
+  "source": "King Sejong 1 · 예비편",
+  "bookPage": 13,
+  "audioTrack": 16,
+  "explanation": "El hangeul se escribe uniendo jamo en bloques de sílaba: consonante inicial + vocal (+ consonante final opcional). Las vocales solas llevan ㅇ mudo a la izquierda (오, 이); la consonante final (batchim) va debajo (한, 국). Las consonantes dobles (ㄲ ㄸ ㅃ ㅆ ㅉ) se pronuncian tensas.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Libro",
+        "kr": "한국어는 ‘자음+모음+자음’의 결합으로 음절이 구성되기도 한다.",
+        "es": "En coreano, algunas sílabas se forman combinando ‘consonante + vocal + consonante’."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "마지막 자음은 모음의 아래에 쓴다.",
+        "es": "La consonante final se escribe debajo de la vocal."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "코",
+      "es": "nariz"
+    },
+    {
+      "kr": "모자",
+      "es": "gorra"
+    },
+    {
+      "kr": "구두",
+      "es": "zapatos de vestir"
+    },
+    {
+      "kr": "나무",
+      "es": "árbol"
+    },
+    {
+      "kr": "바지",
+      "es": "pantalones"
+    },
+    {
+      "kr": "포도",
+      "es": "uva"
+    },
+    {
+      "kr": "수박",
+      "es": "sandía"
+    },
+    {
+      "kr": "옷",
+      "es": "ropa"
+    },
+    {
+      "kr": "달",
+      "es": "luna"
+    },
+    {
+      "kr": "집",
+      "es": "casa"
+    },
+    {
+      "kr": "빵",
+      "es": "pan"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "hangul-writing",
+      "prompt": "Escribe la vocal que suena ‘a’.",
+      "answer": "ㅏ",
+      "hint": "Es la primera vocal de la lista: ㅏ 아."
+    },
+    {
+      "id": "ex-2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe la consonante ‘n’ (니은).",
+      "answer": "ㄴ"
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué sílaba se forma con ㅎ + ㅏ + ㄴ (consonante final debajo)?",
+      "answer": "한",
+      "options": [
+        "한",
+        "하",
+        "힌",
+        "할"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "multiple-choice",
+      "prompt": "Escucha (Track 16) y elige la palabra correcta.",
+      "answer": "날",
+      "options": [
+        "난",
+        "납",
+        "날"
+      ]
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál de estas palabras significa ‘casa’?",
+      "answer": "집",
+      "options": [
+        "집",
+        "빵",
+        "코",
+        "달"
+      ]
+    }
+  ]
+}

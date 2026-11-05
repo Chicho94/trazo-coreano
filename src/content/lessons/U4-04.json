@@ -1,0 +1,161 @@
+{
+  "id": "g-038",
+  "type": "grammar",
+  "title": "Conexión con matiz: A/V–(으)ㄴ/는데 ①",
+  "titleKr": "–(으)ㄴ/는데",
+  "level": "beginner",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "g-037"
+  ],
+  "source": "Grammar in Use · Beginner U4-04",
+  "bookPage": 127,
+  "audioTrack": 77,
+  "explanation": "Este patrón se usa cuando la segunda cláusula contrasta con la primera o es un resultado inesperado; también equivale a «pero», pero con matiz de explicación o introducción de información. Con adjetivos: vocal final → –ㄴ데 (예쁜데), consonante final → –은데 (높은데). Con verbos en presente y con 있다/없다 → –는데 (읽는데, 있는데); pasado → –았/었는데 (만났는데). Ojo a las irregulares: 멀다 → 먼데 (la ㄹ cae) y 덥다 → 더운데 (irregular en ㅂ, como 더워요).",
+  "structure": [
+    {
+      "kr": "Adj(vocal)–ㄴ데",
+      "es": "adjetivo vocal + «pero/matiz»",
+      "glue": "–ㄴ데",
+      "result": "예쁘다 → 예쁜데"
+    },
+    {
+      "kr": "Adj(consonante)–은데",
+      "es": "adjetivo consonante + «pero/matiz»",
+      "glue": "–은데",
+      "result": "높다 → 높은데"
+    },
+    {
+      "kr": "V–는데 / V–았/었는데",
+      "es": "verbo presente/pasado",
+      "glue": "–는데 / –았/었는데",
+      "result": "읽다 → 읽는데; 만나다 → 만났는데"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "낮에는 차가 많은데 밤에는 차가 없어요.",
+      "es": "Por el día hay muchos coches, pero por la noche no hay ninguno."
+    },
+    {
+      "kr": "저는 오빠는 있는데 언니는 없어요.",
+      "es": "Tengo hermano mayor, pero no hermana mayor."
+    },
+    {
+      "kr": "노래는 못하는데 춤은 잘 춰요.",
+      "es": "No sé cantar, pero bailo bien."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "왜 그 시장에 안 가요?",
+        "es": "¿Por qué no vas a ese mercado?"
+      },
+      {
+        "speaker": "B",
+        "kr": "가격은 싼데 너무 멀어요.",
+        "es": "Los precios son baratos, pero está demasiado lejos."
+      },
+      {
+        "speaker": "A",
+        "kr": "회사가 어때요?",
+        "es": "¿Qué tal tu empresa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "일은 많은데 월급은 적어요.",
+        "es": "Hay mucho trabajo, pero el sueldo es bajo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "가격",
+      "es": "precio",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "멀다",
+      "es": "estar lejos",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "월급",
+      "es": "sueldo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "노래",
+      "es": "canción",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "춤",
+      "es": "baile",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U4-03",
+      "note": "–지만 también significa «pero», sin el matiz explicativo de –(으)ㄴ/는데"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué forma se usa con un adjetivo de vocal final (예쁘다)?",
+      "options": [
+        "예쁜데",
+        "예쁘는데",
+        "예쁘은데",
+        "예쁘었는데"
+      ],
+      "answer": "예쁜데",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué forma se usa con un verbo en presente (읽다)?",
+      "options": [
+        "읽는데",
+        "읽은데",
+        "읽ㄴ는데",
+        "읽는데요"
+      ],
+      "answer": "읽는데",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 왜 그 시장에 안 가요? — 가격은 싼___ 너무 멀어요.",
+      "answer": "가격은 싼데 너무 멀어요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Tengo hermano mayor, pero no hermana mayor.»",
+      "answer": "저는 오빠는 있는데 언니는 없어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "–(으)ㄴ/는데 ① expresa…",
+      "options": [
+        "contraste con matiz explicativo («pero»)",
+        "elección («o»)",
+        "enumeración («y»)",
+        "causa («porque»)"
+      ],
+      "answer": "contraste con matiz explicativo («pero»)",
+      "id": "ex-5"
+    }
+  ]
+}

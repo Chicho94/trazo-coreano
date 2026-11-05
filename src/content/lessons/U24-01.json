@@ -1,0 +1,189 @@
+{
+  "id": "g-106",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Irregularidad en ㅡ",
+  "titleKr": "'ㅡ' 불규칙",
+  "bookPage": 326,
+  "audioTrack": 213,
+  "source": "Grammar in Use · Beginner U24-01",
+  "prerequisites": [
+    "g-105"
+  ],
+  "explanation": "Con raíces de verbos y adjetivos que terminan en ㅡ, esta vocal se omite sin excepción al añadir una terminación que empieza con 아/어. La vocal que precedía a ㅡ determina si se usa 아 u 어: si era ㅏ u ㅗ se usa 아, en caso contrario 어. Con raíces monosílabas donde ㅡ es la única vocal, se añade 어 tras omitir ㅡ.",
+  "structure": [
+    {
+      "kr": "바쁘다 + –아요 → 바빠요",
+      "glue": "ㅏ precede a ㅡ → –아요",
+      "result": "estar ocupado",
+      "es": "estar ocupado"
+    },
+    {
+      "kr": "예쁘다 + –어서 → 예뻐서",
+      "glue": "ㅖ precede a ㅡ → –어서",
+      "result": "ser bonito",
+      "es": "ser bonito"
+    },
+    {
+      "kr": "크다 + –었어요 → 컸어요",
+      "glue": "raíz monosílaba → –었어요",
+      "result": "ser grande",
+      "es": "ser grande"
+    },
+    {
+      "kr": "민우 씨는 요즘 많이 바빠요",
+      "glue": "바쁘다 → 바빠요",
+      "result": "Minu está muy ocupado estos días",
+      "es": "Minu está muy ocupado estos días"
+    },
+    {
+      "kr": "불 좀 꺼 주세요",
+      "glue": "끄다 → 꺼 주세요",
+      "result": "Por favor apaga la luz",
+      "es": "Por favor apaga la luz"
+    },
+    {
+      "kr": "배가 고파요",
+      "glue": "고프다 → 고파요",
+      "result": "Tengo hambre",
+      "es": "Tengo hambre"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "영화가 너무 슬퍼서 울고 있어요",
+      "es": "Estoy llorando porque la película era muy triste"
+    },
+    {
+      "kr": "날씨가 나빠서 소풍을 못 갔어요",
+      "es": "Como hizo mal tiempo no pude ir de excursión"
+    },
+    {
+      "kr": "배가 많이 아팠어요. 그래서 학교에 못 왔어요",
+      "es": "Me dolía mucho la barriga, así que no pude venir a la escuela"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "하미 씨, 지금 울어요?",
+        "es": "Hami, ¿estás llorando?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 영화가 너무 슬퍼서 울고 있어요.",
+        "es": "Sí, estoy llorando porque la película era muy triste."
+      },
+      {
+        "speaker": "A",
+        "kr": "주말에 소풍 잘 갔다 왔어요?",
+        "es": "¿Disfrutaste la excursión del fin de semana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 날씨가 나빠서 소풍을 못 갔어요.",
+        "es": "No, hizo mal tiempo así que no pude ir."
+      },
+      {
+        "speaker": "A",
+        "kr": "어제 왜 학교에 안 왔어요?",
+        "es": "¿Por qué no viniste ayer a la escuela?"
+      },
+      {
+        "speaker": "B",
+        "kr": "배가 많이 아팠어요. 그래서 학교에 못 왔어요.",
+        "es": "Me dolía mucho la barriga, así que no pude venir."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "바쁘다",
+      "es": "estar ocupado",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "고프다",
+      "es": "tener hambre/sed",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "아프다",
+      "es": "doler, estar enfermo",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "끄다",
+      "es": "apagar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "슬프다",
+      "es": "ser triste",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "소풍",
+      "es": "excursión, picnic",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tabla: 예쁘다→예뻐요/예뻤어요/예뻐서, 바쁘다→바빠요/바빴어요, 아프다→아파요/아팠어요, 고프다→고파요/고팠어요, 크다→커요/컸어요, 나쁘다→나빠요/나빴어요, 쓰다→써요/썼어요, 끄다→꺼요/꺼서. Con terminaciones que no empiezan en 아/어 (–고, –(스)ㅂ니다) la ㅡ se mantiene: 바쁘고, 바쁩니다."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (바쁘다 + –아요)",
+      "options": [
+        "바빠요",
+        "바빠아요",
+        "바쁘어요"
+      ],
+      "answer": "바빠요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (크다 + –었어요)",
+      "options": [
+        "컸어요",
+        "크었어요",
+        "커었어요"
+      ],
+      "answer": "컸어요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 배가 고___요. (Tengo hambre)",
+      "answer": "파",
+      "hint": "고프다 → 고파요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: (끄다) 불 좀 꺼 주세요 — escribe la forma 꺼",
+      "answer": "꺼",
+      "hint": "끄다 + –어 주세요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "날씨가 나빠서 소풍을 못 갔어요",
+      "es": "Como hizo mal tiempo no pude ir de excursión",
+      "id": "ex-5",
+      "prompt": "날씨가 나빠서 소풍을 못 갔어요",
+      "answer": "Como hizo mal tiempo no pude ir de excursión"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "id": "g-093",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Estado continuado V–아/어 있다",
+  "titleKr": "V–아/어 있다",
+  "bookPage": 287,
+  "audioTrack": 187,
+  "source": "Grammar in Use · Beginner U19-02",
+  "prerequisites": [
+    "g-092"
+  ],
+  "explanation": "–아/어 있다 expresa el estado continuado de una acción completada; equivale al '-ado/-ido' en español ('está sentado', 'está abierto'). Se usa a menudo con verbos pasivos como 열리다 (estar abierto), 닫히다 (estar cerrado), 켜지다 (estar encendido), 꺼지다 (estar apagado), 떨어지다 (estar caído) y 놓이다 (estar puesto/colocado).",
+  "structure": [
+    {
+      "kr": "선생님이 서 있어요",
+      "glue": "서다 + –아 있어요 → 서 있어요",
+      "result": "El profesor está de pie",
+      "es": "El profesor está de pie"
+    },
+    {
+      "kr": "학생들이 앉아 있어요",
+      "glue": "앉다 + –아 있어요 → 앉아 있어요",
+      "result": "Los estudiantes están sentados",
+      "es": "Los estudiantes están sentados"
+    },
+    {
+      "kr": "환자들이 병원에 누워 있어요",
+      "glue": "눕다 + –아 있어요 → 누워 있어요",
+      "result": "Los pacientes están tumbados en el hospital",
+      "es": "Los pacientes están tumbados en el hospital"
+    },
+    {
+      "kr": "우산에 이름이 써 있어요",
+      "glue": "쓰다 + –어 있어요 → 써 있어요",
+      "result": "Su nombre está escrito en el paraguas",
+      "es": "Su nombre está escrito en el paraguas"
+    },
+    {
+      "kr": "문이 닫혀 있어요",
+      "glue": "닫히다 + –아 있어요",
+      "result": "La puerta está cerrada",
+      "es": "La puerta está cerrada"
+    },
+    {
+      "kr": "가 있어요 / 와 있어요",
+      "glue": "가다/오다 + –아 있어요",
+      "result": "está yendo / está aquí (ha venido)",
+      "es": "está yendo / está aquí (ha venido)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "지갑을 잃어버렸어요. 돈하고 카드가 들어 있었어요",
+      "es": "Perdí la cartera. Dentro había dinero y tarjetas"
+    },
+    {
+      "kr": "학교 앞에 광고가 붙어 있었어요",
+      "es": "Había un anuncio puesto frente a la escuela"
+    },
+    {
+      "kr": "문이 닫혀 있어요",
+      "es": "La puerta está cerrada"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "지갑을 잃어버렸어요.",
+        "es": "Perdí la cartera."
+      },
+      {
+        "speaker": "B",
+        "kr": "어떻게 해요? 지갑 안에 뭐가 들어 있었어요?",
+        "es": "¿Qué vas a hacer? ¿Había algo dentro de la cartera?"
+      },
+      {
+        "speaker": "A",
+        "kr": "돈하고 카드가 들어 있었어요.",
+        "es": "Dentro había dinero y tarjetas."
+      },
+      {
+        "speaker": "A",
+        "kr": "하숙집을 어떻게 찾았어요?",
+        "es": "¿Cómo encontraste la pensión?"
+      },
+      {
+        "speaker": "B",
+        "kr": "학교 앞에 광고가 붙어 있었어요.",
+        "es": "Había un anuncio puesto frente a la escuela."
+      },
+      {
+        "speaker": "A",
+        "kr": "왜 식당에 안 들어가요?",
+        "es": "¿Por qué no entras al restaurante?"
+      },
+      {
+        "speaker": "B",
+        "kr": "문이 닫혀 있어요.",
+        "es": "Está cerrado."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "지갑",
+      "es": "cartera",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "하숙집",
+      "es": "pensión (alojamiento)",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "광고",
+      "es": "anuncio",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "닫히다",
+      "es": "estar cerrado",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "붙어 있다",
+      "es": "estar pegado/puesto",
+      "pos": "frase",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Con verbos de 'ponerse/llevar' (입다, 신다, 쓰다) se usa –고 있다, no –아/어 있다: 우리 동생은 코트를 입고 있어요 (X 입어 있어요), 운을 신고 있어요, 모자를 쓰고 있어요, 가방을 들고 있어요, 넥타이를 매고 있어요. –아/어 있다 solo se usa con verbos que no requieren objeto directo: 창문을 열었어요. 그래서 창문이 열어 있어요 (O) / 창문을 열어 있어요 (X). Diferencia: –고 있다 = acción en curso (앉고 있다 'en el proceso de sentarse'); –아/어 있다 = estado resultante (앉아 있다 'sigue sentado')."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'Los estudiantes están sentados'",
+      "options": [
+        "학생들이 앉아 있어요",
+        "학생들이 앉고 있어요",
+        "학생들이 앉어 있어요"
+      ],
+      "answer": "학생들이 앉아 있어요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cómo se dice 'llevo puesto un abrigo'?",
+      "options": [
+        "코트를 입고 있어요",
+        "코트를 입어 있어요",
+        "코트를 입고 있어 있다"
+      ],
+      "answer": "코트를 입고 있어요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 문이 ___ 있어요 (estar cerrado)",
+      "answer": "닫혀",
+      "hint": "닫히다 + –아 있어요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'El profesor está de pie' (선생님이 ___ 있어요)",
+      "answer": "서",
+      "hint": "서다 + –아 있어요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "학교 앞에 광고가 붙어 있었어요",
+      "es": "Había un anuncio puesto frente a la escuela",
+      "id": "ex-5",
+      "prompt": "학교 앞에 광고가 붙어 있었어요",
+      "answer": "Había un anuncio puesto frente a la escuela"
+    }
+  ]
+}

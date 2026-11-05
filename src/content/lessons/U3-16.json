@@ -1,0 +1,56 @@
+{
+  "id": "g-030",
+  "type": "grammar",
+  "title": "Cantidad alta: (이)나 ②",
+  "level": "beginner",
+  "prerequisites": ["g-029"],
+  "source": "Grammar in Use · Beginner U3-16",
+  "titleKr": "N(이)나 ②",
+  "explanation": "(이)나 ② indica que una cantidad es MAYOR de lo esperado o normal: «hasta/no menos de»: 친구를 두 시간이나 기다렸어요 «esperé a mi amigo hasta dos horas», 아이가 여덟 명이나 있어요 «tienen nada menos que ocho hijos». Se añade tras números, cantidades y clasificadores. Contraste con 밖에 (menos de lo esperado, en negativa): 시간이 10분밖에 없어요 vs 시간이 30분이나 있어요.",
+  "examples": [
+    { "kr": "친구를 두 시간이나 기다렸어요.", "es": "Esperé a mi amigo nada menos que dos horas." },
+    { "kr": "사과가 맛있어요. 그래서 열 개나 먹었어요.", "es": "Las manzanas estaban ricas, así que comí hasta diez." },
+    { "kr": "아이가 여덟 명이나 있어요.", "es": "Tienen ocho hijos (¡tantos!)." }
+  ],
+  "structure": [
+    { "kr": "두 시간이나", "es": "cantidad + 이나", "glue": "hora/cantidad + (이)나", "result": "두 시간이나 기다렸어요" },
+    { "kr": "열 개나", "es": "clasificador + 나", "glue": "número + 명/개 + 나", "result": "열 개나 먹었어요" },
+    { "kr": "5대나 있어요", "es": "más de lo esperado", "glue": "수량 + 나", "result": "차가 5대나 있어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "어제 술을 많이 마셨어요?", "es": "¿Bebiste mucho ayer?" },
+      { "speaker": "B", "kr": "네, 맥주를 열 병이나 마셨어요.", "es": "Sí, me tomé nada menos que diez botellas de cerveza." },
+      { "speaker": "A", "kr": "기차 시간이 얼마나 남았어요?", "es": "¿Cuánto queda para el tren?" },
+      { "speaker": "B", "kr": "30분이나 남았어요.", "es": "Queda aún media hora entera." },
+      { "speaker": "A", "kr": "마틴 씨는 자동차가 많아요?", "es": "¿Tiene muchos coches Martin?" },
+      { "speaker": "B", "kr": "네, 5대나 있어요.", "es": "Sí, tiene nada menos que cinco." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "맥주", "es": "cerveza", "pos": "sustantivo", "fromExample": true },
+    { "kr": "병", "es": "botella (clasificador)", "pos": "clasificador", "fromExample": true },
+    { "kr": "자동차", "es": "coche", "pos": "sustantivo", "fromExample": true },
+    { "kr": "대", "es": "clasificador (vehículos)", "pos": "clasificador", "fromExample": true },
+    { "kr": "명", "es": "clasificador (personas)", "pos": "clasificador", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-13", "note": "밖에 = cantidad menor de lo esperado (negativo); (이)나 ② = mayor de lo esperado." },
+    { "ref": "U3-15", "note": "(이)나 ① = «o» entre opciones." }
+  ],
+  "difficulty": "core",
+  "bookPage": 107,
+  "audioTrack": 62,
+  "items": [
+    { "id": "g030-ex1", "kind": "multiple-choice", "prompt": "«30분이나 남았어요» implica que…", "answer": "queda bastante tiempo, más de lo esperado", "options": ["queda bastante tiempo, más de lo esperado", "apenas queda tiempo", "no queda tiempo", "el tiempo se acabó"] },
+    { "id": "g030-ex2", "kind": "hangul-writing", "prompt": "Escribe «comí hasta diez manzanas» (열 개).", "answer": "사과를 열 개나 먹었어요." },
+    { "id": "g030-ex3", "kind": "multiple-choice", "prompt": "El matiz de (이)나 ② es…", "answer": "la cantidad supera lo normal o esperado", "options": ["la cantidad supera lo normal o esperado", "la cantidad es exacta", "la cantidad es mínima", "solo alternativa entre dos opciones"] },
+    { "id": "g030-ex4", "kind": "dialogue-completion", "prompt": "B: se tomó diez botellas de cerveza (맥주를 열 병).", "answer": "네, 맥주를 열 병이나 마셨어요." },
+    { "id": "g030-ex5", "kind": "multiple-choice", "prompt": "¿Cuál expresa «menos de lo esperado»?", "answer": "책이 두 권밖에 없어요.", "options": ["책이 두 권밖에 없어요.", "책이 두 권이나 있어요.", "책이 두 권만 있어요.", "책이 두 권도 있어요."] }
+  ],
+  "differenceNote": "밖에: «apenas/poco más de» con negación (커피가 조금밖에 없어요 «queda solo un poco de café»). (이)나 ②: «hasta/tan alto como» con sorpresa positiva (커피가 여섯 잔이나 있어요 «hay hasta seis tazas de café»). La misma cifra cambia de matiz según la perspectiva: 80점밖에 못 받았어요 (para quien saca 90) vs 80점이나 받았어요 (para quien saca 70).",
+  "usageNotes": [
+    "Se traduce por «hasta / nada menos que / tan … como» según el contexto.",
+    "Aparece mucho con tiempos (두 시간이나) y conteos (열 명이나)."
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "id": "c-011",
+  "type": "conversation",
+  "title": "Quedar: propuestas y excusas",
+  "titleKr": "약속",
+  "level": "beginner",
+  "prerequisites": [
+    "g-066"
+  ],
+  "source": "King Sejong 1 · U9",
+  "bookPage": 120,
+  "explanation": "V–(으)ㄹ까요? abre la propuesta (만날까요? ¿quedamos?) y V–(으)ㄹ 거예요 anuncia el plan (갈 거예요, iré). Para rechazar sin mala cara: 미안해요. 일이 있어요 (lo siento, tengo cosas que hacer).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "수진 씨, 내일 우리 열세 시에 만날까요?",
+        "es": "Sujin, ¿quedamos mañana a la una?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "한 시는 어때요? 열세 시는 조금 빨라요.",
+        "es": "¿Qué tal a la una? Las doce y media son un poco pronto."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "좋아요. 한 시에 만나요.",
+        "es": "Vale. Quedamos a la una."
+      },
+      {
+        "speaker": "민수",
+        "kr": "우리 내일 같이 쇼핑할까요?",
+        "es": "¿Vamos de compras juntos mañana?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "미안해요. 저는 일이 있어요. 토요일은 괜찮아요.",
+        "es": "Lo siento. Tengo cosas que hacer. El sábado me viene bien."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "약속",
+      "es": "cita / plan"
+    },
+    {
+      "kr": "내일",
+      "es": "mañana"
+    },
+    {
+      "kr": "같이",
+      "es": "juntos"
+    },
+    {
+      "kr": "만나다",
+      "es": "quedar"
+    },
+    {
+      "kr": "쇼핑하다",
+      "es": "ir de compras"
+    },
+    {
+      "kr": "일",
+      "es": "asunto / trabajo"
+    },
+    {
+      "kr": "일이 있어요",
+      "es": "tengo algo que hacer"
+    },
+    {
+      "kr": "빠르다",
+      "es": "ser temprano / rápido"
+    },
+    {
+      "kr": "괜찮아요",
+      "es": "está bien / me va bien"
+    },
+    {
+      "kr": "미안해요",
+      "es": "lo siento"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—우리 내일 같이 쇼핑할까요? —___ (Lo siento, tengo algo que hacer.)",
+      "answer": "미안해요. 일이 있어요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U9: ¿a qué hora quedan finalmente?",
+      "answer": "한 시",
+      "options": [
+        "한 시",
+        "열두 시",
+        "두 시",
+        "세 시"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «토요일은 괜찮아요»?",
+      "answer": "El sábado me viene bien.",
+      "options": [
+        "El sábado me viene bien.",
+        "El sábado estoy ocupado.",
+        "Hoy no puedo.",
+        "¿Qué tal el sábado?"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Propón quedar mañana.",
+      "answer": "내일 만날까요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la propuesta correcta? ‘¿Vamos juntos?’",
+      "answer": "같이 갈까요?",
+      "options": [
+        "같이 갈까요?",
+        "같이 가요.",
+        "같이 갔어요.",
+        "같이 가세요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-066",
+      "note": "–(으)ㄹ까요? — propuesta"
+    },
+    {
+      "ref": "g-009",
+      "note": "Futuro –(으)ㄹ 거예요"
+    },
+    {
+      "ref": "g-071",
+      "note": "겠어요 — intención"
+    }
+  ]
+}

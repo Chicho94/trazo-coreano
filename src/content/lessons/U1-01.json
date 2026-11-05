@@ -1,0 +1,85 @@
+{
+  "id": "g-006",
+  "type": "grammar",
+  "title": "Presente formal –(스)ㅂ니다",
+  "level": "beginner",
+  "prerequisites": ["g-005"],
+  "source": "Grammar in Use · Beginner U1-01",
+  "titleKr": "A/V–(스)ㅂ니다",
+  "explanation": "La forma de cortesía formal del presente: se usa con desconocidos, jefes, profesores y en situaciones muy protocolarias. La regla se decide mirando la última letra de la raíz del verbo o adjetivo: si termina en VOCAL se añade -ㅂ니다 (declaración) o -ㅂ니까? (pregunta): 가다→갑니다, 이다→입니다, 아니다→아닙니다. Si termina en CONSONANTE se añade -습니다 / -습니까?: 먹다→먹습니다, 읽다→읽습니다. Ojo con 만듭니다: el final ㅂ de la raíz se mantiene antes de -습니다.",
+  "examples": [
+    { "kr": "학교에 갑니다.", "es": "Voy a la escuela." },
+    { "kr": "아침을 먹습니까? / 네, 먹습니다.", "es": "¿Desayunas? / Sí, desayuno." },
+    { "kr": "저는 회사원입니다.", "es": "Soy oficinista." }
+  ],
+  "structure": [
+    { "kr": "갑니다", "es": "raíz termina en vocal", "glue": "가 + ㅂ니다", "result": "학교에 갑니다" },
+    { "kr": "먹습니다", "es": "raíz termina en consonante", "glue": "먹 + 습니다", "result": "아침을 먹습니다" },
+    { "kr": "갑니까?", "es": "pregunta (vocal)", "glue": "가 + ㅂ니까?", "result": "학교에 갑니까?" },
+    { "kr": "먹습니까?", "es": "pregunta (consonante)", "glue": "먹 + 습니까?", "result": "아침을 먹습니까?" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "학교에 갑니까?", "es": "¿Va a la escuela?" },
+      { "speaker": "B", "kr": "네, 학교에 갑니다.", "es": "Sí, voy a la escuela." },
+      { "speaker": "A", "kr": "아침을 먹습니까?", "es": "¿Desayuna?" },
+      { "speaker": "B", "kr": "네, 먹습니다.", "es": "Sí, desayuno." },
+      { "speaker": "A", "kr": "운동을 합니까?", "es": "¿Hace ejercicio?" },
+      { "speaker": "B", "kr": "네, 운동을 합니다.", "es": "Sí, hago ejercicio." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "학교", "es": "escuela", "pos": "sustantivo", "fromExample": true },
+    { "kr": "아침", "es": "desayuno / mañana", "pos": "sustantivo", "fromExample": true },
+    { "kr": "운동", "es": "ejercicio / deporte", "pos": "sustantivo", "fromExample": true },
+    { "kr": "기다리다", "es": "esperar", "pos": "verbo", "fromExample": false },
+    { "kr": "읽다", "es": "leer", "pos": "verbo", "fromExample": false },
+    { "kr": "만나다", "es": "encontrarse", "pos": "verbo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "U1-02", "note": "La forma -아/어요 es la cortesía informal/polite del presente, la más usada en el día a día." },
+    { "ref": "GR-01", "note": "이다/아니다 conecta con esta forma formal: 입니다 / 아닙니다." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 42,
+  "audioTrack": 14,
+  "items": [
+    {
+      "id": "g006-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Cómo se conjuga 먹다 («comer») en presente formal?",
+      "answer": "먹습니다",
+      "options": ["먹습니다", "먹습니다요", "먹ㅂ니다", "먹아요"]
+    },
+    {
+      "id": "g006-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «¿Va a la escuela?» en presente formal.",
+      "answer": "학교에 갑니까?"
+    },
+    {
+      "id": "g006-ex3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué forma es correcta para 이다 («ser»)?",
+      "answer": "입니다",
+      "options": ["입니다", "입슴니다", "이ㅂ니다", "이습니다"]
+    },
+    {
+      "id": "g006-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «아침을 먹습니까?» afirmando que sí desayuna.",
+      "answer": "네, 먹습니다."
+    },
+    {
+      "id": "g006-ex5",
+      "kind": "hangul-writing",
+      "prompt": "Conjuga «esperar» (기다리다) en presente formal declarativo.",
+      "answer": "기다립니다",
+      "hint": "La raíz 기다리- termina en vocal → -ㅂ니다."
+    }
+  ],
+  "usageNotes": [
+    "Esta forma se oye mucho en noticias, anuncios, presentaciones y militares; en la calle se usa -아/어요.",
+    "Para las preguntas en formal solo cambia la terminación: -ㅂ니까? / -습니까?"
+  ]
+}

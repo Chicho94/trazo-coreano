@@ -1,0 +1,189 @@
+{
+  "id": "g-112",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Irregularidad en ㅅ",
+  "titleKr": "'ㅅ' 불규칙",
+  "bookPage": 342,
+  "audioTrack": 225,
+  "source": "Grammar in Use · Beginner U24-07",
+  "prerequisites": [
+    "g-111"
+  ],
+  "explanation": "En algunas raíces de verbos y adjetivos que terminan en ㅅ, esta consonante se omite al añadir una terminación que empieza con vocal.",
+  "structure": [
+    {
+      "kr": "잇다 + –어요 → 이어요",
+      "glue": "ㅅ se omite",
+      "result": "conectar, enlazar",
+      "es": "conectar, enlazar"
+    },
+    {
+      "kr": "짓다 + –을 거예요 → 지을 거예요",
+      "glue": "ㅅ se omite",
+      "result": "construiré",
+      "es": "construiré"
+    },
+    {
+      "kr": "모기가 물어서 눈이 부었어요",
+      "glue": "붓다 → 부었어요",
+      "result": "Un mosquito me picó y se me hinchó el ojo",
+      "es": "Un mosquito me picó y se me hinchó el ojo"
+    },
+    {
+      "kr": "커피와 크림, 설탕을 넣고 저어요",
+      "glue": "젓다 → 저어요",
+      "result": "Pongo café, nata y azúcar en la taza y lo remuevo",
+      "es": "Pongo café, nata y azúcar en la taza y lo remuevo"
+    },
+    {
+      "kr": "어느 옷이 더 나아요?",
+      "glue": "낫다 → 나아요",
+      "result": "¿Qué ropa es mejor?",
+      "es": "¿Qué ropa es mejor?"
+    },
+    {
+      "kr": "잇습니다 / 잇고 / 이어요 / 이었어요 / 이어서 / 이으면",
+      "glue": "tabla 잇다",
+      "result": "conectar (formas)",
+      "es": "conectar (formas)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "아이 이름을 누가 지었어요?",
+      "es": "¿Quién puso nombre al niño?"
+    },
+    {
+      "kr": "감기 다 나았어요? — 네, 이제 괜찮아요",
+      "es": "¿Ya se te pasó el resfriado? — Sí, ya estoy bien"
+    },
+    {
+      "kr": "이 단어는 중요하니까 단어 밑에 줄을 그으세요",
+      "es": "Esta palabra es importante, subráyala"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "아이 이름을 누가 지었어요?",
+        "es": "¿Quién puso nombre al niño?"
+      },
+      {
+        "speaker": "B",
+        "kr": "할아버지가 지어 주셨어요.",
+        "es": "Su abuelo le puso el nombre."
+      },
+      {
+        "speaker": "A",
+        "kr": "감기 다 나았어요?",
+        "es": "¿Ya se te pasó el resfriado?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 이제 괜찮아요.",
+        "es": "Sí, ahora estoy bien."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 단어는 중요하니까 단어 밑에 줄을 그으세요.",
+        "es": "Esta palabra es importante, subráyala."
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 알겠습니다.",
+        "es": "Vale, lo haré."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "부다",
+      "es": "hincharse / servir (líquido)",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "젓다",
+      "es": "remover, batir",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "낫다",
+      "es": "curarse / ser mejor",
+      "pos": "verbo/adj",
+      "fromExample": true
+    },
+    {
+      "kr": "짓다",
+      "es": "nombrar, construir, escribir",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "그다",
+      "es": "dibujar (una línea)",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "줄을 그다",
+      "es": "subrayar",
+      "pos": "frase",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tabla: 잇다→잇습니다/이어요/이었어요/이어서/이으면, 낫다→낫습니다/나아요/나았어요/나아서/나으면, 붓다→붓습니다/부어요/부었어요/부어서/부으면, 긋다→긋습니다/그어요/그었어요/그어서/그으면, 젓다→젓습니다/저어요/저었어요/저어서/저으면, 짓다→짓습니다/지어요/지었어요/지어서/지으면. Las vocales no se combinan tras la omisión (X 저요, X 나요). Regular (sin cambio): 벗다→벗어요, 웃다→웃어요, 씻다→씻어요."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (낫다 + –아요)",
+      "options": [
+        "나아요",
+        "나요",
+        "낫아요"
+      ],
+      "answer": "나아요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (짓다 + –을 거예요)",
+      "options": [
+        "지을 거예요",
+        "짓을 거예요",
+        "지을을 거예요"
+      ],
+      "answer": "지을 거예요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 모기가 물어서 눈이 부___어요 (hinchado)",
+      "answer": "었",
+      "hint": "붓다 → 부었어요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: (긋다) 단어 밑에 줄을 그___세요 (subraye)",
+      "answer": "으",
+      "hint": "긋다 + –(으)세요 → 그으세요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "이 단어는 중요하니까 단어 밑에 줄을 그으세요",
+      "es": "Esta palabra es importante, subráyala",
+      "id": "ex-5",
+      "prompt": "이 단어는 중요하니까 단어 밑에 줄을 그으세요",
+      "answer": "Esta palabra es importante, subráyala"
+    }
+  ]
+}

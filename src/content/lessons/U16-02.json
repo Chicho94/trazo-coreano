@@ -1,0 +1,156 @@
+{
+  "id": "g-082",
+  "type": "grammar",
+  "title": "V–(으)려면",
+  "titleKr": "농구를 잘하려면 점프를 잘해야 돼요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-081"
+  ],
+  "source": "Grammar in Use · Beginner U16-02",
+  "bookPage": 255,
+  "audioTrack": 165,
+  "difficulty": "core",
+  "explanation": "–(으)려면 es la forma corta de –(으)려고 하면. Se usa con verbos para expresar un plan o intención en la primera cláusula y la condición necesaria para cumplirlo en la segunda («si quieres / si tu intención es…, entonces…»). En la segunda cláusula son comunes: –아/어야 해요/돼요, –(으)면 돼요, –(으)세요, 이/가 필요해요, –는 게 좋아요. Raíz en vocal o ㄹ → –려면; raíz en consonante → –으려면.",
+  "structure": [
+    {
+      "kr": "가다 + 려면",
+      "es": "ir",
+      "glue": "+",
+      "result": "가려면"
+    },
+    {
+      "kr": "먹다 + 으려면",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹으려면"
+    },
+    {
+      "kr": "살다 + 려면",
+      "es": "vivir",
+      "glue": "+",
+      "result": "살려면"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "농구를 잘하려면 점프를 잘해야 돼요.",
+      "es": "Si quieres jugar bien al baloncesto, tienes que saltar bien."
+    },
+    {
+      "kr": "동대문에 가려면 지하철 4호선을 타세요.",
+      "es": "Si quieres ir a Dongdaemun, toma la línea 4 del metro."
+    },
+    {
+      "kr": "이 선생님을 만나려면 월요일에 학교로 가세요.",
+      "es": "Si quieres ver al profesor Lee, ven a la escuela el lunes."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "한국말을 잘하고 싶어요.",
+        "es": "Quiero hablar bien coreano."
+      },
+      {
+        "speaker": "B",
+        "kr": "한국말을 잘하려면 매일 한국말로만 이야기하세요.",
+        "es": "Si quieres hablar bien coreano, habla solo en coreano cada día."
+      },
+      {
+        "speaker": "A",
+        "kr": "펜을 자주 잃어버려요.",
+        "es": "A menudo pierdo mi bolígrafo."
+      },
+      {
+        "speaker": "B",
+        "kr": "잃어버리지 않으려면 펜에 이름을 쓰세요.",
+        "es": "Si no quieres perderlo, escribe tu nombre en el bolígrafo."
+      },
+      {
+        "speaker": "A",
+        "kr": "사장님, 이 회사에서 일하고 싶습니다.",
+        "es": "Presidente, quiero trabajar en su empresa."
+      },
+      {
+        "speaker": "B",
+        "kr": "우리 회사에서 일하려면 한국말도 잘하고 컴퓨터도 잘해야 합니다.",
+        "es": "Si quieres trabajar en nuestra empresa, tienes que hablar bien coreano y usar bien el ordenador."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "점프",
+      "es": "salto",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "호선",
+      "es": "línea (metro)",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "잃어버리다",
+      "es": "perder",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)려면 solo va con verbos (la intención de hacer algo); para condiciones con adjetivos se usa A/V–(으)면."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-081",
+      "note": "A/V–(으)면: condición general"
+    },
+    {
+      "ref": "g-083",
+      "note": "A/V–아/어도: aunque"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Si quieres ir a Dongdaemun, toma la línea 4 del metro.»",
+      "options": [
+        "동대문에 가려면 지하철 4호선을 타세요.",
+        "동대문에 가면 지하철 4호선을 타세요.",
+        "동대문에 가고 지하철 4호선을 타세요.",
+        "동대문에 가서 지하철 4호선을 타세요."
+      ],
+      "answer": "동대문에 가려면 지하철 4호선을 타세요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Si no quieres perder el bolígrafo, escribe tu nombre en él.»",
+      "options": [
+        "잃어버리지 않으려면 펜에 이름을 쓰세요.",
+        "잃어버리지 않으면 펜에 이름을 쓰세요.",
+        "잃어버리지 않고 펜에 이름을 쓰세요.",
+        "잃어버리지 않아서 펜에 이름을 쓰세요."
+      ],
+      "answer": "잃어버리지 않으려면 펜에 이름을 쓰세요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 농구를 잘하___ 점프를 잘해야 돼요.",
+      "answer": "려면",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "농구를 잘하려면 점프를 잘해야 돼요.",
+      "es": "Si quieres jugar bien al baloncesto, tienes que saltar bien.",
+      "id": "ex-4",
+      "prompt": "농구를 잘하려면 점프를 잘해야 돼요.",
+      "answer": "Si quieres jugar bien al baloncesto, tienes que saltar bien."
+    }
+  ]
+}

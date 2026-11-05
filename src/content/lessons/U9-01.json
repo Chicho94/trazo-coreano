@@ -1,0 +1,169 @@
+{
+  "id": "g-059",
+  "type": "grammar",
+  "title": "Razón y causa: A/V–아/어서 ②",
+  "titleKr": "–아/어서",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-058"
+  ],
+  "source": "Grammar in Use · Beginner U9-01",
+  "bookPage": 188,
+  "audioTrack": 119,
+  "explanation": "En esta segunda función, –아/어서 expresa que la información de la primera cláusula es la razón o causa de la segunda: equivale a «porque / debido a / como…». Misma conjugación que –아/어서 ① (raíz ㅏ/ㅗ → –아서; otras vocales → –어서; 하다 → 해서; 이다 → 이어서, coloquial 이라서). Restricciones: no se usa en oraciones imperativas ni propositivas (para ello usa –(으)니까: 이 신발은 크니까 다른 신발을 보여 주세요), y los marcadores de tiempo –았/었– y –겠– no pueden ir antes de –아/어서 (✗먹었어서 ✓먹어서).",
+  "structure": [
+    {
+      "kr": "A/V–아/어서 + resultado",
+      "es": "«como/porque…, …»",
+      "glue": "–아/어서",
+      "result": "바빠서 시간이 없어요 (estoy ocupado, así que no tengo tiempo)"
+    },
+    {
+      "kr": "이다 → 이어서/이라서",
+      "es": "ser + causa",
+      "glue": "이어서/이라서",
+      "result": "학생이라서 돈이 없어요 (porque soy estudiante…)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "만나서 반갑습니다.",
+      "es": "Encantado de conocerte."
+    },
+    {
+      "kr": "기분이 좋아서 춤을 췄어요.",
+      "es": "Estaba de tan buen humor que bailé."
+    },
+    {
+      "kr": "늦어서 죄송합니다.",
+      "es": "Perdón por llegar tarde."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "토요일에 시간이 있어요?",
+        "es": "¿Tienes tiempo el sábado?"
+      },
+      {
+        "speaker": "B",
+        "kr": "이번 주는 바빠서 시간이 없어요.",
+        "es": "Esta semana estoy ocupado y no tengo tiempo."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 옷을 왜 안 입어요?",
+        "es": "¿Por qué no te pones esta ropa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "그 옷은 작아서 못 입어요.",
+        "es": "Esa ropa es tan pequeña que no me la puedo poner."
+      },
+      {
+        "speaker": "A",
+        "kr": "집에 갈 때 버스를 타요?",
+        "es": "¿Coges el autobús cuando vuelves a casa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 퇴근 시간에는 차가 많아서 지하철을 타요.",
+        "es": "No, a la hora de salida del trabajo hay mucho tráfico, así que cojo el metro."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "퇴근",
+      "es": "salida del trabajo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "작다",
+      "es": "ser pequeño",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "반갑다",
+      "es": "estar contento de ver a alguien",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "늦다",
+      "es": "llegar tarde / ser tarde",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "기분",
+      "es": "humor / ánimo",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-04",
+      "note": "–아/어서 ① enlaza acciones en secuencia; aquí expresa razón o causa"
+    },
+    {
+      "ref": "U9-02",
+      "note": "–(으)니까 ① también expresa causa y sí permite imperativos y tiempo pasado"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Como estoy ocupado, no tengo tiempo»…",
+      "options": [
+        "바빠서 시간이 없어요.",
+        "바쁘니까 시간이 없어요.",
+        "바빴어서 시간이 없어요.",
+        "바쁘고서 시간이 없어요."
+      ],
+      "answer": "바빠서 시간이 없어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué NO puede ir antes de –아/어서?",
+      "options": [
+        "los marcadores de tiempo –았/었– y –겠–",
+        "la raíz del verbo",
+        "los adjetivos",
+        "los sustantivos"
+      ],
+      "answer": "los marcadores de tiempo –았/었– y –겠–",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 이 옷을 왜 안 입어요? — 그 옷은 작___ 못 입어요.",
+      "answer": "그 옷은 작아서 못 입어요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Perdón por llegar tarde.»",
+      "answer": "늦어서 죄송합니다.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "밥을 많이 먹어서 배가 아파요.",
+        "밥을 많이 먹었어서 배가 아파요.",
+        "밥을 많이 먹으서 배가 아파요.",
+        "밥을 많이 먹서 배가 아파요."
+      ],
+      "answer": "밥을 많이 먹어서 배가 아파요.",
+      "id": "ex-5"
+    }
+  ]
+}

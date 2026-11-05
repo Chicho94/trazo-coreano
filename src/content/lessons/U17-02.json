@@ -1,0 +1,156 @@
+{
+  "id": "g-085",
+  "type": "grammar",
+  "title": "A/V–(으)ㄹ 거예요 ② (suposición)",
+  "titleKr": "그 옷을 입으면 더울 거예요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-084"
+  ],
+  "source": "Grammar in Use · Beginner U17-02",
+  "bookPage": 262,
+  "audioTrack": 171,
+  "difficulty": "core",
+  "explanation": "–(으)ㄹ 거예요 ② expresa la suposición del hablante basada en una experiencia personal o en algo visto u oído que fundamenta la creencia («creo que / supongo que / estará»). Raíz en vocal o ㄹ → –ㄹ 거예요; raíz en consonante → –을 거예요. Para suposición en pasado se añade –았/었– delante: –았/었을 거예요.",
+  "structure": [
+    {
+      "kr": "사다 + ㄹ 거예요",
+      "es": "comprar",
+      "glue": "+",
+      "result": "살 거예요"
+    },
+    {
+      "kr": "먹다 + 을 거예요",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹을 거예요"
+    },
+    {
+      "kr": "퇴근하다 + 았을 거예요",
+      "es": "salir del trabajo (pasado)",
+      "glue": "+",
+      "result": "퇴근했을 거예요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "그 옷을 입으면 더울 거예요.",
+      "es": "Si te pones esa ropa, creo que tendrás calor."
+    },
+    {
+      "kr": "하영 씨에게는 볼라색 티셔츠가 잘 어울릴 거예요.",
+      "es": "Creo que a Hayeong le quedará bien una camiseta violeta."
+    },
+    {
+      "kr": "7시니까 덴 씨는 벌써 퇴근했을 거예요.",
+      "es": "Como son las 7, creo que Dane ya habrá salido del trabajo."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "여기에서 학교까지 버스가 있어요?",
+        "es": "¿Hay un bus de aquí a la escuela?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 그렇지만 자주 안 와서 지하철이 더 편할 거예요.",
+        "es": "Sí, pero como no pasa muy a menudo, creo que el metro será más cómodo."
+      },
+      {
+        "speaker": "A",
+        "kr": "덴 씨에게 음악 CD를 주면 좋아할까요?",
+        "es": "¿Crees que a Dane le gustaría si le regalo un CD de música?"
+      },
+      {
+        "speaker": "B",
+        "kr": "매일 음악을 들으면서 다니니까 좋아할 거예요.",
+        "es": "Como va escuchando música cada día, creo que le gustará."
+      },
+      {
+        "speaker": "A",
+        "kr": "요코 씨가 결혼했어요?",
+        "es": "¿Está casada Yoko?"
+      },
+      {
+        "speaker": "B",
+        "kr": "왼손에 반지를 끼었으니까 결혼했을 거예요.",
+        "es": "Como lleva un anillo en la mano izquierda, creo que está casada."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "볼라색",
+      "es": "violeta",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "어울리다",
+      "es": "quedar bien",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "퇴근하다",
+      "es": "salir del trabajo",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–겠어요 ② se basa en impresión directa (tiene pinta); –(으)ㄹ 거예요 ② se basa en experiencia o hechos (creo que, por eso). Pasado: 했을 거예요 «habrá hecho». –을 거예요 de suposición no se usa en preguntas; para preguntar se usa –(으)ㄹ까요?: ✗내가 이 옷을 입으면 멋있을 거예요? → ✓내가 이 옷을 입으면 멋있을까요?"
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-084",
+      "note": "A/V–겠어요 ②: suposición por impresión"
+    },
+    {
+      "ref": "g-086",
+      "note": "A/V–(으)ㄹ까요? ③: suposición interrogativa"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Creo que a Hayeong le quedará bien una camiseta violeta.»",
+      "options": [
+        "하영 씨에게는 볼라색 티셔츠가 잘 어울릴 거예요.",
+        "하영 씨에게는 볼라색 티셔츠가 잘 어울리겠어요.",
+        "하영 씨에게는 볼라색 티셔츠가 잘 어울려요.",
+        "하영 씨에게는 볼라색 티셔츠가 잘 어울렸어요."
+      ],
+      "answer": "하영 씨에게는 볼라색 티셔츠가 잘 어울릴 거예요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Suposición en pasado: «Como son las 7, creo que Dane ya habrá salido del trabajo.»",
+      "options": [
+        "7시니까 덴 씨는 벌써 퇴근했을 거예요.",
+        "7시니까 덴 씨는 벌써 퇴근할 거예요.",
+        "7시니까 덴 씨는 벌써 퇴근하겠어요.",
+        "7시니까 덴 씨는 벌써 퇴근해요."
+      ],
+      "answer": "7시니까 덴 씨는 벌써 퇴근했을 거예요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 그 옷을 입으면 더___ ___ .",
+      "answer": "울 거예요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "그 옷을 입으면 더울 거예요.",
+      "es": "Si te pones esa ropa, creo que tendrás calor.",
+      "id": "ex-4",
+      "prompt": "그 옷을 입으면 더울 거예요.",
+      "answer": "Si te pones esa ropa, creo que tendrás calor."
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "id": "g-076",
+  "type": "grammar",
+  "title": "V–(으)러 가다/오다",
+  "titleKr": "옷을 사러 동대문 시장에 가요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-075"
+  ],
+  "source": "Grammar in Use · Beginner U15-01",
+  "bookPage": 238,
+  "audioTrack": 153,
+  "difficulty": "basic",
+  "explanation": "–(으)러 가다/오다 expresa ir o venir a un lugar para realizar una acción: la acción se dice primero y el lugar después («voy a <lugar> a <hacer>»). Raíz en vocal o ㄹ → –러 가다/오다; raíz en consonante → –(으)러 가다/오다. Solo se usa con los verbos de movimiento 가다 (ir), 오다 (venir) y 다니다 (acudir); y los verbos que expresan movimiento (올라가다, 날라가다, 들어가다, 나가다, 여행하다, 이사하다) no pueden ir detrás de –(으)러: ✗옷을 사러 돈을 찾아요 → ✓옷을 사려고 돈을 찾아요.",
+  "structure": [
+    {
+      "kr": "사다 + 러 가다",
+      "es": "comprar",
+      "glue": "+",
+      "result": "사러 가다"
+    },
+    {
+      "kr": "먹다 + 으러 가다",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹으러 가다"
+    },
+    {
+      "kr": "찾다 + 으러 오다",
+      "es": "buscar",
+      "glue": "+",
+      "result": "찾으러 오다"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "옷을 사러 동대문 시장에 가요.",
+      "es": "Vamos al mercado de Dongdaemun a comprar ropa."
+    },
+    {
+      "kr": "한국 팬들을 만나러 한국에 왔어요.",
+      "es": "Vine a Corea a ver a mis fans coreanos."
+    },
+    {
+      "kr": "은행에 돈을 찾으러 가요.",
+      "es": "Voy al banco a sacar dinero."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "이사했어요?",
+        "es": "¿Te mudaste?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 지난주에 했어요. 주말에 우리 집에 놀러 오세요.",
+        "es": "Sí, la semana pasada. Ven a visitarnos el fin de semana."
+      },
+      {
+        "speaker": "A",
+        "kr": "요즘 바빠요?",
+        "es": "¿Estás ocupado estos días?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 조금 바빠요. 한국 춤을 배우러 학원에 다녀요.",
+        "es": "Sí, un poco. Voy a una academia a aprender danza coreana."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "동대문 시장",
+      "es": "mercado de Dongdaemun",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "팬",
+      "es": "fan",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "찾다",
+      "es": "sacar (dinero), buscar",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Con verbos de movimiento distintos de 가다/오다 (들어가다, 날아가다) la construcción no es natural; con otros verbos se prefiere –(으)려고 하다 o –기 위해(서)."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-077",
+      "note": "–(으)려고: intención antes de moverse"
+    },
+    {
+      "ref": "g-079",
+      "note": "–기 위해(서): para / con el fin de"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Voy al banco a sacar dinero.»",
+      "options": [
+        "은행에 돈을 찾으러 가요.",
+        "은행에 돈을 찾으려 가요.",
+        "은행에 돈을 찾아 가요.",
+        "은행에 돈을 찾는 가요."
+      ],
+      "answer": "은행에 돈을 찾으러 가요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Vine a Corea a ver a mis fans.»",
+      "options": [
+        "한국 팬들을 만나러 한국에 왔어요.",
+        "한국 팬들을 만나려 한국에 왔어요.",
+        "한국 팬들을 만나서 한국에 왔어요.",
+        "한국 팬들을 만나고 한국에 왔어요."
+      ],
+      "answer": "한국 팬들을 만나러 한국에 왔어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 옷을 사___ 동대문 시장에 가요.",
+      "answer": "러",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "옷을 사러 동대문 시장에 가요.",
+      "es": "Vamos al mercado de Dongdaemun a comprar ropa.",
+      "id": "ex-4",
+      "prompt": "옷을 사러 동대문 시장에 가요.",
+      "answer": "Vamos al mercado de Dongdaemun a comprar ropa."
+    }
+  ]
+}

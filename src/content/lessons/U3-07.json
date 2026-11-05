@@ -1,0 +1,56 @@
+{
+  "id": "g-021",
+  "type": "grammar",
+  "title": "Tiempo: 에 ②",
+  "level": "beginner",
+  "prerequisites": ["g-020"],
+  "source": "Grammar in Use · Beginner U3-07",
+  "titleKr": "N에 ②",
+  "explanation": "에 también marca el MOMENTO en que ocurre la acción («a/en»): 3월 2일에 한국에 왔어요 «llegué a Corea el 2 de marzo», 토요일에 만나요. Funciona con años (2009년에), meses (4월에), días (4월 18일에), días de la semana (토요일에), horas (한 시에) y estaciones (봄에). Puede combinar con 는/도 (에는, 에도). EXCEPCIONES: nunca lleva 에 그제 «anteayer», 어제 «ayer», 오늘 «hoy», 내일 «mañana», 모레 «pasado mañana», 언제 «cuándo»: 어제 친구를 만났어요 (✓), 어제에 ✗. Con varios tiempos seguidos, 에 solo va tras el último: 다음 주 토요일 오전 10시 30분에 만나요.",
+  "examples": [
+    { "kr": "저는 아침 8시에 일어나요.", "es": "Me levanto a las 8 de la mañana." },
+    { "kr": "3월 2일에 한국에 왔어요.", "es": "Llegué a Corea el 2 de marzo." },
+    { "kr": "토요일에 만나요.", "es": "Nos vemos el sábado." }
+  ],
+  "structure": [
+    { "kr": "아침 8시에", "es": "hora del día", "glue": "hora + 에", "result": "아침 8시에 일어나요" },
+    { "kr": "3월 2일에", "es": "fecha completa", "glue": "mes+día + 에", "result": "3월 2일에 왔어요" },
+    { "kr": "어제 / 오늘 / 내일", "es": "palabras sin 에", "glue": "(×) 어제에", "result": "어제 친구를 만났어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "보통 몇 시에 자요?", "es": "¿A qué hora te acuestas normalmente?" },
+      { "speaker": "B", "kr": "보통 밤 11시에 자요.", "es": "Normalmente a las 11 de la noche." },
+      { "speaker": "A", "kr": "언제 고향에 돌아갈 거예요?", "es": "¿Cuándo volverás a tu pueblo?" },
+      { "speaker": "B", "kr": "낼년 6월에 돌아갈 거예요.", "es": "Volveré en junio del año que viene." },
+      { "speaker": "A", "kr": "주말에 시간이 있어요?", "es": "¿Tienes tiempo el fin de semana?" },
+      { "speaker": "B", "kr": "네, 주말에 시간이 있어요.", "es": "Sí, tengo tiempo el fin de semana." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "아침", "es": "mañana", "pos": "sustantivo", "fromExample": true },
+    { "kr": "주말", "es": "fin de semana", "pos": "sustantivo", "fromExample": true },
+    { "kr": "수업", "es": "clase", "pos": "sustantivo", "fromExample": false },
+    { "kr": "끝나다", "es": "terminar", "pos": "verbo", "fromExample": false },
+    { "kr": "보통", "es": "normalmente", "pos": "adverbio", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "GR-04", "note": "Fechas: año-mes-día orden y lectura, base de 에 temporal." },
+    { "ref": "GR-05", "note": "La hora con 시/분: 아침 8시에." },
+    { "ref": "U3-09", "note": "부터~까지 para rangos de tiempo: 오전 9시부터 오후 5시까지." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 83,
+  "audioTrack": 44,
+  "items": [
+    { "id": "g021-ex1", "kind": "multiple-choice", "prompt": "¿Cuál es INCORRECTA?", "answer": "어제에 친구를 만났어요.", "options": ["어제에 친구를 만났어요.", "토요일에 만나요.", "3월 2일에 왔어요.", "아침 8시에 일어나요."] },
+    { "id": "g021-ex2", "kind": "hangul-writing", "prompt": "Escribe «me levanto a las 8 de la mañana».", "answer": "아침 8시에 일어나요." },
+    { "id": "g021-ex3", "kind": "multiple-choice", "prompt": "«낼년 6월에 돌아갈 거예요» significa…", "answer": "Volveré en junio del año que viene.", "options": ["Volveré en junio del año que viene.", "Volví en junio del año pasado.", "Voy a junio el año que viene.", "Vuelvo cada junio."] },
+    { "id": "g021-ex4", "kind": "dialogue-completion", "prompt": "B: normalmente se acuesta a las 11 de la noche (보통 밤 11시).", "answer": "보통 밤 11시에 자요." },
+    { "id": "g021-ex5", "kind": "multiple-choice", "prompt": "Con dos tiempos juntos (다음 주 토요일 오전 10시 30분), 에 va…", "answer": "solo tras el último tiempo", "options": ["solo tras el último tiempo", "tras cada tiempo", "tras el primero", "en ninguno"] }
+  ],
+  "usageNotes": [
+    "에 temporal equivale a «a las / el / en» según el sustantivo.",
+    "Recuerda las 6 palabras que rechazan 에: 그제, 어제, 오늘, 내일, 모레, 언제."
+  ]
+}

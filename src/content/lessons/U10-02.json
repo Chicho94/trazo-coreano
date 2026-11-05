@@ -1,0 +1,142 @@
+{
+  "id": "g-063",
+  "type": "grammar",
+  "title": "V–아/어 줄게요, V–아/어 줄까요?",
+  "titleKr": "제가 도와 드릴게요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-062"
+  ],
+  "source": "Grammar in Use · Beginner U10-02",
+  "bookPage": 201,
+  "audioTrack": 127,
+  "difficulty": "core",
+  "explanation": "–아/어 줄게요 y –아/어 줄까요? se usan al intentar ayudar a alguien: –줄게요 («lo haré por ti / déjame hacerlo») ofrece ayuda; –줄까요? («¿quieres que lo haga por ti?») propone ayuda. Si quien recibe la ayuda es de mayor estatus que el hablante, se usa –아/어 드릴게요 / 드릴까요?. Raíz en ㅏ/ㅗ → –아 줄게요; otras vocales → –어 줄게요; 하다 → –해 줄게요.",
+  "structure": [
+    {
+      "kr": "가다 + 아 줄게요",
+      "es": "ir",
+      "glue": "+",
+      "result": "가 줄게요"
+    },
+    {
+      "kr": "기다리다 + 어 줄게요",
+      "es": "esperar",
+      "glue": "+",
+      "result": "기다려 줄게요"
+    },
+    {
+      "kr": "운전하다 + 해 줄까요",
+      "es": "conducir",
+      "glue": "+",
+      "result": "운전해 줄까요?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "우산이 두 개 있는데 빌려 줄까요?",
+      "es": "Tengo dos paraguas, ¿te presto uno?"
+    },
+    {
+      "kr": "제가 도와 드릴게요.",
+      "es": "Déjeme ayudarle con eso."
+    },
+    {
+      "kr": "선생님, 제가 들어 드릴까요?",
+      "es": "Profesor, ¿le llevo esto?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "아줌마, 여기 상 좀 치워 주세요.",
+        "es": "Señora, quite esta mesa, por favor."
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 손님. 금방 치워 드릴게요.",
+        "es": "Sí, enseguida se la quito."
+      },
+      {
+        "speaker": "A",
+        "kr": "에어컨을 켜 주시겠어요?",
+        "es": "¿Me encendería el aire acondicionado?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 켜 드릴게요.",
+        "es": "Sí, se lo enciendo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "빌려주다",
+      "es": "prestar",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "치우다",
+      "es": "quitar, retirar (la mesa)",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "에어컨",
+      "es": "aire acondicionado",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)세요 vs –아/어 주세요: –(으)세요 es una orden o petición en beneficio del oyente (이 옷이 민우 씨에게 안 어울려요. 다른 옷으로 바꾸세요); –아/어 주세요 pide al oyente que haga algo en beneficio del hablante (이 옷이 저에게 안 어울려요. 다른 옷으로 바꿔 주세요)."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-062",
+      "note": "–아/어 주세요: peticiones en beneficio del oyente o del hablante"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Tengo dos paraguas, ¿te presto uno?»",
+      "options": [
+        "우산이 두 개 있는데 빌려 줄까요?",
+        "우산이 두 개 있는데 빌려 주세요.",
+        "우산이 두 개 있는데 빌려 줄게요.",
+        "우산이 두 개 있는데 빌려 드립니다."
+      ],
+      "answer": "우산이 두 개 있는데 빌려 줄까요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Para ofrecer ayuda a alguien de mayor estatus: «Déjeme ayudarle.»",
+      "options": [
+        "제가 도와 드릴게요.",
+        "제가 도와 줄게요.",
+        "제가 도와 주세요.",
+        "제가 도와 주시겠어요?"
+      ],
+      "answer": "제가 도와 드릴게요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —에어컨을 켜 주시겠어요? —네, 켜 ___ .",
+      "answer": "드릴게요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "선생님, 제가 들어 드릴까요?",
+      "es": "Profesor, ¿le llevo esto?",
+      "id": "ex-4",
+      "prompt": "선생님, 제가 들어 드릴까요?",
+      "answer": "Profesor, ¿le llevo esto?"
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "id": "g-003",
+  "type": "grammar",
+  "title": "Números: sinocoreanos y nativos + sustantivos de unidad",
+  "level": "beginner",
+  "prerequisites": [
+    "g-001"
+  ],
+  "source": "Grammar in Use · Beginner GR-03",
+  "titleKr": "일, 이, 삼… / 하나, 둘, 셋…",
+  "explanation": "En coreano hay dos sistemas de números. El sinocoreano (일, 이, 삼…) se usa para teléfonos, precios, pisos, años, meses, minutos y medidas (kg, cm, 원). El nativo (하나, 둘, 셋…) se usa para contar cosas y personas, y va siempre acompañado de un sustantivo de unidad: 개 para cosas, 명 para personas, 마리 para animales, 권 para libros, 병 para botellas, 분 para porciones. Con números grandes, coreano agrupa por diez mil (만), no por mil: 354.790 = 35만 4790. Un truco útil: cuando un número mayor que 1 empieza por 1, ese 일 casi nunca se pronuncia (110 = 백십).",
+  "examples": [
+    {
+      "kr": "공일공에 사칠팔삼에 삼이칠오",
+      "es": "010-4783-3275 (número de teléfono)"
+    },
+    {
+      "kr": "백육십오 센티미터",
+      "es": "165 centímetros"
+    },
+    {
+      "kr": "이백삼십칠만 원",
+      "es": "2.370.000 wones"
+    },
+    {
+      "kr": "여섯 병 / 세 잔 / 두 마리 / 다섯 권 / 한 켤레",
+      "es": "seis botellas / tres vasos / dos animales / cinco libros / un par (de zapatos)"
+    },
+    {
+      "kr": "사과 세 개, 콜라 한 병 주세요.",
+      "es": "Dame tres manzanas y una cola, por favor."
+    }
+  ],
+  "structure": [
+    {
+      "kr": "1-10 (sinocoreano)",
+      "es": "기본",
+      "glue": "일 이 삼 사 오 육 칠 팔 구 십",
+      "result": "teléfonos, precios, pisos, meses, minutos"
+    },
+    {
+      "kr": "11, 20, 100, 1000, 10000",
+      "es": "combinaciones",
+      "glue": "십일, 이십, 백, 천, 만",
+      "result": "354.790 → 삼십오만 사천칠백구십"
+    },
+    {
+      "kr": "1-10 (nativo)",
+      "es": "기본",
+      "glue": "하나(=한) 둘(=두) 셋(=세) 넷(=네) 다섯 여섯 일곱 여덟 아홉 열",
+      "result": "cuenta con sustantivos de unidad"
+    },
+    {
+      "kr": "N + 개/명/마리/권/병/분",
+      "es": "número nativo + unidad",
+      "glue": "하나+개 → 한 개",
+      "result": "사과 세 개 (tres manzanas)"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "사무실이 몇 층이에요?",
+        "es": "¿En qué piso está la oficina?"
+      },
+      {
+        "speaker": "B",
+        "kr": "구층이에요. (구 층)",
+        "es": "En el noveno piso."
+      },
+      {
+        "speaker": "A",
+        "kr": "전화번호가 뭐예요?",
+        "es": "¿Cuál es tu número de teléfono?"
+      },
+      {
+        "speaker": "B",
+        "kr": "공일구에 팔칠이구에 구오공구예요.",
+        "es": "Es el 019-8729-9509."
+      },
+      {
+        "speaker": "A",
+        "kr": "몇 번 버스를 타요?",
+        "es": "¿Qué autobús tomas?"
+      },
+      {
+        "speaker": "B",
+        "kr": "칠백오 번 버스를 타요.",
+        "es": "Tomo el autobús 705."
+      },
+      {
+        "speaker": "A",
+        "kr": "책이 얼마예요?",
+        "es": "¿Cuánto cuesta el libro?"
+      },
+      {
+        "speaker": "B",
+        "kr": "이만오천 원이에요.",
+        "es": "Cuesta 25.000 wones."
+      },
+      {
+        "speaker": "A",
+        "kr": "가족이 몇 명이에요?",
+        "es": "¿Cuántos sois en la familia?"
+      },
+      {
+        "speaker": "B",
+        "kr": "우리 가족은 네 명이에요.",
+        "es": "Somos cuatro."
+      },
+      {
+        "speaker": "A",
+        "kr": "동생이 몇 살이에요?",
+        "es": "¿Qué edad tienen tus hermanos menores?"
+      },
+      {
+        "speaker": "B",
+        "kr": "남동생은 스물셋 살이에요. 여동생은 스무 살이에요.",
+        "es": "Mi hermano tiene 23 y mi hermana 20."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "사과",
+      "es": "manzana",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "콜라",
+      "es": "cola (refresco)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "사람",
+      "es": "persona",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "개",
+      "es": "cosa (unidad)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "명",
+      "es": "personas (unidad)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "마리",
+      "es": "animales (unidad)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "권",
+      "es": "libros (unidad)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "병",
+      "es": "botellas (unidad)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "분",
+      "es": "porciones (unidad)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "원",
+      "es": "won (moneda)",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "가족",
+      "es": "familia",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "동생",
+      "es": "hermano/a menor",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "GR-04",
+      "note": "Los años y meses se leen con números sinocoreanos."
+    },
+    {
+      "ref": "GR-05",
+      "note": "Las horas usan números nativos y los minutos sinocoreanos."
+    }
+  ],
+  "difficulty": "core",
+  "bookPage": 31,
+  "audioTrack": 5,
+  "items": [
+    {
+      "id": "g003-ex1",
+      "kind": "hangul-writing",
+      "prompt": "Escribe 62.000 wones en coreano: _____원이에요.",
+      "answer": "육만이천 원이에요.",
+      "hint": "Agrupa por diez mil: 6만 2000."
+    },
+    {
+      "id": "g003-ex2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué sistema de números va con los precios y teléfonos?",
+      "answer": "Sinocoreano",
+      "options": [
+        "Sinocoreano",
+        "Nativo",
+        "Ambos igual",
+        "Ninguno"
+      ]
+    },
+    {
+      "id": "g003-ex3",
+      "kind": "hangul-writing",
+      "prompt": "Completa con el sustantivo de unidad: 사과 세 _____ (tres manzanas)",
+      "answer": "개"
+    },
+    {
+      "id": "g003-ex4",
+      "kind": "hangul-writing",
+      "prompt": "Lee este número de teléfono en coreano: 010-738-3509",
+      "answer": "공일공에 칠삼팔에 삼오공구",
+      "hint": "El 0 en teléfonos se lee 공."
+    },
+    {
+      "id": "g003-ex5",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «책이 얼마예요?» (¿cuánto cuesta el libro?): B: ______ (25.000 wones)",
+      "answer": "이만오천 원이에요."
+    },
+    {
+      "id": "g003-ex6",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál frase es correcta para «cuatro personas»?",
+      "answer": "네 명",
+      "options": [
+        "네 명",
+        "사 명",
+        "네 개",
+        "사 사람"
+      ],
+      "hint": "Personas → 명, y 4 nativo ante unidad se apocopa: 네."
+    }
+  ],
+  "usageNotes": [
+    "Los números grandes se agrupan por 만 (diez mil): 635만 4790 = 6.354.790.",
+    "Si un número > 1 empieza por 1, no se pronuncia el 1 inicial: 110 = 백십, no 일백십.",
+    "16, 26, 36…96 se pronuncian [심뉵]… [구심뉵] (육 → 뉵).",
+    "El 0 se lee 공 en teléfonos (영 en otras lecturas)."
+  ]
+}

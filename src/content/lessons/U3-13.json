@@ -1,0 +1,56 @@
+{
+  "id": "g-027",
+  "type": "grammar",
+  "title": "Solo (negativo): 밖에",
+  "level": "beginner",
+  "prerequisites": ["g-026"],
+  "source": "Grammar in Use · Beginner U3-13",
+  "titleKr": "N밖에",
+  "explanation": "밖에 significa «solo/nada más que» pero EXIGE forma negativa después: 사과가 한 개밖에 안 남았어요 «solo queda una manzana», 우유밖에 없어요 «no hay nada más que leche». Debe ir con 안/못/-지 않다/없다/모르다 — jamás con 아니다, ni en imperativos ni propuestas: 민우는 학생밖에 아니에요 ✗. Como la cantidad es «poca», con verbos suele aparecer 못: 열 페이지밖에 못 읽었어요 «solo pude leer diez páginas».",
+  "examples": [
+    { "kr": "사과가 한 개밖에 안 남았어요.", "es": "Solo queda una manzana." },
+    { "kr": "냉장고에 우유밖에 없어요.", "es": "No hay nada más que leche en la nevera." },
+    { "kr": "그 돈으로는 사과를 한 개밖에 못 사요.", "es": "Con ese dinero solo puedes comprar una manzana." }
+  ],
+  "structure": [
+    { "kr": "한 개밖에 안", "es": "con 안 / -지 않다", "glue": "N + 밖에 + 안/못/없다", "result": "한 개밖에 안 남았어요" },
+    { "kr": "우유밖에 없어요", "es": "con 없다", "glue": "N + 밖에 + 없다", "result": "냉장고에 우유밖에 없어요" },
+    { "kr": "10페이지밖에 못 읽었어요", "es": "con 못 (capacidad)", "glue": "cantidad + 밖에 + 못", "result": "다섯 쪽밖에 못 읽었어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "그 책을 많이 읽었어요?", "es": "¿Leíste mucho de ese libro?" },
+      { "speaker": "B", "kr": "어려워서 다섯 쪽밖에 못 읽었어요.", "es": "Es difícil, así que solo leí cinco páginas." },
+      { "speaker": "A", "kr": "파티에 사람들이 많이 왔어요?", "es": "¿Vino mucha gente a la fiesta?" },
+      { "speaker": "B", "kr": "30명을 초대했어요. 그런데 20명밖에 안 왔어요.", "es": "Invité a 30, pero solo vinieron 20." },
+      { "speaker": "A", "kr": "시간이 얼마나 남았어요?", "es": "¿Cuánto tiempo queda?" },
+      { "speaker": "B", "kr": "10분밖에 안 남았어요.", "es": "Solo quedan 10 minutos." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "개", "es": "clasificador (cosas)", "pos": "clasificador", "fromExample": true },
+    { "kr": "냉장고", "es": "nevera", "pos": "sustantivo", "fromExample": true },
+    { "kr": "초대하다", "es": "invitar", "pos": "verbo", "fromExample": true },
+    { "kr": "남다", "es": "quedar / sobrar", "pos": "verbo", "fromExample": true },
+    { "kr": "쪽", "es": "página (clasificador)", "pos": "clasificador", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-12", "note": "만 = «solo» en afirmativa y negativa; 밖에 = «solo/nada más» solo con negación." },
+    { "ref": "U3-16", "note": "밖에 (menos de lo esperado) frente a (이)나 ② (más de lo esperado)." }
+  ],
+  "difficulty": "core",
+  "bookPage": 99,
+  "audioTrack": 56,
+  "items": [
+    { "id": "g027-ex1", "kind": "multiple-choice", "prompt": "«우유밖에 없어요» significa…", "answer": "No hay nada más que leche.", "options": ["No hay nada más que leche.", "Hay leche y otras cosas.", "Solo bebo leche.", "No hay leche."] },
+    { "id": "g027-ex2", "kind": "hangul-writing", "prompt": "Escribe «solo leí cinco páginas» (다섯 쪽, 못 읽다).", "answer": "다섯 쪽밖에 못 읽었어요." },
+    { "id": "g027-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es INCORRECTA?", "answer": "민우는 학생밖에 아니에요.", "options": ["민우는 학생밖에 아니에요.", "10분밖에 안 남았어요.", "우유밖에 없어요.", "두 명밖에 못 왔어요."] },
+    { "id": "g027-ex4", "kind": "dialogue-completion", "prompt": "A: «시간이 얼마나 남았어요?». B: solo quedan 10 minutos.", "answer": "10분밖에 안 남았어요." },
+    { "id": "g027-ex5", "kind": "multiple-choice", "prompt": "밖에 debe ir seguido de…", "answer": "una forma negativa (안/못/없다)", "options": ["una forma negativa (안/못/없다)", "una forma afirmativa", "아니다", "un imperativo"] }
+  ],
+  "differenceNote": "밖에: solo en negativas, con matiz de «casi nada» (물이 밖에 없어요 «no hay nada más que agua»). 만: en afirmativas y negativas (교실에 재준 씨만 있어요 «solo Jaejun está en clase» / 교실에 재준 씨만 없어요 «todos menos Jaejun»).",
+  "usageNotes": [
+    "밖에 + negativa = «no… más que»: no confundir con «solo…» afirmativo, que es 만.",
+    "Para propuestas usa 만: 토마토를 조금만 사세요 «compre solo unos pocos tomates»."
+  ]
+}

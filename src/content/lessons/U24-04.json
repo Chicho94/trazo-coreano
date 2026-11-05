@@ -1,0 +1,173 @@
+{
+  "id": "g-109",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Irregularidad en ㄷ",
+  "titleKr": "'ㄷ' 불규칙",
+  "bookPage": 335,
+  "audioTrack": 219,
+  "source": "Grammar in Use · Beginner U24-04",
+  "prerequisites": [
+    "g-108"
+  ],
+  "explanation": "En algunas raíces de verbos que terminan en ㄷ, esta consonante cambia a ㄹ al añadir una terminación que empieza con vocal.",
+  "structure": [
+    {
+      "kr": "듣다 + –어요 → 들어요",
+      "glue": "ㄷ → ㄹ",
+      "result": "escuchar",
+      "es": "escuchar"
+    },
+    {
+      "kr": "걷다 + –을 거예요 → 걸을 거예요",
+      "glue": "ㄷ → ㄹ",
+      "result": "caminaré",
+      "es": "caminaré"
+    },
+    {
+      "kr": "음악을 들으면서 운송해요",
+      "glue": "듣다 → 들으면서",
+      "result": "Hago ejercicio mientras escucho música",
+      "es": "Hago ejercicio mientras escucho música"
+    },
+    {
+      "kr": "돈이 없어서 걸어서 갔어요",
+      "glue": "걷다 → 걸어서",
+      "result": "No tenía dinero, así que fui andando",
+      "es": "No tenía dinero, así que fui andando"
+    },
+    {
+      "kr": "그 여자에게 전화번호를 물어봤어요",
+      "glue": "묻다 → 물어봤어요",
+      "result": "Le pregunté su número de teléfono",
+      "es": "Le pregunté su número de teléfono"
+    },
+    {
+      "kr": "듣습니다 / 들어요 / 들었어요 / 들으세요",
+      "glue": "tabla 듣다",
+      "result": "escuchar (formas)",
+      "es": "escuchar (formas)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "날씨가 좋은데 밖에 나가서 좀 걸을까요?",
+      "es": "Hace bueno, ¿salimos a caminar un poco?"
+    },
+    {
+      "kr": "이 노래 들어 봤어요? 정말 좋아요",
+      "es": "¿Has escuchado esta canción? Es muy buena"
+    },
+    {
+      "kr": "한국어 드라마와 영화도 많이 보고, 한국어 CD도 많이 들으세요",
+      "es": "Mira muchos dramas y películas coreanas y escucha muchos CDs en coreano"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "캐럴 씨, 날씨가 좋은데 밖에 나가서 좀 걸을까요?",
+        "es": "Carol, hace bueno, ¿salimos a caminar un poco?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 좋아요.",
+        "es": "Sí, me parece bien."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 노래 들어 봤어요? 정말 좋아요.",
+        "es": "¿Has escuchado esta canción? Es muy buena."
+      },
+      {
+        "speaker": "B",
+        "kr": "그래요? 누구 노래인데요?",
+        "es": "¿Ah, sí? ¿Quién la canta?"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "듣다",
+      "es": "escuchar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "걷다",
+      "es": "caminar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "묻다",
+      "es": "preguntar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "전화번호",
+      "es": "número de teléfono",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "노래",
+      "es": "canción",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tabla: 듣다→듣습니다/듣고/들어요/들었어요/들으세요/들을까요?/들으면, 묻다→묻습니다/물어요/물었어요/물으세요/물을까요?/물으면, 걷다→걷습니다/걷고/걸어요/걸었어요/걸으세요/걸을까요?/걸으면. Regular (sin cambio): 닫다→닫아요, 받다→받아요, 믿다→믿어요."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (듣다 + –어요)",
+      "options": [
+        "들어요",
+        "듣어요",
+        "들워요"
+      ],
+      "answer": "들어요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (걷다 + –을 거예요)",
+      "options": [
+        "걸을 거예요",
+        "걷을 거예요",
+        "걸을을 거예요"
+      ],
+      "answer": "걸을 거예요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 전화번호를 물___봤어요 (preguntar)",
+      "answer": "어",
+      "hint": "묻다 → 물어",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: (듣다 + –으세요) ___으세요",
+      "answer": "들",
+      "hint": "듣다 → 들으세요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "돈이 없어서 걸어서 갔어요",
+      "es": "No tenía dinero, así que fui andando",
+      "id": "ex-5",
+      "prompt": "돈이 없어서 걸어서 갔어요",
+      "answer": "No tenía dinero, así que fui andando"
+    }
+  ]
+}

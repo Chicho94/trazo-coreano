@@ -1,0 +1,131 @@
+{
+  "id": "c-019",
+  "type": "conversation",
+  "title": "Saludar y preguntar cómo está alguien",
+  "titleKr": "안부",
+  "level": "beginner",
+  "prerequisites": [
+    "c-018"
+  ],
+  "source": "King Sejong 2 · U1",
+  "bookPage": 12,
+  "explanation": "Para saludar a alguien y preguntar cómo está se usa «어떻게 지내요?». Las respuestas típicas son «잘 지내요» (estoy bien) y «요즘 즐거워요» (últimamente soy feliz). «그동안 잘 지냈어요?» pregunta cómo te ha ido desde la última vez.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "kr": "투이 씨, 그동안 잘 지냈어요?",
+        "es": "Tui, ¿cómo has estado?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "네, 잘 지냈어요. 민수 씨는 휴가를 어떻게 보냈어요?",
+        "es": "Bastante bien. ¿Qué hiciste durante tus vacaciones, Minsoo?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "저는 운동을 많이 하고 한국어도 공부했어요. 투이 씨는 이번 휴가에도 한국에 갔어요?",
+        "es": "Hice mucho ejercicio y también estudié coreano. ¿Visitaste tú también Corea durante las vacaciones?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "아니요, 한국에 못 갔어요. 조금 바빴어요.",
+        "es": "No, no pude ir a Corea. Estuve un poco ocupado."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "안부",
+      "es": "saludo / recuerdos"
+    },
+    {
+      "kr": "그동안",
+      "es": "mientras tanto / desde entonces"
+    },
+    {
+      "kr": "지내다",
+      "es": "estar / pasar (tiempo)"
+    },
+    {
+      "kr": "휴가",
+      "es": "vacaciones"
+    },
+    {
+      "kr": "운동",
+      "es": "ejercicio / deporte"
+    },
+    {
+      "kr": "요즘",
+      "es": "últimamente / estos días"
+    },
+    {
+      "kr": "힘들다",
+      "es": "estar cansado / ser duro"
+    },
+    {
+      "kr": "정신이 없다",
+      "es": "estar muy ocupado"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—민수 씨, ___? (¿Cómo has estado?, desde la última vez)",
+      "answer": "그동안 잘 지냈어요"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U1: ¿por qué 투이 no pudo ir a Corea?",
+      "answer": "조금 바빴어요.",
+      "options": [
+        "조금 바빴어요.",
+        "아팠어요.",
+        "돈이 없었어요.",
+        "일이 많았어요."
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «저는 운동을 많이 하고 한국어도 공부했어요»?",
+      "answer": "Hice mucho ejercicio y también estudié coreano.",
+      "options": [
+        "Hice mucho ejercicio y también estudié coreano.",
+        "Viajé mucho y estudié coreano.",
+        "Hice ejercicio pero no estudié nada.",
+        "Estudié coreano en Corea."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pregunta a un amigo cómo está últimamente.",
+      "answer": "요즘 어떻게 지내요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la respuesta natural a «그동안 잘 지냈어요?»?",
+      "answer": "네, 잘 지냈어요.",
+      "options": [
+        "네, 잘 지냈어요.",
+        "아니요, 못 가요.",
+        "네, 먹었어요.",
+        "안녕히 가세요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-002",
+      "note": "인사말 — saludos básicos"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

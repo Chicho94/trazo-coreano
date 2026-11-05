@@ -1,0 +1,149 @@
+{
+  "id": "c-012",
+  "type": "conversation",
+  "title": "El fin de semana: planes y rechazos",
+  "titleKr": "주말 활동",
+  "level": "beginner",
+  "prerequisites": [
+    "g-008",
+    "g-009"
+  ],
+  "source": "King Sejong 1 · U10",
+  "bookPage": 132,
+  "explanation": "Para contar el fin de semana pasado se usa el pretérito (갔어요) y para los planes venideros el futuro –(으)ㄹ 거예요 (일을 할 거예요). 목적 + 에 가요 cubre las salidas: 박물관에 갔어요 (fui al museo).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "유키",
+        "kr": "민수 씨, 주말에 뭐 했어요?",
+        "es": "Minsu, ¿qué hiciste el fin de semana?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "박물관에 갔어요. 유키 씨는요?",
+        "es": "Fui al museo. ¿Y tú, Yuki?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "저는 친구하고 고궁에 갔어요.",
+        "es": "Yo fui al palacio real con un amigo."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "수진 씨, 내일도 수영장에 가요?",
+        "es": "Sujin, ¿vas también mañana a la piscina?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "아니요, 안 가요. 회사에 일이 있어요. 그래서 회사에서 일을 할 거예요.",
+        "es": "No, no voy. Tengo trabajo en la empresa. Así que voy a trabajar allí."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "주말",
+      "es": "fin de semana"
+    },
+    {
+      "kr": "박물관",
+      "es": "museo"
+    },
+    {
+      "kr": "미술관",
+      "es": "museo de arte"
+    },
+    {
+      "kr": "고궁",
+      "es": "palacio real"
+    },
+    {
+      "kr": "수영장",
+      "es": "piscina"
+    },
+    {
+      "kr": "친구",
+      "es": "amigo"
+    },
+    {
+      "kr": "일",
+      "es": "trabajo / asunto"
+    },
+    {
+      "kr": "할 거예요",
+      "es": "voy a hacer"
+    },
+    {
+      "kr": "갔어요",
+      "es": "fui / fue (pasado de ir)"
+    },
+    {
+      "kr": "놀러 가다",
+      "es": "ir de excursión / paseo"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—주말에 뭐 했어요? —___ (Fui al museo.)",
+      "answer": "박물관에 갔어요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U10: ¿adónde fue 유키?",
+      "answer": "고궁",
+      "options": [
+        "고궁",
+        "박물관",
+        "수영장",
+        "미술관"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «일을 할 거예요»?",
+      "answer": "Voy a trabajar.",
+      "options": [
+        "Voy a trabajar.",
+        "Trabajé.",
+        "Estoy trabajando.",
+        "Quiero trabajar."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Propón ir juntos al museo de arte este fin de semana.",
+      "answer": "주말에 같이 미술관에 갈까요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "Escoge la forma correcta: ‘mañana voy a la piscina’.",
+      "answer": "내일 수영장에 갈 거예요.",
+      "options": [
+        "내일 수영장에 갈 거예요.",
+        "내일 수영장에 갔어요.",
+        "내일 수영장에 가요 어제.",
+        "내일 수영장에서 갈 거예요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-008",
+      "note": "Pretérito"
+    },
+    {
+      "ref": "g-009",
+      "note": "Futuro –(으)ㄹ 거예요"
+    },
+    {
+      "ref": "g-010",
+      "note": "Progresivo"
+    }
+  ]
+}

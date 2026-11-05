@@ -1,0 +1,193 @@
+{
+  "id": "g-105",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "advanced",
+  "title": "Formas contraídas de la cita indirecta",
+  "titleKr": "Indirect Quotation Contracted Forms",
+  "bookPage": 322,
+  "audioTrack": 211,
+  "source": "Grammar in Use · Beginner U23-03",
+  "prerequisites": [
+    "g-104"
+  ],
+  "explanation": "Las citas indirectas se usan a menudo en forma contraída, sobre todo en el habla coloquial. Se contrae –고 해요 a –대요 (declarativa), –냐고 해요 a –내요 (interrogativa), –자고 해요 a –재요 (propuesta) y –(으)라고 해요 a –(으)래요 (imperativo).",
+  "structure": [
+    {
+      "kr": "요코 씨는 한국어가 재미있대요",
+      "glue": "A + –다고 해요 → –대요",
+      "result": "Yoko dijo que el coreano es interesante",
+      "es": "Yoko dijo que el coreano es interesante"
+    },
+    {
+      "kr": "티루엔 씨는 다음 달에 결혼한대요",
+      "glue": "V + –는다고 해요 → –ㄴ다고 해요 → –ㄴ 대요",
+      "result": "Tileun dijo que se casa el mes que viene",
+      "es": "Tileun dijo que se casa el mes que viene"
+    },
+    {
+      "kr": "웨슬리 씨는 저녁에 전화하래요",
+      "glue": "–(으)라고 해요 → –(으)래요",
+      "result": "Wesley dijo que llame por la tarde",
+      "es": "Wesley dijo que llame por la tarde"
+    },
+    {
+      "kr": "재준 씨는 내일 같이 테니스를 치재요",
+      "glue": "–자고 해요 → –재요",
+      "result": "Jaejun dijo que juguemos al tenis mañana",
+      "es": "Jaejun dijo que juguemos al tenis mañana"
+    },
+    {
+      "kr": "부디 씨는 뭐 먹고 싶냬요",
+      "glue": "–(으)냐고 해요 → –(으)냬요",
+      "result": "Budi quiere saber qué quieres comer",
+      "es": "Budi quiere saber qué quieres comer"
+    },
+    {
+      "kr": "유키 씨가 숙제를 좀 도와 달래요",
+      "glue": "–아/어 달라고 하다 → –아/어 달래요",
+      "result": "Yuki pidió ayuda con los deberes",
+      "es": "Yuki pidió ayuda con los deberes"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "에릭 씨가 요즘 어떻게 지내는지 알아요? — 네, 요즘 한국어를 배욘대요",
+      "es": "¿Sabes cómo le va a Eric? — Sí, dijo que últimamente está estudiando coreano"
+    },
+    {
+      "kr": "사람들이 내일 몇 시에 모이낸요",
+      "es": "La gente pregunta a qué hora nos reunimos mañana"
+    },
+    {
+      "kr": "지수 씨가 주말에 같이 등산 가재요",
+      "es": "Jisu dijo que vayamos de excursión el fin de semana"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "에릭 씨가 요즘 어떻게 지내는지 알아요?",
+        "es": "¿Sabes cómo le va a Eric estos días?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 요즘 한국어를 배욘대요.",
+        "es": "Sí, dice que últimamente está estudiando coreano."
+      },
+      {
+        "speaker": "A",
+        "kr": "지수 씨가 주말에 같이 등산 가재요. 시간 있어요?",
+        "es": "Jisu dice que vayamos de excursión el fin de semana. ¿Tienes tiempo?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 있어요. 같이 가요.",
+        "es": "Sí, tengo. Vamos juntos."
+      },
+      {
+        "speaker": "A",
+        "kr": "사람들이 내일 몇 시에 모이낸요.",
+        "es": "La gente pregunta a qué hora nos reunimos mañana."
+      },
+      {
+        "speaker": "B",
+        "kr": "9시까지 학교 앞으로 오라고 해 주세요.",
+        "es": "Diles que vengan frente a la escuela antes de las 9."
+      },
+      {
+        "speaker": "A",
+        "kr": "재준 씨, 어디에 가요?",
+        "es": "Jaejun, ¿a dónde vas?"
+      },
+      {
+        "speaker": "B",
+        "kr": "유키 씨가 숙제를 좀 도와 달래요. 그래서 유키 씨를 만나러 가요.",
+        "es": "Yuki pidió ayuda con los deberes. Así que voy a verla."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "등산",
+      "es": "excursión, senderismo",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "모이다",
+      "es": "reunirse",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "숙제",
+      "es": "deberes",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "만나러 가다",
+      "es": "ir a ver a alguien",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "치다",
+      "es": "jugar (golpear)",
+      "pos": "verbo",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tabla de contracciones: declarativa presente V–(느)ㄴ다고 해요→–(느)ㄴ 대요 (만난대요/먹는대요), A–다고 해요→–대요 (바쁘대요), N–(이)라고 해요→–(이)래요 (변호사래요, 선생님이래요); pasado –았/었다고 해요→–았/었대요; futuro –(으)ㄹ 거라고 해요→–(으)ㄹ 거래요; interrogativa N–(이)냐고 해요→–(이)낸요, V–(느)냐고 해요→–낸요, A–(으)냐고 해요→–(으)냬요 (춥냬요), pasado –았/었냐고→–았/었낸요, futuro –(으)ㄹ 거냐고→–(으)ㄹ 거낸요; propuesta –자고 해요→–재요; imperativo –(으)라고 해요→–(으)래요, petición –아/어 달라고 하다→–아/어 달래요, –아/어 주라고 하다→–아/어 주래요."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "La forma contraída de –(으)라고 해요 es…",
+      "options": [
+        "–(으)래요",
+        "–(으)낸요",
+        "–(으)대요"
+      ],
+      "answer": "–(으)래요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "부디 씨는 뭐 먹고 싶냬요 = …",
+      "options": [
+        "부디 quiere saber qué quieres comer",
+        "Budi quiere comer algo",
+        "Budi dijo que comerá"
+      ],
+      "answer": "부디 quiere saber qué quieres comer",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 에릭 씨가 요즘 한국어를 배욘___. (dice que está estudiando)",
+      "answer": "대요",
+      "hint": "V + –는다고 해요 → –ㄴ 대요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Jisu dijo que vayamos de excursión' (등산 가___요)",
+      "answer": "재",
+      "hint": "–자고 해요 → –재요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "9시까지 학교 앞으로 오라고 해 주세요",
+      "es": "Diles que vengan frente a la escuela antes de las 9",
+      "id": "ex-5",
+      "prompt": "9시까지 학교 앞으로 오라고 해 주세요",
+      "answer": "Diles que vengan frente a la escuela antes de las 9"
+    }
+  ]
+}

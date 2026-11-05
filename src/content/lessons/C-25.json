@@ -1,0 +1,146 @@
+{
+  "id": "c-025",
+  "type": "conversation",
+  "title": "Hablar por teléfono",
+  "titleKr": "전화",
+  "level": "beginner",
+  "prerequisites": [
+    "c-024"
+  ],
+  "source": "King Sejong 2 · U6",
+  "bookPage": 64,
+  "explanation": "Al contestar el teléfono se dice «여보세요». Para pedir hablar con alguien: «N 씨 좀 바꿔 주세요». Si no está: «지금 안 계신데요». Los números se leen dígito a dígito: 공(0), 일(1), 이(2), 삼(3), 사(4), 오(5), 육(6), 칠(7), 팔(8), 구(9).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "박수진",
+        "kr": "여보세요, 왕치엔 씨 사무실이지요?",
+        "es": "Hola, ¿hablo con la oficina de Chien Wang?"
+      },
+      {
+        "speaker": "직원",
+        "kr": "네, 맞습니다.",
+        "es": "Sí, así es."
+      },
+      {
+        "speaker": "박수진",
+        "kr": "왕치엔 씨 좀 바꿔 주세요.",
+        "es": "¿Puedo hablar con Chien Wang?"
+      },
+      {
+        "speaker": "직원",
+        "kr": "지금 안 계신데요. 실례지만 어디세요?",
+        "es": "Lo siento, pero ahora mismo no se encuentra en la oficina. ¿Con quién hablo?"
+      },
+      {
+        "speaker": "박수진",
+        "kr": "저는 박수진입니다. 그런데 왕치엔 씨는 언제 돌아오세요?",
+        "es": "Soy Sujin Park. ¿A qué hora crees que volverá a la oficina?"
+      },
+      {
+        "speaker": "직원",
+        "kr": "글쎄요. 아마 한 시쯤 돌아올 거예요. 한 시에 다시 전화해 주세요.",
+        "es": "Bueno, probablemente vuelva sobre la una de la tarde. Vuelve a llamar sobre la una."
+      },
+      {
+        "speaker": "박수진",
+        "kr": "네, 감사합니다.",
+        "es": "Lo haré. Gracias."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "전화",
+      "es": "teléfono / llamada"
+    },
+    {
+      "kr": "전화번호",
+      "es": "número de teléfono"
+    },
+    {
+      "kr": "여보세요",
+      "es": "¿aló? / ¿digamos?"
+    },
+    {
+      "kr": "문자 메시지",
+      "es": "mensaje de texto"
+    },
+    {
+      "kr": "바꿔 주다",
+      "es": "pasar (con alguien al teléfono)"
+    },
+    {
+      "kr": "계시다",
+      "es": "estar (honorífico)"
+    },
+    {
+      "kr": "실례지만",
+      "es": "perdón / disculpe"
+    },
+    {
+      "kr": "돌아오다",
+      "es": "volver / regresar"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "여보세요, 왕치엔 씨 좀 ___ 주세요. (Pasa con Chien Wang, por favor.)",
+      "answer": "바꿔"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U6: ¿cuándo volverá 왕치엔 a la oficina?",
+      "answer": "한 시쯤",
+      "options": [
+        "한 시쯤",
+        "두 시쯤",
+        "세 시쯤",
+        "지금 곧"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «지금 안 계신데요»?",
+      "answer": "Ahora mismo no está.",
+      "options": [
+        "Ahora mismo no está.",
+        "Está hablando ahora.",
+        "Está ocupado ahora.",
+        "Salió a comer."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Contesta el teléfono como se hace en Corea.",
+      "answer": "여보세요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "«010-5623-0325» — ¿cómo se lee el 0 en coreano?",
+      "answer": "공",
+      "options": [
+        "공",
+        "영",
+        "빵",
+        "일"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-024",
+      "note": "길 찾기 — direcciones"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "id": "g-058",
+  "type": "grammar",
+  "title": "Deseo hipotético: A/V–았/었으면 좋겠다",
+  "titleKr": "–았/었으면 좋겠다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-057"
+  ],
+  "source": "Grammar in Use · Beginner U8-02",
+  "bookPage": 184,
+  "audioTrack": 117,
+  "explanation": "–았/었으면 좋겠다 expresa el deseo del hablante sobre algo que aún no se ha realizado, incluso lo contrario de la situación actual: equivale a «ojalá / me gustaría que». Formación: raíz en ㅏ/ㅗ → –았으면 좋겠다 (가다 → 갔으면); otras vocales → –었으면 좋겠다 (먹다 → 먹었으면); verbos en 하다 → –했으면 좋겠다 (여행하다 → 여행했으면). También existe –았/었으면 하다, pero –았/었으면 좋겠다 indica un deseo más fuerte. –(으)면 좋겠다 tiene el mismo sentido general, pero –았/었으면 좋겠다 supone un estado aún no realizado y enfatiza más el verbo (돈이 많으면 좋겠어요 deseo simple / 돈이 많았으면 좋겠어요 deseo contrastado con la realidad actual).",
+  "structure": [
+    {
+      "kr": "V(ㅏㅗ)–았으면 좋겠다",
+      "es": "raíz en ㅏ/ㅗ",
+      "glue": "–았으면 좋겠다",
+      "result": "가다 → 갔으면 좋겠어요"
+    },
+    {
+      "kr": "V(otra)–었으면 좋겠다",
+      "es": "otras vocales",
+      "glue": "–었으면 좋겠다",
+      "result": "먹다 → 먹었으면 좋겠어요"
+    },
+    {
+      "kr": "하다 → 했으면 좋겠다",
+      "es": "verbos 하다",
+      "glue": "–했으면 좋겠다",
+      "result": "여행하다 → 여행했으면 좋겠어요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "차가 있었으면 좋겠어요.",
+      "es": "Ojalá tuviera un coche."
+    },
+    {
+      "kr": "돈이 많았으면 좋겠어요.",
+      "es": "Ojalá tuviera mucho dinero."
+    },
+    {
+      "kr": "크리스마스에 눈이 왔으면 좋겠어요.",
+      "es": "Ojalá nevase en Navidad."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "몇 살에 결혼하고 싶어요?",
+        "es": "¿A qué edad te quieres casar?"
+      },
+      {
+        "speaker": "B",
+        "kr": "30살 전에 결혼했으면 좋겠어요.",
+        "es": "Me gustaría casarme antes de los 30."
+      },
+      {
+        "speaker": "A",
+        "kr": "요즘도 바빠요?",
+        "es": "¿Sigues ocupado últimamente?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 계속 바빠요. 좀 쉬었으면 좋겠어요.",
+        "es": "Sí, sigo ocupado. Ojalá pudiera descansar un poco."
+      },
+      {
+        "speaker": "A",
+        "kr": "이번 방학에 뭐 할 거예요?",
+        "es": "¿Qué harás estas vacaciones?"
+      },
+      {
+        "speaker": "B",
+        "kr": "친구들하고 스키장에 갈 거예요. 방학이 빨리 왔으면 좋겠어요.",
+        "es": "Iré a esquiar con mis amigos. Ojalá llegaran pronto las vacaciones."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "스키장",
+      "es": "estación de esquí",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "눈이 오다",
+      "es": "nevar",
+      "pos": "expresión",
+      "fromExample": false
+    },
+    {
+      "kr": "따뜻하다",
+      "es": "ser cálido",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "쉬다",
+      "es": "descansar",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "빨리",
+      "es": "rápidamente",
+      "pos": "adverbio",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U8-01",
+      "note": "–고 싶다 expresa lo que el hablante quiere hacer; –았/었으면 좋겠다 expresa un deseo hipotético"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Ojalá tuviera un coche»…",
+      "options": [
+        "차가 있었으면 좋겠어요.",
+        "차가 있으면 좋겠어요.",
+        "차가 있고 싶어요.",
+        "차가 있을 거예요."
+      ],
+      "answer": "차가 있었으면 좋겠어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué forma se usa con verbos en 하다?",
+      "options": [
+        "–했으면 좋겠다",
+        "–하였으면 좋겠다",
+        "–해었으면 좋겠다",
+        "–하았으면 좋겠다"
+      ],
+      "answer": "–했으면 좋겠다",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 요즘도 바빠요? — 네, 계속 바빠요. 좀 쉬___ .",
+      "answer": "좀 쉬었으면 좋겠어요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Ojalá nevase en Navidad.»",
+      "answer": "크리스마스에 눈이 왔으면 좋겠어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "La diferencia entre 돈이 많으면 좋겠어요 y 돈이 많았으면 좋겠어요…",
+      "options": [
+        "–았/었으면 supone un estado no realizado y enfatiza más el deseo (contraste con la realidad actual)",
+        "ninguna, son idénticas",
+        "–(으)면 es más fuerte",
+        "–았/었으면 se usa solo en pasado"
+      ],
+      "answer": "–았/었으면 supone un estado no realizado y enfatiza más el deseo (contraste con la realidad actual)",
+      "id": "ex-5"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "g-071",
+  "type": "grammar",
+  "title": "A/V–겠어요 ① (intención)",
+  "titleKr": "올해에는 담을 꼭 끊겠습니다",
+  "level": "beginner",
+  "prerequisites": [
+    "g-070"
+  ],
+  "source": "Grammar in Use · Beginner U13-01",
+  "bookPage": 222,
+  "audioTrack": 143,
+  "difficulty": "basic",
+  "explanation": "–겠어요 ① se añade a verbos y adjetivos para expresar la intención o voluntad del hablante («voy a / pienso / me propongo a»). Se forma añadiendo –겠어요 a la raíz. La negación es –지 않겠어요 o 안 –겠어요. Cuando expresa intención, el sujeto no puede ser de tercera persona: ✗카일리 씨는 내일부터 다이어트를 하겠어요 → ✓카일리 씨는 내일부터 다이어트를 할 거예요 / ✓저는 내일부터 다이어트를 하겠어요.",
+  "structure": [
+    {
+      "kr": "끊다 + 겠습니다",
+      "es": "dejar (hábito)",
+      "glue": "+",
+      "result": "끊겠습니다"
+    },
+    {
+      "kr": "운동하다 + 겠어요",
+      "es": "hacer ejercicio",
+      "glue": "+",
+      "result": "운동하겠어요"
+    },
+    {
+      "kr": "마시다 + 지 않겠어요",
+      "es": "beber",
+      "glue": "+",
+      "result": "마시지 않겠어요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "올해에는 담을 꼭 끊겠습니다.",
+      "es": "Este año voy a dejar de fumar de verdad."
+    },
+    {
+      "kr": "제가 출장을 가겠습니다.",
+      "es": "Yo iré al viaje de negocios."
+    },
+    {
+      "kr": "잠시 후에 인천공항에 도착하겠습니다.",
+      "es": "En breve llegaremos al aeropuerto de Incheon."
+    },
+    {
+      "kr": "아침마다 운동하겠어요.",
+      "es": "Pienso hacer ejercicio cada mañana."
+    },
+    {
+      "kr": "이제 술을 마시지 않겠어요.",
+      "es": "A partir de ahora no voy a beber alcohol."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "왕단 씨, 지각하지 마십시오!",
+        "es": "¡Wang Dan, no llegues tarde a clase!"
+      },
+      {
+        "speaker": "B",
+        "kr": "죄송합니다. 내일부터는 일찍 오겠습니다.",
+        "es": "Lo siento. A partir de mañana llegaré temprano."
+      },
+      {
+        "speaker": "A",
+        "kr": "외국 손님들이 오셔서 통역이 필요합니다.",
+        "es": "Ha llegado un grupo de clientes extranjeros, así que necesito intérprete."
+      },
+      {
+        "speaker": "B",
+        "kr": "부장님, 그럼 제가 통역을 하겠습니다.",
+        "es": "Entonces, jefe, yo haré de intérprete."
+      },
+      {
+        "speaker": "A",
+        "kr": "잠시 후에는 안준호 교수님께서 한국 경제에 대해 강의를 하시겠습니다.",
+        "es": "En breve el profesor An Junho dará una conferencia sobre la economía coreana."
+      },
+      {
+        "speaker": "B",
+        "kr": "안녕하십니까? 안준호입니다.",
+        "es": "Buenas tardes. Soy An Junho."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "끊다",
+      "es": "dejar, cortar (hábito)",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "출장",
+      "es": "viaje de negocios",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "도착하다",
+      "es": "llegar",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–겠습니다/–겠어요 tiene muchos usos (intención, suposición, anuncios formales: 잠시 후에 도착하겠습니다). Aquí, en primera persona, marca decisión firme; para simples planes futuros se prefiere –(으)ㄹ 거예요. Compare con –겠어요 ② (suposición, U17-01)."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-072",
+      "note": "–(으)ㄹ게요: intención dirigida al oyente"
+    },
+    {
+      "ref": "g-073",
+      "note": "–(으)ㄹ래요? ②: intención o plan del hablante"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Este año voy a dejar de fumar de verdad.»",
+      "options": [
+        "올해에는 담을 꼭 끊겠습니다.",
+        "올해에는 담을 꼭 끊을 거예요.",
+        "올해에는 담을 꼭 끊어요.",
+        "올해에는 담을 끊었어요."
+      ],
+      "answer": "올해에는 담을 꼭 끊겠습니다.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es incorrecta? (–겠어요 de intención)",
+      "options": [
+        "카일리 씨는 내일부터 다이어트를 하겠어요.",
+        "저는 내일부터 다이어트를 하겠어요.",
+        "저는 내일부터 다이어트를 할 거예요.",
+        "저는 매일 운동하겠어요."
+      ],
+      "answer": "카일리 씨는 내일부터 다이어트를 하겠어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 아침마다 운동하___. (pienso hacer ejercicio cada mañana)",
+      "answer": "겠어요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "이제 술을 마시지 않겠어요.",
+      "es": "A partir de ahora no voy a beber alcohol.",
+      "id": "ex-4",
+      "prompt": "이제 술을 마시지 않겠어요.",
+      "answer": "A partir de ahora no voy a beber alcohol."
+    }
+  ]
+}

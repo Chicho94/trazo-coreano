@@ -1,0 +1,171 @@
+{
+  "id": "g-051",
+  "type": "grammar",
+  "title": "Petición formal: V–(으)세요",
+  "titleKr": "–(으)세요",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-050"
+  ],
+  "source": "Grammar in Use · Beginner U7-01",
+  "bookPage": 166,
+  "audioTrack": 103,
+  "explanation": "–(으)세요 se usa para pedir al oyente que haga algo, hacer una petición, dar direcciones u órdenes de forma cortés: equivale a «por favor, haz…». Es más cortés que –아/어요. Formación: raíz en vocal → –세요 (가다 → 가세요); raíz en consonante → –으세요 (앉다 → 앉으세요). Formas especiales: 먹다/마시다 → 드세요, 자다 → 주무세요, 말하다 → 말씀하세요, 있다 → 계세요, 주다 → 주세요/드리세요. En sentido imperativo solo se usa con verbos: ✗의사이세요 ✓의사가 되세요; los adjetivos deben pasar a forma verbal (✗기쁘세요 ✓기뻐하세요), salvo fórmulas idiomáticas: 건강하세요, 오래오래 사세요, 결혼 축하해요→축하세요, 행복하세요.",
+  "structure": [
+    {
+      "kr": "V–세요",
+      "es": "raíz en vocal",
+      "glue": "–세요",
+      "result": "가다 → 가세요 (vaya, por favor)"
+    },
+    {
+      "kr": "V–으세요",
+      "es": "raíz en consonante",
+      "glue": "–으세요",
+      "result": "앉다 → 앉으세요 (siéntese)"
+    },
+    {
+      "kr": "Formas especiales",
+      "es": "irregulares corteses",
+      "glue": "—",
+      "result": "드세요, 주무세요, 말씀하세요, 계세요, 드리세요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "여기 앉으세요.",
+      "es": "Siéntese aquí, por favor."
+    },
+    {
+      "kr": "책 15쪽을 보세요.",
+      "es": "Mire la página 15 del libro."
+    },
+    {
+      "kr": "이 길로 쭉 가세요.",
+      "es": "Siga todo recto por este camino."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "살을 빼고 싶어요.",
+        "es": "Quiero adelgazar."
+      },
+      {
+        "speaker": "B",
+        "kr": "그럼 야채를 많이 드세요. 그리고 운동을 많이 하세요.",
+        "es": "Entonces coma muchas verduras. Y haga mucho ejercicio."
+      },
+      {
+        "speaker": "A",
+        "kr": "여기에 이름과 전화번호를 쓰세요.",
+        "es": "Escriba aquí su nombre y número de teléfono."
+      },
+      {
+        "speaker": "B",
+        "kr": "알겠습니다.",
+        "es": "Entendido."
+      },
+      {
+        "speaker": "A",
+        "kr": "여러분, 조용히 하세요! 자, 사장님, 말씀하세요.",
+        "es": "¡Todos, silencio por favor! Bien, director, adelante, hable."
+      },
+      {
+        "speaker": "B",
+        "kr": "고마워요, 김 부장.",
+        "es": "Gracias, jefe Kim."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "쭉",
+      "es": "todo recto / directamente",
+      "pos": "adverbio",
+      "fromExample": false
+    },
+    {
+      "kr": "전화번호",
+      "es": "número de teléfono",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "조용히",
+      "es": "silenciosamente",
+      "pos": "adverbio",
+      "fromExample": false
+    },
+    {
+      "kr": "드리다",
+      "es": "dar (humilde)",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "말씀하다",
+      "es": "hablar (honorífico)",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U7-02",
+      "note": "–지 마세요 es la forma negativa de petición/prohibición"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "앉다 + –(으)세요 es…",
+      "options": [
+        "앉으세요",
+        "앉세요",
+        "앉아세요",
+        "앉으십시오"
+      ],
+      "answer": "앉으세요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma especial de 먹다/마시다 en –(으)세요?",
+      "options": [
+        "드세요",
+        "먹으세요",
+        "마시세요",
+        "잡수세요"
+      ],
+      "answer": "드세요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 살을 빼고 싶어요. — 그럼 야채를 많이 ___ .",
+      "answer": "그럼 야채를 많이 드세요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Siga todo recto por este camino.»",
+      "answer": "이 길로 쭉 가세요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "의사가 되세요.",
+        "의사이세요.",
+        "기쁘세요.",
+        "의사하세요."
+      ],
+      "answer": "의사가 되세요.",
+      "id": "ex-5"
+    }
+  ]
+}

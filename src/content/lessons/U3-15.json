@@ -1,0 +1,54 @@
+{
+  "id": "g-029",
+  "type": "grammar",
+  "title": "Alternativa: (이)나 ①",
+  "level": "beginner",
+  "prerequisites": ["g-028"],
+  "source": "Grammar in Use · Beginner U3-15",
+  "titleKr": "N(이)나 ①",
+  "explanation": "(이)나 ① enlaza dos o más opciones: «o»: 아침에 빵이나 밥을 먹어요 «por la mañana como pan o arroz». Tras vocal 나, tras consonante 이나. Con adjetivos y verbos se usa -거나 (véase U4-02). Al ir tras sujeto u objeto, la partícula (이/가, 을/를) se omite: 빵이나 밥을 먹어요. Con otras partículas puede ir junto (에나, 에서나, 에게나) o sola tras la primera opción: 토요일이나 일요일에 운 동해요.",
+  "examples": [
+    { "kr": "아침에 빵이나 밥을 먹어요.", "es": "Por la mañana como pan o arroz." },
+    { "kr": "목이 말라요. 물이나 주스 주세요.", "es": "Tengo sed; dame agua o zumo." },
+    { "kr": "방학에 제주도나 설악산에 가고 싶어요.", "es": "En vacaciones quiero ir a Jeju o al monte Seorak." }
+  ],
+  "structure": [
+    { "kr": "빵이나 밥", "es": "opciones (sin 이/가, 을/를)", "glue": "vocal+나 / consonante+이나", "result": "빵이나 밥을 먹어요" },
+    { "kr": "산에나 바다에", "es": "junto a otra partícula", "glue": "에 + 나", "result": "산에나 바다에 가요" },
+    { "kr": "구두나 가방", "es": "lista de dos", "glue": "N + (이)나 + N", "result": "구두나 가방을 살 거예요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "무엇을 살 거예요?", "es": "¿Qué vas a comprar?" },
+      { "speaker": "B", "kr": "구두나 가방을 살 거예요.", "es": "Unos zapatos o un bolso." },
+      { "speaker": "A", "kr": "이 문법 문제를 잘 모르겠어요.", "es": "No entiendo este ejercicio de gramática." },
+      { "speaker": "B", "kr": "이 선생님이나 김 선생님에게 물어보세요.", "es": "Pregunta al profesor Lee o al profesor Kim." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "빵", "es": "pan", "pos": "sustantivo", "fromExample": true },
+    { "kr": "주스", "es": "zumo", "pos": "sustantivo", "fromExample": true },
+    { "kr": "설악산", "es": "monte Seorak", "pos": "sustantivo", "fromExample": true },
+    { "kr": "방학", "es": "vacaciones escolares", "pos": "sustantivo", "fromExample": true },
+    { "kr": "물어보다", "es": "preguntar", "pos": "verbo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-04", "note": "와/과 = «y» entre sustantivos; (이)나 = «o» entre sustantivos." },
+    { "ref": "U4-02", "note": "-거나 = «o» entre verbos y adjetivos." },
+    { "ref": "U3-16", "note": "(이)나 ② indica cantidad «tan alta como», no alternativa." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 105,
+  "audioTrack": 60,
+  "items": [
+    { "id": "g029-ex1", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "물이나 주스 주세요.", "options": ["물이나 주스 주세요.", "물을나 주스 주세요.", "물가나 주스 주세요.", "물는나 주스 주세요."] },
+    { "id": "g029-ex2", "kind": "hangul-writing", "prompt": "Escribe «el sábado o el domingo hago ejercicio» (토요일, 일요일).", "answer": "토요일이나 일요일에 운 동해요." },
+    { "id": "g029-ex3", "kind": "multiple-choice", "prompt": "«구두나 가방을 살 거예요» significa…", "answer": "Compraré zapatos o un bolso.", "options": ["Compraré zapatos o un bolso.", "Compraré zapatos y un bolso.", "Compraré ni zapatos ni bolso.", "Compraré solo zapatos."] },
+    { "id": "g029-ex4", "kind": "dialogue-completion", "prompt": "B aconseja preguntar al profesor Lee o Kim (이 선생님이나 김 선생님).", "answer": "이 선생님이나 김 선생님에게 물어보세요." },
+    { "id": "g029-ex5", "kind": "multiple-choice", "prompt": "Al ir tras sujeto/objeto, ¿qué pasa con 이/가 y 을/를?", "answer": "se omiten", "options": ["se omiten", "se vuelven 에", "se duplican", "cambian a 도"] }
+  ],
+  "usageNotes": [
+    "(이)나 suele ir tras la primera opción; la última va sin partícula de lista.",
+    "Con 에/에서/에게 puede repetirse tras cada opción (산에나 바다에) o solo tras la primera."
+  ]
+}

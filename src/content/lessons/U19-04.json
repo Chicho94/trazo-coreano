@@ -1,0 +1,173 @@
+{
+  "id": "g-095",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Cambio de situación V–게 되다",
+  "titleKr": "V–게 되다",
+  "bookPage": 293,
+  "audioTrack": 191,
+  "source": "Grammar in Use · Beginner U19-04",
+  "prerequisites": [
+    "g-094"
+  ],
+  "explanation": "–게 되다 expresa el cambio de un estado a otro o un cambio de situación como resultado de la acción de otra persona o del entorno, al margen de la voluntad del sujeto. Se añade –게 되다 a la raíz del verbo. Equivale a 'llegar a', 'acabar por' o 'se ha decidido' en español. Con –하다, la forma cambia a –하게 되다.",
+  "structure": [
+    {
+      "kr": "요리를 잘하게 되었어요",
+      "glue": "잘하다 + –게 되었어요",
+      "result": "Me volví bueno cocinando",
+      "es": "Me volví bueno cocinando"
+    },
+    {
+      "kr": "축구를 좋아하게 되었어요",
+      "glue": "좋아하다 + –게 되었어요",
+      "result": "Acabé por gustarme el fútbol",
+      "es": "Acabé por gustarme el fútbol"
+    },
+    {
+      "kr": "외국으로 출장을 가게 됐어요",
+      "glue": "가다 + –게 됐어요",
+      "result": "(Ha quedado decidido que) iré al extranjero de viaje de negocios",
+      "es": "(Ha quedado decidido que) iré al extranjero de viaje de negocios"
+    },
+    {
+      "kr": "보게 되었어요",
+      "glue": "보다 + –게 되었어요",
+      "result": "llegué a ver",
+      "es": "llegué a ver"
+    },
+    {
+      "kr": "살게 되었어요",
+      "glue": "살다 + –게 되었어요",
+      "result": "acabé viviendo",
+      "es": "acabé viviendo"
+    },
+    {
+      "kr": "알게 되었어요",
+      "glue": "알다 + –게 되었어요",
+      "result": "llegué a saber",
+      "es": "llegué a saber"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "옛날에는 축구를 싫어했는데 남자 친구가 생기고 나서부터 축구를 좋아하게 되었어요",
+      "es": "Antes no me gustaba el fútbol, pero desde que tengo novio acabó gustándome"
+    },
+    {
+      "kr": "출장을 가기 싫었는데 사장님의 명령 때문에 출장을 가게 되었어요",
+      "es": "No quería ir de viaje de negocios, pero por la orden del jefe acabé yendo"
+    },
+    {
+      "kr": "한국에 오기 전에는 몰랐는데 한국에 와서 알게 되었어요",
+      "es": "Antes de venir a Corea no lo sabía, pero al venir aquí lo llegué a saber"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "요즘 일찍 일어나요?",
+        "es": "¿Te levantas temprano estos días?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 회사에 다닌 후부터 일찍 일어나게 되었어요.",
+        "es": "Sí, desde que empecé a trabajar en una empresa me volví madrugador."
+      },
+      {
+        "speaker": "A",
+        "kr": "영화배우 장동건 씨를 알아요?",
+        "es": "¿Conoces al actor de cine Jang Dong-gun?"
+      },
+      {
+        "speaker": "B",
+        "kr": "한국에 오기 전에는 몰랐는데 한국에 와서 알게 되었어요.",
+        "es": "Antes de venir a Corea no lo conocía, pero al venir aquí llegué a conocerlo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "출장",
+      "es": "viaje de negocios",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "명령",
+      "es": "orden",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "일찍",
+      "es": "temprano",
+      "pos": "adv",
+      "fromExample": true
+    },
+    {
+      "kr": "생기다",
+      "es": "tener/conseguir (pareja)",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "영화배우",
+      "es": "actor de cine",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Contraste con –아/어지다: –게 되다 enfatiza que el cambio ocurre por acción de otros o del entorno, no por voluntad propia (출장을 가기 싫었는데… 가게 되었어요 'no quería… pero me tocó ir'). También expresa decisiones ya tomadas: 외국으로 출장을 가게 됐어요 'queda decidido que iré'."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'Me volví bueno cocinando' (잘하다)",
+      "options": [
+        "잘하게 되었어요",
+        "잘아지었어요",
+        "잘해지었어요"
+      ],
+      "answer": "잘하게 되었어요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "V–게 되다 enfatiza que el cambio ocurre…",
+      "options": [
+        "por voluntad propia",
+        "por acción de otros o el entorno",
+        "solo en el pasado"
+      ],
+      "answer": "por acción de otros o el entorno",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 한국에 와서 ___ 있어요 (llegué a saber)",
+      "answer": "알게 되었",
+      "hint": "알다 + –게 되다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Acabé por gustarme el fútbol' (축구를 좋아___었어요)",
+      "answer": "하게 되",
+      "hint": "좋아하다 + –게 되다",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "출장을 가기 싫었는데 사장님의 명령 때문에 출장을 가게 되었어요",
+      "es": "No quería ir de viaje de negocios, pero por la orden del jefe acabé yendo",
+      "id": "ex-5",
+      "prompt": "출장을 가기 싫었는데 사장님의 명령 때문에 출장을 가게 되었어요",
+      "answer": "No quería ir de viaje de negocios, pero por la orden del jefe acabé yendo"
+    }
+  ]
+}

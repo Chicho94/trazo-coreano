@@ -1,0 +1,167 @@
+{
+  "id": "g-103",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "advanced",
+  "title": "Citas directas 하고/라고",
+  "titleKr": "Direct Quotations",
+  "bookPage": 316,
+  "audioTrack": 207,
+  "source": "Grammar in Use · Beginner U23-01",
+  "prerequisites": [
+    "g-102"
+  ],
+  "explanation": "Una cita directa reproduce palabra por palabra, entre comillas, lo que alguien escribió, dijo o pensó. En coreano, '하고/라고 + verbo' sigue a las comillas. Para preguntar por lo que alguien dijo se usa 뭐라고 en lugar de 무엇을: 카일리 씨가 뭐라고 말했어요? 하고/라고 suele ir seguido de 이야기하다, 물어보다, 말하다, 생각하다 o 쓰다, pero estos verbos pueden sustituirse por 하다 o 그러다.",
+  "structure": [
+    {
+      "kr": "에디슨은 “실패는 성공의 어머니입니다.”라고 했어요",
+      "glue": "cita + 라고 했어요",
+      "result": "Parafraseando a Edison: «El fracaso es la madre del éxito»",
+      "es": "Parafraseando a Edison: «El fracaso es la madre del éxito»"
+    },
+    {
+      "kr": "예수님은 “서로 사랑하세요.”라고 말씀했어요",
+      "glue": "cita + 라고 말씀했어요",
+      "result": "Jesús dijo: «Amaos los unos a los otros»",
+      "es": "Jesús dijo: «Amaos los unos a los otros»"
+    },
+    {
+      "kr": "왕징 씨는 저에게 “내일 몇 시에 와요?” 하고 물어봤어요",
+      "glue": "pregunta + 하고 물어보다",
+      "result": "Wang Jing me preguntó: «¿A qué hora vienes mañana?»",
+      "es": "Wang Jing me preguntó: «¿A qué hora vienes mañana?»"
+    },
+    {
+      "kr": "부디 씨는 ‘문제가 너무 어려워.’ 하고 생각했어요",
+      "glue": "pensamiento + 하고 생각하다",
+      "result": "Budi pensó: «Este problema es muy difícil»",
+      "es": "Budi pensó: «Este problema es muy difícil»"
+    },
+    {
+      "kr": "카일리 씨가 뭐라고 말했어요?",
+      "glue": "뭐라고 para preguntar",
+      "result": "¿Qué dijo Kylie?",
+      "es": "¿Qué dijo Kylie?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "민우 씨가 “요즘 너무 바빠서 만날 수 없어요.”라고 그랬어요",
+      "es": "Minu dijo: «Últimamente estoy tan ocupado que no puedo verte»"
+    },
+    {
+      "kr": "여보, “여기에 주차하지 마세요.”라고 써 있는데요",
+      "es": "Cariño, pone: «No aparcar aquí»"
+    },
+    {
+      "kr": "준호 씨가 벨을 누르니까 “딩동” 하고 소리가 났어요",
+      "es": "Junho tocó el timbre y sonó «din-don»"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "민우 씨하고 얘기했어요?",
+        "es": "¿Hablaste con Minu?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 민우 씨가 “요즘 너무 바빠서 만날 수 없어요.”라고 그랬어요.",
+        "es": "Sí, Minu dijo que últimamente está demasiado ocupado para verme."
+      },
+      {
+        "speaker": "A",
+        "kr": "여보, “여기에 주차하지 마세요.”라고 써 있는데요.",
+        "es": "Cariño, aquí pone «no aparcar»."
+      },
+      {
+        "speaker": "B",
+        "kr": "그래요? 다른 곳에 주차할게요.",
+        "es": "¿Ah, sí? Entonces aparcaré en otro sitio."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "실패",
+      "es": "fracaso",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "성공",
+      "es": "éxito",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "주차하다",
+      "es": "aparcar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "써 있다",
+      "es": "estar escrito",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "문제",
+      "es": "problema",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Verbos que siguen a 하고/라고: (말)하다, 이야기하다, 그러다, 물어보다, 생각하다, 부탁하다, 쓰다, 듣다, 써 있다. 하고 했어요 no se usa si la cita termina en 하다 (X 민우 씨는 “운동하세요.” 하고 했어요 → O 라고 (말)했어요 / 하고 말했어요) para evitar repetir 하다. 하고 transmite también la entonación y el sentimiento de las palabras citadas (cuentos, onomatopeyas: “딩동” 하고); 라고 se usa en la conversación cotidiana."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cómo se pregunta '¿Qué dijo Kylie?'",
+      "options": [
+        "카일리 씨가 뭐라고 말했어요?",
+        "카일리 씨가 무엇을 말했어요?",
+        "카일리 씨가 무엇이라고 말했어요?"
+      ],
+      "answer": "카일리 씨가 뭐라고 말했어요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "민우 씨는 “운동하세요.” ___ (X incorrecto)",
+      "options": [
+        "하고 했어요",
+        "라고 했어요",
+        "하고 말했어요"
+      ],
+      "answer": "하고 했어요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: “요즘 너무 바빠서 만날 수 없어요.”___ 그랬어요",
+      "answer": "라고",
+      "hint": "cita + 라고 그러다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Wang Jing me preguntó: ¿a qué hora vienes mañana?' — 내일 몇 시에 와요? 하___ 물어봤어요",
+      "answer": "고",
+      "hint": "pregunta citada + 하고 물어보다",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "여보, “여기에 주차하지 마세요.”라고 써 있는데요",
+      "es": "Cariño, aquí pone «no aparcar»",
+      "id": "ex-5",
+      "prompt": "여보, “여기에 주차하지 마세요.”라고 써 있는데요",
+      "answer": "Cariño, aquí pone «no aparcar»"
+    }
+  ]
+}

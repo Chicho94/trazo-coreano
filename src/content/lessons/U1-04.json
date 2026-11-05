@@ -1,0 +1,85 @@
+{
+  "id": "g-009",
+  "type": "grammar",
+  "title": "Futuro –(으)ㄹ 거예요 ①",
+  "level": "beginner",
+  "prerequisites": ["g-007"],
+  "source": "Grammar in Use · Beginner U1-04",
+  "titleKr": "V–(으)ㄹ 거예요 ①",
+  "explanation": "El futuro de intención o plan («voy a…, haré…»): raíz del verbo + (으)ㄹ + 거예요 (거 = «cosa/cosa que va a pasar»). Si la raíz termina en VOCAL o en ㄹ se añade -ㄹ 거예요: 가다→갈 거예요, 보다→볼 거예요, 살다→살 거예요, 만들다→만들 거예요, 공부하다→공부할 거예요. Si termina en otra CONSONANTE se añade -을 거예요: 먹다→먹을 거예요, 입다→입을 거예요, 받다→받을 거예요, 듣다→들을 거예요, 씻다→씻을 거예요. Ojo con las irregularidades ㅂ→우 (돕다→도울 거예요, 춥다→추울 거예요) y ㄷ→ㄹ (듣다→들을 거예요, 묻다→물을 거예요) que aquí ya aparecen.",
+  "examples": [
+    { "kr": "2년 후에 차를 살 거예요.", "es": "Dentro de dos años compraré un coche." },
+    { "kr": "주말에 낚시를 할 거예요.", "es": "El fin de semana iré de pesca." },
+    { "kr": "방학에 중국에 갈 거예요.", "es": "En las vacaciones iré a China." }
+  ],
+  "structure": [
+    { "kr": "갈 거예요", "es": "raíz con vocal o ㄹ", "glue": "가 + ㄹ 거예요", "result": "가다 → 갈 거예요" },
+    { "kr": "먹을 거예요", "es": "raíz con consonante", "glue": "먹 + 을 거예요", "result": "먹다 → 먹을 거예요" },
+    { "kr": "공부할 거예요", "es": "verbos 하다", "glue": "공부하 + ㄹ 거예요", "result": "공부하다 → 공부할 거예요" },
+    { "kr": "도울 거예요", "es": "irregular ㅂ→우", "glue": "돕 → 도우 + ㄹ 거예요", "result": "돕다 → 도울 거예요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "언제 고향에 돌아갈 거예요?", "es": "¿Cuándo volverás a tu ciudad natal?" },
+      { "speaker": "B", "kr": "내년에 돌아갈 거예요.", "es": "Volveré el año que viene." },
+      { "speaker": "A", "kr": "주말에 뭐 할 거예요?", "es": "¿Qué harás el fin de semana?" },
+      { "speaker": "B", "kr": "자전거를 탈 거예요.", "es": "Iré en bicicleta." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "낚시", "es": "pesca", "pos": "sustantivo", "fromExample": true },
+    { "kr": "방학", "es": "vacaciones escolares", "pos": "sustantivo", "fromExample": true },
+    { "kr": "자전거", "es": "bicicleta", "pos": "sustantivo", "fromExample": true },
+    { "kr": "고향", "es": "ciudad natal", "pos": "sustantivo", "fromExample": true },
+    { "kr": "돌아가다", "es": "volver / regresar", "pos": "verbo", "fromExample": true },
+    { "kr": "입다", "es": "vestir / llevar puesto", "pos": "verbo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "U1-02", "note": "El presente -아/어요 también expresa futuro cercano inmediato (지금 가요 «ya voy»)." },
+    { "ref": "U2-02", "note": "La negación en futuro: -지 않을 거예요 / 안 -을 거예요." },
+    { "ref": "U3-19", "note": "Las irregularidades ㅂ/ㄷ/르 que aparecen en este futuro se estudian a fondo en la Unidad 3." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 52,
+  "audioTrack": 20,
+  "items": [
+    {
+      "id": "g009-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma de futuro de 먹다 («comer»)?",
+      "answer": "먹을 거예요",
+      "options": ["먹을 거예요", "먹ㄹ 거예요", "먹을거예요요", "먹거예요"]
+    },
+    {
+      "id": "g009-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «iré a China» (중국에 가다) en futuro.",
+      "answer": "중국에 갈 거예요"
+    },
+    {
+      "id": "g009-ex3",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta para 살다 («vivir»), raíz con ㄹ?",
+      "answer": "살 거예요",
+      "options": ["살 거예요", "살을 거예요", "살ㄹ 거예요", "살거예요"]
+    },
+    {
+      "id": "g009-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «주말에 뭐 할 거예요?» diciendo que irá en bicicleta (자전거를 타다).",
+      "answer": "자전거를 탈 거예요."
+    },
+    {
+      "id": "g009-ex5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál muestra la irregularidad correcta de 돕다 («ayudar») en futuro?",
+      "answer": "도울 거예요",
+      "options": ["도울 거예요", "돕을 거예요", "돕ㄹ 거예요", "도벌 거예요"]
+    }
+  ],
+  "usageNotes": [
+    "거예요 es 거 + 예요 (después de vocal); con consonante sería 거예요 → 거+이에요 no ocurre aquí porque ㄹ siempre precede a vocal.",
+    "Esta forma marca intención o plan; para predicciones u otras matices de futuro el libro los trata en niveles posteriores.",
+    "듣다 → 들을 거예요 (irregular ㄷ→ㄹ) y 씻다 → 씻을 거예요 (regular) conviven en la tabla del libro."
+  ]
+}

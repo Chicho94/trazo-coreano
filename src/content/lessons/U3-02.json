@@ -1,0 +1,55 @@
+{
+  "id": "g-016",
+  "type": "grammar",
+  "title": "Tema: 은/는",
+  "level": "beginner",
+  "prerequisites": ["g-015"],
+  "source": "Grammar in Use · Beginner U3-02",
+  "titleKr": "N은/는",
+  "explanation": "Marcador del TEMA («en cuanto a…»): introduce de qué se habla o da información YA conocida (vieja), mientras 이/가 presenta lo nuevo. Tras vocal va 는, tras consonante 은: 저는 한국 사람입니다 «yo soy coreano». Se usa al comparar/contrastar dos cosas: 에릭은 미국 사람이에요. 그렇지만 준호는 한국 사람이에요 «Eric es americano, pero Junho es coreano». También puede ir sobre el objeto al contrastarlo: 저는 축구는 좋아해요. 그렇지만 야구는 좋아하지 않아요.",
+  "examples": [
+    { "kr": "저는 한국 사람입니다.", "es": "Yo soy coreano." },
+    { "kr": "에릭은 미국 사람이에요. 그렇지만 준호는 한국 사람이에요.", "es": "Eric es americano, pero Junho es coreano." },
+    { "kr": "부디 씨는 운등을 잘해요. 그렇지만 공부는 못해요.", "es": "Budi es bueno en deportes, pero no en los estudios." }
+  ],
+  "structure": [
+    { "kr": "저는", "es": "tema termina en vocal", "glue": "저 + 는", "result": "저는 학생이에요" },
+    { "kr": "제인은", "es": "tema termina en consonante", "glue": "제인 + 은", "result": "제인은 의사예요" },
+    { "kr": "축구는 좋아해요", "es": "contraste sobre el objeto", "glue": "objeto + 는", "result": "야구는 좋아하지 않아요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "부모님 직업이 뭐예요?", "es": "¿A qué se dedican tus padres?" },
+      { "speaker": "B", "kr": "아버지는 회사원이에요. 그리고 어머니는 선생님이에요.", "es": "Mi padre es oficinista y mi madre es profesora." },
+      { "speaker": "A", "kr": "도쿄가 어때요?", "es": "¿Qué tal Tokio?" },
+      { "speaker": "B", "kr": "도쿄는 많이 북잡해요.", "es": "Tokio está muy lleno de gente." },
+      { "speaker": "A", "kr": "안녕하세요? 저는 덴입니다.", "es": "Hola, soy Dane." },
+      { "speaker": "B", "kr": "안녕하세요? 저는 개럴이에요. 미국 사람이에요.", "es": "Hola, soy Carol, americana." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "부모님", "es": "padres", "pos": "sustantivo", "fromExample": true },
+    { "kr": "회사원", "es": "oficinista", "pos": "sustantivo", "fromExample": true },
+    { "kr": "북잡하다", "es": "estar abarrotado", "pos": "adjetivo", "fromExample": true },
+    { "kr": "그렇지만", "es": "pero", "pos": "conjunción", "fromExample": true },
+    { "kr": "직업", "es": "profesión", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-01", "note": "이/가 = sujeto/información nueva; 은/는 = tema/información conocida." }
+  ],
+  "difficulty": "core",
+  "bookPage": 71,
+  "audioTrack": 34,
+  "items": [
+    { "id": "g016-ex1", "kind": "multiple-choice", "prompt": "¿Qué partícula introduce el tema «en cuanto a…»?", "answer": "은/는", "options": ["은/는", "이/가", "을/를", "도"] },
+    { "id": "g016-ex2", "kind": "hangul-writing", "prompt": "Escribe «yo soy coreano».", "answer": "저는 한국 사람입니다." },
+    { "id": "g016-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "제인은 의사예요.", "options": ["제인은 의사예요.", "제인는 의사예요.", "제인이는 의사예요.", "제인를 의사예요."] },
+    { "id": "g016-ex4", "kind": "dialogue-completion", "prompt": "B contrasta: su padre es oficinista y su madre profesora (선생님).", "answer": "아버지는 회사원이에요. 그리고 어머니는 선생님이에요." },
+    { "id": "g016-ex5", "kind": "multiple-choice", "prompt": "«저는 축구는 좋아해요. 그렇지만 야구는 좋아하지 않아요» muestra…", "answer": "contraste: me gusta el fútbol pero no el béisbol", "options": ["contraste: me gusta el fútbol pero no el béisbol", "lista de dos deportes que me gustan", "pregunta sobre deportes", "que odio todos los deportes"] }
+  ],
+  "differenceNote": "은/는: tema, generalidad, información compartida o contrastada. 이/가: sujeto puntual, información nueva o enfática (누가 왔어요? → 요코 씨가 왔어요).",
+  "usageNotes": [
+    "Al presentarte: 저는 …이에요/예요 lleva 는 porque tú eres el tema.",
+    "은/는 puede repetirse en la misma oración para contrastar varios elementos."
+  ]
+}

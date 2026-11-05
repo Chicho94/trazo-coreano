@@ -1,0 +1,171 @@
+{
+  "id": "g-044",
+  "type": "grammar",
+  "title": "«Mientras»: V–(으)면서",
+  "titleKr": "–(으)면서",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-043"
+  ],
+  "source": "Grammar in Use · Beginner U5-06",
+  "bookPage": 145,
+  "audioTrack": 89,
+  "explanation": "–(으)면서 indica que las acciones de ambos verbos ocurren al mismo tiempo: equivale a «mientras». Formación: raíz en vocal o ㄹ → –면서 (가다 → 가면서); raíz en consonante → –으면서 (먹다 → 먹으면서). Ojo a tres reglas: ① ambos verbos tienen el mismo sujeto (하영 씨는 노래를 하면서 피아노를 칩니다); si los sujetos son distintos se usa –는 동안 (동생이 청소를 하는 동안 언니는 빨래를 했습니다); ② nunca se añaden terminaciones de pasado o futuro antes de –(으)면서, siempre va en presente (✗했으면서 ✓하면서).",
+  "structure": [
+    {
+      "kr": "V–면서",
+      "es": "raíz en vocal o ㄹ",
+      "glue": "–면서",
+      "result": "가다 → 가면서 (mientras voy)"
+    },
+    {
+      "kr": "V–으면서",
+      "es": "raíz en consonante",
+      "glue": "–으면서",
+      "result": "먹다 → 먹으면서 (mientras como)"
+    },
+    {
+      "kr": "V–는 동안",
+      "es": "sujetos distintos",
+      "glue": "–는 동안",
+      "result": "동생이 청소를 하는 동안 언니는 빨래를 했습니다"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "밥을 먹으면서 TV를 봅니다.",
+      "es": "Como mientras veo la tele."
+    },
+    {
+      "kr": "우리 언니는 피아노를 치면서 노래를 해요.",
+      "es": "Mi hermana mayor canta mientras toca el piano."
+    },
+    {
+      "kr": "운전하면서 전화하지 마세요. 위험해요.",
+      "es": "No uses el teléfono mientras conduces. Es peligroso."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "음악을 좋아해요?",
+        "es": "¿Te gusta la música?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 그래서 음악을 들으면서 공부를 해요.",
+        "es": "Sí, por eso escucho música mientras estudio."
+      },
+      {
+        "speaker": "A",
+        "kr": "어제 많이 바빴어요?",
+        "es": "¿Estuviste muy ocupado ayer?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 그래서 샌드위치를 먹으면서 일했어요.",
+        "es": "Sí, por eso comí un sándwich mientras trabajaba."
+      },
+      {
+        "speaker": "A",
+        "kr": "요즘 왜 피곤해요?",
+        "es": "¿Por qué estás cansado últimamente?"
+      },
+      {
+        "speaker": "B",
+        "kr": "학교에 다니면서 아륰바이트를 해요. 그래서 피곤해요.",
+        "es": "Voy a clase y además trabajo a tiempo parcial. Por eso estoy cansado."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "동안",
+      "es": "durante / mientras",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "운전(하다)",
+      "es": "conducir",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "위험하다",
+      "es": "ser peligroso",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "다니다",
+      "es": "frecuentar / asistir",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "피곤하다",
+      "es": "estar cansado",
+      "pos": "adjetivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-09",
+      "note": "–(으)ㄴ 지 expresa «desde hace X tiempo»"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–(으)면서 indica que dos acciones ocurren…",
+      "options": [
+        "simultáneamente («mientras»)",
+        "en secuencia («después»)",
+        "en contraste («pero»)",
+        "como elección («o»)"
+      ],
+      "answer": "simultáneamente («mientras»)",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "어제 하영 씨는 노래를 하면서 피아노를 쳤습니다.",
+        "어제 하영 씨는 노래를 했으면서 피아노를 쳤습니다.",
+        "하영 씨는 노래를 하면서 재준 씨는 피아노를 칩니다.",
+        "하영 씨는 노래를 하는 동안 재준 씨는 피아노를 칩니다."
+      ],
+      "answer": "어제 하영 씨는 노래를 하면서 피아노를 쳤습니다.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 음악을 좋아해요? — 네, 그래서 음악을 들___ 공부를 해요.",
+      "answer": "음악을 들으면서 공부를 해요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «No uses el teléfono mientras conduces. Es peligroso.»",
+      "answer": "운전하면서 전화하지 마세요. 위험해요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Si los sujetos de las dos acciones son distintos, se usa…",
+      "options": [
+        "–는 동안",
+        "–(으)면서",
+        "–고 나서",
+        "–아/어서"
+      ],
+      "answer": "–는 동안",
+      "id": "ex-5"
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "id": "g-050",
+  "type": "grammar",
+  "title": "«Saber hacer»: V–(으)ㄹ 줄 알다/모르다",
+  "titleKr": "–(으)ㄹ 줄 알다/모르다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-049"
+  ],
+  "source": "Grammar in Use · Beginner U6-02",
+  "bookPage": 163,
+  "audioTrack": 101,
+  "explanation": "Este patrón expresa si uno sabe cómo hacer algo o tiene la habilidad para hacerlo: equivale a «saber/no saber hacer». Formación igual que –(으)ㄹ 수 있다: raíz en vocal o ㄹ → –ㄹ 줄 알다/모르다 (볼 줄 알아요); raíz en consonante → –을 줄 알다/모르다 (읽을 줄 몰라요).",
+  "structure": [
+    {
+      "kr": "V–ㄹ 줄 알다/모르다",
+      "es": "raíz en vocal o ㄹ",
+      "glue": "–ㄹ 줄",
+      "result": "볼 줄 알아요 (sé hacerlo / sé cómo)"
+    },
+    {
+      "kr": "V–을 줄 알다/모르다",
+      "es": "raíz en consonante",
+      "glue": "–을 줄",
+      "result": "읽을 줄 몰라요 (no sé leer esto)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "딸기잼을 만들 줄 알아요.",
+      "es": "Sé hacer mermelada de fresa."
+    },
+    {
+      "kr": "휴대전화로 사진을 보낼 줄 알아요.",
+      "es": "Sé enviar fotos con el móvil."
+    },
+    {
+      "kr": "된장찌개를 맛있게 끓일 줄 알아요.",
+      "es": "Sé cocinar un estofado de doenjang rico."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "캐럴 씨, 컴퓨터 게임 ‘스타크레프트’를 할 줄 알아요?",
+        "es": "Carol, ¿sabes jugar al Starcraft?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 할 줄 몰라요. 어떻게 해요?",
+        "es": "No, no sé. ¿Cómo se juega?"
+      },
+      {
+        "speaker": "A",
+        "kr": "무슨 음식을 만들 줄 알아요?",
+        "es": "¿Qué comidas sabes cocinar?"
+      },
+      {
+        "speaker": "B",
+        "kr": "저는 잡채하고 스파게티를 만들 줄 알아요.",
+        "es": "Yo sé hacer japchae coreano y espaguetis."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "딸기잼",
+      "es": "mermelada de fresa",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "휴대전화",
+      "es": "teléfono móvil",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "된장찌개",
+      "es": "estofado de doenjang",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "끓이다",
+      "es": "cocinar (hervir)",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "잡채",
+      "es": "japchae (fideos coreanos)",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U6-01",
+      "note": "–(으)ㄹ 수 있다/없다 indica habilidad y también posibilidad de la situación"
+    }
+  ],
+  "differenceNote": "–(으)ㄹ 줄 알다/모르다 se centra en saber cómo o tener la habilidad (나는 딸기잼을 만들 줄 몰라요: no sé cómo se hace). –(으)ㄹ 수 있다/없다 expresa la habilidad y además si la situación lo permite: 나는 딸기잼을 만들 수 없어요 puede significar «no sé hacerlo» o «sé hacerlo pero ahora no puedo (por ejemplo, porque no hay fresas)».",
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«No sé hacerlo» (no conozco el método) se dice…",
+      "options": [
+        "할 줄 몰라요.",
+        "할 수 없어요.",
+        "하기 싫어요.",
+        "하지 않아요."
+      ],
+      "answer": "할 줄 몰라요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "읽다 + –을 줄 몰라요 significa…",
+      "options": [
+        "no sé leer (esto)",
+        "no puedo leer (por la situación)",
+        "no quiero leer",
+        "no leo nunca"
+      ],
+      "answer": "no sé leer (esto)",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— ‘스타크레프트’를 할 줄 알아요? — 아니요, 할 ___ . 어떻게 해요?",
+      "answer": "할 줄 몰라요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Sé cocinar un estofado de doenjang rico.»",
+      "answer": "된장찌개를 맛있게 끓일 줄 알아요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál puede significar «sé hacerlo pero ahora no puedo» (por circunstancias)?",
+      "options": [
+        "딸기잼을 만들 수 없어요.",
+        "딸기잼을 만들 줄 몰라요.",
+        "딸기잼을 만들고 싶지 않아요.",
+        "딸기잼을 만들지 않아요."
+      ],
+      "answer": "딸기잼을 만들 수 없어요.",
+      "id": "ex-5"
+    }
+  ]
+}

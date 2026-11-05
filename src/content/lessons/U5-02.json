@@ -1,0 +1,176 @@
+{
+  "id": "g-040",
+  "type": "grammar",
+  "title": "«Después de»: N 후에, V–(으)ㄴ 후에",
+  "titleKr": "후에",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-039"
+  ],
+  "source": "Grammar in Use · Beginner U5-02",
+  "bookPage": 133,
+  "audioTrack": 81,
+  "explanation": "후에 significa «después de (cierto momento o acción)» y equivale a «after / later». Se usa después de una hora (1시간 후에), un sustantivo (식사 후에) o un verbo: raíz en vocal → –ㄴ 후에 (가다 → 간 후에), raíz en consonante → –은 후에 (먹다 → 먹은 후에). Con raíz en ㄹ, la ㄹ se elimina y se añade –ㄴ 후에 (들다 → 든 후에). También puede usarse –(으)ㄴ 다음에 en lugar de –(으)ㄴ 후에. El verbo queda conjugado en pasado antes de 후에: 밥을 먹은 후에 이를 닦아요.",
+  "structure": [
+    {
+      "kr": "Time + 후에",
+      "es": "«después de X tiempo»",
+      "glue": "후에",
+      "result": "1년 후에 가요 (iré dentro de un año)"
+    },
+    {
+      "kr": "V–ㄴ/은 후에",
+      "es": "«después de V»",
+      "glue": "–(으)ㄴ 후에",
+      "result": "밥을 먹은 후에 (después de comer)"
+    },
+    {
+      "kr": "V–ㄴ/은 다음에",
+      "es": "equivalente a –(으)ㄴ 후에",
+      "glue": "–(으)ㄴ 다음에",
+      "result": "수업이 끝난 다음에 (después de que termina la clase)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "한 달 후에 아기가 태어나요.",
+      "es": "El bebé nacerá dentro de un mes."
+    },
+    {
+      "kr": "밥을 먹은 후에 이를 닦아요.",
+      "es": "Me cepillo los dientes después de cenar."
+    },
+    {
+      "kr": "대학교 졸업 후에 취직을 했어요.",
+      "es": "Conseguí trabajo después de graduarme en la universidad."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "언제 고향에 돌아가요?",
+        "es": "¿Cuándo volverás a tu pueblo?"
+      },
+      {
+        "speaker": "B",
+        "kr": "1년 후에 가요.",
+        "es": "Dentro de un año."
+      },
+      {
+        "speaker": "A",
+        "kr": "‘집들이’가 뭐예요?",
+        "es": "¿Qué significa ‘집들이’?"
+      },
+      {
+        "speaker": "B",
+        "kr": "한국에서 이사한 후에 하는 파티예요.",
+        "es": "Es una fiesta que se hace en Corea después de mudarse a una casa nueva."
+      },
+      {
+        "speaker": "A",
+        "kr": "수업 후에 시간 있어요?",
+        "es": "¿Tienes tiempo después de clase?"
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 바빠요. 수업이 끝난 다음에 식당에서 아르바이트를 해요.",
+        "es": "Lo siento, estoy ocupado. Después de clase trabajo a tiempo parcial en un restaurante."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "졸업(하다)",
+      "es": "graduación / graduarse",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "취직(하다)",
+      "es": "conseguir trabajo",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "이를 닦다",
+      "es": "cepillarse los dientes",
+      "pos": "expresión",
+      "fromExample": false
+    },
+    {
+      "kr": "고향",
+      "es": "pueblo natal",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "집들이",
+      "es": "fiesta de estreno de casa",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-01",
+      "note": "전에 es el opuesto temporal: «antes de»"
+    },
+    {
+      "ref": "U5-04",
+      "note": "–아/어서 también enlace acciones en secuencia"
+    }
+  ],
+  "differenceNote": "1시 후에 (después de la 1:00) permite venir a cualquier hora posterior, p. ej. 1:10, 2:00 o incluso 3:00. 1시간 후에 (una hora después) significa exactamente 60 minutos después de una hora dada: si la cita era a las 3:00, hay que venir a las 4:00.",
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Después de comer» se dice…",
+      "options": [
+        "밥을 먹은 후에",
+        "밥을 먹기 후에",
+        "밥을 먹는 후에",
+        "밥을 먹을 후에"
+      ],
+      "answer": "밥을 먹은 후에",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Con una raíz verbal en ㄹ (들다), la forma correcta es…",
+      "options": [
+        "든 후에",
+        "들은 후에",
+        "들ㄴ 후에",
+        "드는 후에"
+      ],
+      "answer": "든 후에",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 언제 고향에 돌아가요? — 1년 ___ 가요.",
+      "answer": "1년 후에 가요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «El bebé nacerá dentro de un mes.»",
+      "answer": "한 달 후에 아기가 태어나요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué diferencia hay entre 1시 후에 y 1시간 후에?",
+      "options": [
+        "1시 후에 = cualquier hora después de la 1:00; 1시간 후에 = exactamente una hora después de la hora dada",
+        "Son intercambiables",
+        "1시 후에 se usa solo con sustantivos",
+        "1시간 후에 significa «hace una hora»"
+      ],
+      "answer": "1시 후에 = cualquier hora después de la 1:00; 1시간 후에 = exactamente una hora después de la hora dada",
+      "id": "ex-5"
+    }
+  ]
+}

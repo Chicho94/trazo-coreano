@@ -1,0 +1,156 @@
+{
+  "id": "g-079",
+  "type": "grammar",
+  "title": "N을/를 위해(서), V–기 위해(서)",
+  "titleKr": "건강을 위해서 매일 비타민을 먹고 있습니다",
+  "level": "beginner",
+  "prerequisites": [
+    "g-078"
+  ],
+  "source": "Grammar in Use · Beginner U15-04",
+  "bookPage": 245,
+  "audioTrack": 159,
+  "difficulty": "core",
+  "explanation": "을/를 위해(서) y –기 위해(서) expresan realizar una acción por el bien de algo o para lograr algo («para / por / con el fin de»): el hablante hará lo de la segunda cláusula en beneficio de lo de la primera. Con sustantivos se usa 을/를 위해(서) (위해서 es la forma completa de 위하여서; 서 puede omitirse → 위해). Con verbos se añade –기 위해(서) a la raíz. –기 위해(서) no se añade directamente a adjetivos; primero debe convertirse el adjetivo en verbo con –아/어지다 (✗건강하기 위해서 → ✓건강해지기 위해서).",
+  "structure": [
+    {
+      "kr": "건강 + 을 위해(서)",
+      "es": "salud",
+      "glue": "+",
+      "result": "건강을 위해(서)"
+    },
+    {
+      "kr": "나라 + 를 위해(서)",
+      "es": "país",
+      "glue": "+",
+      "result": "나라를 위해(서)"
+    },
+    {
+      "kr": "가다 + 기 위해(서)",
+      "es": "ir",
+      "glue": "+",
+      "result": "가기 위해(서)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "건강을 위해서 매일 비타민을 먹고 있습니다.",
+      "es": "Tomo vitaminas a diario por mi salud."
+    },
+    {
+      "kr": "군인은 나라를 위해서 일하는 사람입니다.",
+      "es": "Los soldados son personas que trabajan por su país."
+    },
+    {
+      "kr": "훌륭한 스케이트 선수가 되기 위해 열심히 연습을 합니다.",
+      "es": "Practico duro para convertirme en un gran patinador."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "잘 부탁드립니다. 신입사원 이민우입니다.",
+        "es": "Encantado de conocerle. Soy Lee Minu, nuevo empleado."
+      },
+      {
+        "speaker": "B",
+        "kr": "반갑습니다. 회사를 위해서 열심히 일해 주십시오.",
+        "es": "Un placer. Trabaje duro por la empresa."
+      },
+      {
+        "speaker": "A",
+        "kr": "가족을 위해서 무엇을 하세요?",
+        "es": "¿Qué hace por su familia?"
+      },
+      {
+        "speaker": "B",
+        "kr": "저는 가족을 위해서 매일 기도하고 있어요.",
+        "es": "Rezo por mi familia todos los días."
+      },
+      {
+        "speaker": "A",
+        "kr": "아파트 산 것을 축하합니다.",
+        "es": "Enhorabuena por la compra del piso."
+      },
+      {
+        "speaker": "B",
+        "kr": "감사합니다. 이 집을 사기 위해서 우리 부부가 열심히 돈을 모았어요.",
+        "es": "Gracias. Mi mujer y yo ahorramos duro para comprar esta casa."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "건강",
+      "es": "salud",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "비타민",
+      "es": "vitamina",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "신입사원",
+      "es": "empleado nuevo",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)려고 vs –기 위해(서): –(으)려고 no combina con –아/어야 해요, –(으)ㅂ시다, –(으)세요 ni –(으)ㄹ까요? (✗대학교에 입학하려고 열심히 공부해야 해요); –기 위해(서) sí puede usarse con todas esas formas (대학교에 입학하기 위해서 열심히 공부해야 해요 ✓, …공부합시다 ✓, …공부하세요 ✓)."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-077",
+      "note": "–(으)려고: propósito del hablante"
+    },
+    {
+      "ref": "g-080",
+      "note": "–기로 하다: decidir hacer algo"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Tomo vitaminas a diario por mi salud.»",
+      "options": [
+        "건강을 위해서 매일 비타민을 먹고 있습니다.",
+        "건강을 위해서 매일 비타민을 먹으려고 합니다.",
+        "건강을 위해서 매일 비타민을 먹습니다.",
+        "건강하려고 매일 비타민을 먹고 있습니다."
+      ],
+      "answer": "건강을 위해서 매일 비타민을 먹고 있습니다.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? «Practico duro para convertirme en un gran patinador.»",
+      "options": [
+        "훌륭한 스케이트 선수가 되기 위해 열심히 연습을 합니다.",
+        "훌륭한 스케이트 선수가 되기 위해서 열심히 연습해야 합니다.",
+        "훌륭한 스케이트 선수가 되기 위해 열심히 연습합니다.",
+        "훌륭한 스케이트 선수가 되기 위해서 열심히 연습하세요."
+      ],
+      "answer": "훌륭한 스케이트 선수가 되기 위해 열심히 연습을 합니다.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 이 집을 사___ ___ 우리 부부가 열심히 돈을 모았어요.",
+      "answer": "기 위해",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "군인은 나라를 위해서 일하는 사람입니다.",
+      "es": "Los soldados son personas que trabajan por su país.",
+      "id": "ex-4",
+      "prompt": "군인은 나라를 위해서 일하는 사람입니다.",
+      "answer": "Los soldados son personas que trabajan por su país."
+    }
+  ]
+}

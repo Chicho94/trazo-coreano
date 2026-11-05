@@ -1,0 +1,175 @@
+{
+  "id": "g-043",
+  "type": "grammar",
+  "title": "«Cuando»: N 때, A/V–(으)ㄹ 때",
+  "titleKr": "때",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-042"
+  ],
+  "source": "Grammar in Use · Beginner U5-05",
+  "bookPage": 142,
+  "audioTrack": 87,
+  "explanation": "때 expresa el momento en que ocurre una acción o su duración: equivale a «cuando». Tras un sustantivo se usa N 때 (방학 때, 10살 때, 시험 때). Tras un verbo o adjetivo: raíz en vocal o ㄹ → –ㄹ 때 (가다 → 갈 때); raíz en consonante → –을 때 (먹다 → 먹을 때). Ojo: no se usa 때 con 오전, 오후, 아침 ni los días de la semana; con ellos va 에 (오전에, 월요일에).",
+  "structure": [
+    {
+      "kr": "N + 때",
+      "es": "«cuando N / en la época de N»",
+      "glue": "때",
+      "result": "방학 때 아륰바이트를 해요"
+    },
+    {
+      "kr": "V–ㄹ 때",
+      "es": "raíz en vocal o ㄹ",
+      "glue": "–ㄹ 때",
+      "result": "갈 때, 살 때 (irse, vivir)"
+    },
+    {
+      "kr": "V–을 때",
+      "es": "raíz en consonante",
+      "glue": "–을 때",
+      "result": "먹을 때, 들을 때 (comer, escuchar)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "방학 때 아륰바이트를 해요.",
+      "es": "Trabajo a tiempo parcial durante las vacaciones."
+    },
+    {
+      "kr": "4살 때 사진이에요.",
+      "es": "Es una foto de cuando tenía 4 años."
+    },
+    {
+      "kr": "시험 볼 때 옆 사람의 시험지를 보지 마세요.",
+      "es": "No mires los exámenes de los de al lado cuando hagas el examen."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "몇 살 때 첫 데이트를 했어요?",
+        "es": "¿Con qué edad tuviste tu primera cita?"
+      },
+      {
+        "speaker": "B",
+        "kr": "20살 때 했어요.",
+        "es": "Cuando tenía 20 años."
+      },
+      {
+        "speaker": "A",
+        "kr": "초등학교 때 친구들을 자주 만나요?",
+        "es": "¿Quedas a menudo con tus amigos de primaria?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 자주 못 만나요.",
+        "es": "No, no puedo verlos a menudo."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 옷은 실크예요. 세탁할 때 조심하세요.",
+        "es": "Esta ropa es de seda. Ten cuidado cuando la laves."
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 알았어요.",
+        "es": "Vale, entendido."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "방학",
+      "es": "vacaciones escolares",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "시험지",
+      "es": "examen (hoja)",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "세탁(하다)",
+      "es": "lavar (a lavandería)",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "실크",
+      "es": "seda",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "초등학교",
+      "es": "escuela primaria",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-06",
+      "note": "–(으)면서 expresa dos acciones simultáneas"
+    }
+  ],
+  "differenceNote": "크리스마스에 se refiere al día exacto (25 de diciembre), mientras 크리스마스 때 abarca el periodo alrededor: el día anterior, el día de Navidad y el posterior. Con sustantivos como 저녁, 점심 y 방학, 때 y 에 son equivalentes: 저녁 때 = 저녁에.",
+  "usageNotes": [
+    "때 no se combina con 오전, 오후, 아침 ni días de la semana: di 오전에 공부를 해요 (✗오전 때)."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Cuando vaya a la escuela» se dice…",
+      "options": [
+        "갈 때",
+        "갈은 때",
+        "가는 때",
+        "갔을 때"
+      ],
+      "answer": "갈 때",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Con cuál de estas palabras NO se usa 때?",
+      "options": [
+        "오전",
+        "방학",
+        "시험",
+        "10살"
+      ],
+      "answer": "오전",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 몇 살 때 첫 데이트를 했어요? — 20살 ___ 했어요.",
+      "answer": "20살 때 했어요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Trabajo a tiempo parcial durante las vacaciones.»",
+      "answer": "방학 때 아륰바이트를 해요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "La diferencia entre 크리스마스에 y 크리스마스 때…",
+      "options": [
+        "에 = el día exacto; 때 = el periodo alrededor (antes, durante y después)",
+        "Son idénticas",
+        "때 se usa solo con verbos",
+        "에 solo se usa con días de la semana"
+      ],
+      "answer": "에 = el día exacto; 때 = el periodo alrededor (antes, durante y después)",
+      "id": "ex-5"
+    }
+  ]
+}

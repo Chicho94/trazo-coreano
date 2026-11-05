@@ -1,0 +1,183 @@
+{
+  "id": "g-099",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Descubrimiento y sorpresa A/V–군요/는군요",
+  "titleKr": "A/V–군요/는군요",
+  "bookPage": 304,
+  "audioTrack": 199,
+  "source": "Grammar in Use · Beginner U21-01",
+  "prerequisites": [
+    "g-098"
+  ],
+  "explanation": "–군요/는군요 expresa sorpresa o asombro al descubrir algo nuevo, ya sea por observación o experiencia directa, ya sea por haberlo oído de otra persona. Equivale a '¡vaya, conque…!', 'en efecto' o '¡ah!' en español. Con adjetivos se añade –군요 a la raíz; con verbos, –는군요. También se adjunta a sustantivos con –(이)군요. Para el pasado se añade a la terminación de pasado: –았/었군요.",
+  "structure": [
+    {
+      "kr": "눈이 나쁘군요",
+      "glue": "나쁘다 + –군요",
+      "result": "¡Vaya, (veo que) tienes mala vista!",
+      "es": "¡Vaya, (veo que) tienes mala vista!"
+    },
+    {
+      "kr": "아이스크림을 좋아하는군요",
+      "glue": "좋아하다 + –는군요",
+      "result": "¡Conque te gusta el helado!",
+      "es": "¡Conque te gusta el helado!"
+    },
+    {
+      "kr": "감기에 걸렸군요",
+      "glue": "걸리다 pasado + –군요",
+      "result": "¡Veo que te has resfriado!",
+      "es": "¡Veo que te has resfriado!"
+    },
+    {
+      "kr": "크다 + –군요 → 크군요",
+      "glue": "adjetivo",
+      "result": "¡es grande!",
+      "es": "¡es grande!"
+    },
+    {
+      "kr": "먹다 + –는군요 → 먹는군요",
+      "glue": "verbo",
+      "result": "¡conque come!",
+      "es": "¡conque come!"
+    },
+    {
+      "kr": "학생이군요 / 의사(이)군요",
+      "glue": "sustantivo + –(이)군요",
+      "result": "¡conque eres estudiante! / ¡conque eres médico!",
+      "es": "¡conque eres estudiante! / ¡conque eres médico!"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "부디 씨는 정말 돈이 많군요",
+      "es": "¡Budi sí que tiene mucho dinero!"
+    },
+    {
+      "kr": "정말 비가 오는군요",
+      "es": "¡Vaya, de verdad está lloviendo!"
+    },
+    {
+      "kr": "아, 사장님이시군요. 안녕하세요",
+      "es": "¡Ah, conque es usted el presidente! Encantado."
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "부디 씨가 이번에 차를 또 바꿨어요.",
+        "es": "Budi ha vuelto a cambiar de coche."
+      },
+      {
+        "speaker": "B",
+        "kr": "그래요? 부디 씨는 정말 돈이 많군요.",
+        "es": "¿Ah, sí? Budi sí que tiene mucho dinero."
+      },
+      {
+        "speaker": "A",
+        "kr": "댄 씨, 인사하세요. 이분이 우리 회사 사장님이세요.",
+        "es": "Dane, saluda. Esta persona es el presidente de nuestra empresa."
+      },
+      {
+        "speaker": "B",
+        "kr": "아, 사장님이시군요. 안녕하세요.",
+        "es": "¡Ah, conque es usted el presidente! Encantado."
+      },
+      {
+        "speaker": "A",
+        "kr": "우산 있어요? 지금 밖에 비가 와요.",
+        "es": "¿Tienes paraguas? Ahora está lloviendo fuera."
+      },
+      {
+        "speaker": "B",
+        "kr": "정말 비가 오는군요. 우산이 없는데 어떻게 하죠?",
+        "es": "¡Vaya, de verdad llueve! No tengo paraguas, ¿qué hago?"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "차를 바꾸다",
+      "es": "cambiar de coche",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "사장님",
+      "es": "presidente (de empresa)",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "인사하다",
+      "es": "saludar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "감기에 걸리다",
+      "es": "resfriarse",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "우산",
+      "es": "paraguas",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Formas base: 학생이다→학생이군요, 의사이다→의사(이)군요, 피곤하다→피곤하군요, 덥다→덥군요, 가다→가는군요, 사다→사는군요, 운동하다→운동하는군요, 만들다→만드는군요. Estilo informal llano: –구나/–군 (adjetivos), –는구나/–는군 (verbos), –(이)구나/–(이)군 (sustantivos): 저 아이가 제 동생이구나; 응, 그래서 늦었구나."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? '¡Conque te gusta el helado!'",
+      "options": [
+        "아이스크림을 좋아하는군요",
+        "아이스크림을 좋아군요",
+        "아이스크림을 좋아는군요"
+      ],
+      "answer": "아이스크림을 좋아하는군요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? '¡Veo que te has resfriado!'",
+      "options": [
+        "감기에 걸렸군요",
+        "감기에 걸리는군요",
+        "감기에 걸리군요"
+      ],
+      "answer": "감기에 걸렸군요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 아, 사장님이시___? (¡conque es usted el presidente!)",
+      "answer": "군요",
+      "hint": "sustantivo honorífico + –(이)군요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: '¡Vaya, tienes mala vista!' (눈이 나쁘___)",
+      "answer": "군요",
+      "hint": "adjetivo + –군요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "정말 비가 오는군요. 우산이 없는데 어떻게 하죠?",
+      "es": "¡Vaya, de verdad llueve! No tengo paraguas, ¿qué hago?",
+      "id": "ex-5",
+      "prompt": "정말 비가 오는군요. 우산이 없는데 어떻게 하죠?",
+      "answer": "¡Vaya, de verdad llueve! No tengo paraguas, ¿qué hago?"
+    }
+  ]
+}

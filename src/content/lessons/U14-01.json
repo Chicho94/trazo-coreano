@@ -1,0 +1,160 @@
+{
+  "id": "g-074",
+  "type": "grammar",
+  "title": "A/V–(으)ㄴ/는데 ② (razón o información)",
+  "titleKr": "비가 오는데 우산이 없어요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-073"
+  ],
+  "source": "Grammar in Use · Beginner U14-01",
+  "bookPage": 232,
+  "audioTrack": 149,
+  "difficulty": "core",
+  "explanation": "–(으)ㄴ/는데 ② se usa cuando la primera cláusula expresa la razón o situación de fondo de la segunda, o cuando introduce su contenido; equivale a «así que / entonces / y» en español. Con adjetivos: raíz en vocal → –ㄴ 데; raíz en consonante → –은데. Con verbos → –는데. 이다 se combina como 인데. Compare con –(으)ㄴ/는데 ① (contraste, U4-04).",
+  "structure": [
+    {
+      "kr": "춥다 + 은데",
+      "es": "tener frío",
+      "glue": "+",
+      "result": "추운데 → 추운데"
+    },
+    {
+      "kr": "오다 + 는데",
+      "es": "llover",
+      "glue": "+",
+      "result": "오는데"
+    },
+    {
+      "kr": "학생이다 + 인데",
+      "es": "ser estudiante",
+      "glue": "+",
+      "result": "학생인데"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "추운데 창문을 닫을까요?",
+      "es": "Hace frío, así que ¿cierro la ventana?"
+    },
+    {
+      "kr": "비가 오는데 우산이 없어요.",
+      "es": "Está lloviendo y no tengo paraguas."
+    },
+    {
+      "kr": "제 동생은 학생인데 공부를 아주 잘해요.",
+      "es": "Mi hermana pequeña es estudiante y estudia muy bien."
+    },
+    {
+      "kr": "많이 샀는데 이제 갈까요?",
+      "es": "Ya has comprado mucho, así que ¿nos vamos?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "요코 씨가 회사원이에요?",
+        "es": "¿Yoko trabaja en una empresa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 아직 학생인데 올해 졸업할 거예요.",
+        "es": "No, aún es estudiante, pero se gradúa este año."
+      },
+      {
+        "speaker": "A",
+        "kr": "학교 근처에 어느 식당이 괜찮아요?",
+        "es": "¿Qué restaurante hay bueno cerca de la escuela?"
+      },
+      {
+        "speaker": "B",
+        "kr": "학교 옆에 '만나 식당'이 괜찮은데 거기 한번 가 보세요.",
+        "es": "El restaurante Manna, justo al lado de la escuela, es bastante bueno, así que pruébalo."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 옷을 어제 샀는데 마음에 안 들어요.",
+        "es": "Compré esta ropa ayer, pero no me convence."
+      },
+      {
+        "speaker": "B",
+        "kr": "왜요? 지수 씨한테 잘 어울려요.",
+        "es": "¿Por qué? Te queda bien, Jisu."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "우산",
+      "es": "paraguas",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "동생",
+      "es": "hermano/a menor",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "따뜻하다",
+      "es": "calentito",
+      "pos": "adjective",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "A diferencia de –(으)ㄴ/는데 ① (contraste), aquí la primera cláusula da contexto o causa de la segunda sin contradicción: 비가 오는데 우산이 없어요 (no hay contraste, hay consecuencia)."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-038",
+      "note": "A/V–(으)ㄴ/는데 ①: contraste"
+    },
+    {
+      "ref": "g-075",
+      "note": "V–(으)니까 ②: causa con misma estructura"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Está lloviendo y no tengo paraguas.»",
+      "options": [
+        "비가 오는데 우산이 없어요.",
+        "비가 오니까 우산이 없어요.",
+        "비가 오고 우산이 없어요.",
+        "비가 와서 우산이 없어요."
+      ],
+      "answer": "비가 오는데 우산이 없어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Elige la forma correcta: «Mi hermana es estudiante y estudia muy bien.»",
+      "options": [
+        "제 동생은 학생인데 공부를 아주 잘해요.",
+        "제 동생은 학생는데 공부를 아주 잘해요.",
+        "제 동생은 학생은데 공부를 아주 잘해요.",
+        "제 동생은 학생인 공부를 아주 잘해요."
+      ],
+      "answer": "제 동생은 학생인데 공부를 아주 잘해요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 춥___ 창문을 닫을까요?",
+      "answer": "은데",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "많이 샀는데 이제 갈까요?",
+      "es": "Ya has comprado mucho, así que ¿nos vamos?",
+      "id": "ex-4",
+      "prompt": "많이 샀는데 이제 갈까요?",
+      "answer": "Ya has comprado mucho, así que ¿nos vamos?"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "id": "g-018",
+  "type": "grammar",
+  "title": "«Y»: 와/과, (이)랑, 하고",
+  "level": "beginner",
+  "prerequisites": ["g-017"],
+  "source": "Grammar in Use · Beginner U3-04",
+  "titleKr": "N와/과, N(이)랑, N하고",
+  "explanation": "Tres formas de enlazar con «y»: 와/과 (vocal+와, consonante+과) es de registro escrito/formal; (이)랑 y 하고 son coloquiales. Solo la última palabra de la lista lleva la partícula: 딸기와 수박과 감을 좋아해요. También significan «con» (acompañamiento), seguido a menudo de 같이/함께 «juntos»: 친구하고 같이 영화를 봤어요. No se mezclan en una misma lista: 딸기와 바나나하고 감을… ✗.",
+  "examples": [
+    { "kr": "저는 수박과 딸기를 좋아해요.", "es": "Me gustan la sandía y las fresas." },
+    { "kr": "어제 가방이랑 모자를 샀어요.", "es": "Ayer compré un bolso y un sombrero." },
+    { "kr": "내일 친구하고 같이 영화를 볼 거예요.", "es": "Mañana veré una película con un amigo." }
+  ],
+  "structure": [
+    { "kr": "의자와 책상", "es": "registro escrito", "glue": "vocal+와 / consonante+과", "result": "의자와 책상이 있습니다" },
+    { "kr": "엄마랑 아빠랑", "es": "coloquial (이)랑", "glue": "vocal+랑 / consonante+이랑", "result": "엄마랑 아빠는 회사에 가요" },
+    { "kr": "불고기하고 비빔밥", "es": "coloquial 하고", "glue": "N + 하고", "result": "불고기하고 비빔밥을 먹어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "교실에 누가 있습니까?", "es": "¿Quién está en el aula?" },
+      { "speaker": "B", "kr": "선생님과 학생들이 있습니다.", "es": "El profesor y los estudiantes." },
+      { "speaker": "A", "kr": "무슨 음식을 좋아해요?", "es": "¿Qué comida te gusta?" },
+      { "speaker": "B", "kr": "냉면이랑 김밥을 좋아해요.", "es": "Me gustan los fideos fríos y el kimbap." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "수박", "es": "sandía", "pos": "sustantivo", "fromExample": true },
+    { "kr": "가방", "es": "bolso", "pos": "sustantivo", "fromExample": true },
+    { "kr": "모자", "es": "sombrero", "pos": "sustantivo", "fromExample": true },
+    { "kr": "같이", "es": "juntos", "pos": "adverbio", "fromExample": true },
+    { "kr": "냉면", "es": "fideos fríos", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U4-02", "note": "-거나 enlaza VERBOS con «o»; 와/과 enlaza SUSTANTIVOS." },
+    { "ref": "U3-15", "note": "(이)나 enlaza alternativas con «o»." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 76,
+  "audioTrack": 38,
+  "items": [
+    { "id": "g018-ex1", "kind": "multiple-choice", "prompt": "¿Cuál es la forma correcta de «bolso y sombrero» en registro formal?", "answer": "가방과 모자", "options": ["가방과 모자", "가방와 모자", "가방이랑 모자과", "가방하고 모자과"] },
+    { "id": "g018-ex2", "kind": "hangul-writing", "prompt": "Escribe «comí kimbap y bulgogi» (비빔밥, 불고기).", "answer": "비빔밥하고 불고기를 먹었어요." },
+    { "id": "g018-ex3", "kind": "multiple-choice", "prompt": "«엄마랑 아빠는 회사에 가요» significa…", "answer": "Mamá y papá van a la oficina.", "options": ["Mamá y papá van a la oficina.", "Mamá o papá va a la oficina.", "Voy a la oficina con mamá y papá.", "Ni mamá ni papá van a la oficina."] },
+    { "id": "g018-ex4", "kind": "dialogue-completion", "prompt": "B responde a «무슨 음식을 좋아해요?» con 냉면 y 김밥 (coloquial).", "answer": "냉면이랑 김밥을 좋아해요." },
+    { "id": "g018-ex5", "kind": "multiple-choice", "prompt": "¿Cuál frase es INCORRECTA por mezclar partículas de lista?", "answer": "저는 딸기와 바나나하고 감을 좋아해요.", "options": ["저는 딸기와 바나나하고 감을 좋아해요.", "저는 딸기와 바나나와 감을 좋아해요.", "저는 딸기랑 바나나랑 감을 좋아해요.", "저는 딸기하고 바나나하고 감을 좋아해요."] }
+  ],
+  "usageNotes": [
+    "와/과 suena a escrito o discurso; en la calle casi siempre (이)랑/하고.",
+    "Para «con alguien» también sirven: 친구랑 같이 «con un amigo».",
+    "La partícula va solo tras el último ítem de la enumeración."
+  ]
+}

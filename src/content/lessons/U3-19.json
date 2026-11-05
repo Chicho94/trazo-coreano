@@ -1,0 +1,55 @@
+{
+  "id": "g-033",
+  "type": "grammar",
+  "title": "Comparativo: 보다",
+  "level": "beginner",
+  "prerequisites": ["g-032"],
+  "source": "Grammar in Use · Beginner U3-19",
+  "titleKr": "N보다",
+  "explanation": "보다 marca el ESTÁNDAR de comparación («que»): 비행기가 기차보다 빨라요 «el avión es más rápido que el tren». Se añade al sustantivo de referencia; el adjetivo puede llevar 더/덜 «más/menos», que a menudo se omiten: 여름보다 봄을 더 좋아해요 = 여름보다 봄을 좋아해요. El orden sujeto↔estándar puede invertirse: 봄이 여름보다 더 좋아요. Compara dos elementos con A가 B보다 형용사.",
+  "examples": [
+    { "kr": "비행기가 기차보다 빨라요.", "es": "El avión es más rápido que el tren." },
+    { "kr": "동생이 언니보다 더 커요.", "es": "La hermana pequeña es más alta que la mayor." },
+    { "kr": "백화점이 시장보다 더 비싸요.", "es": "Los grandes almacenes son más caros que el mercado." }
+  ],
+  "structure": [
+    { "kr": "기차보다", "es": "estándar de comparación", "glue": "N + 보다", "result": "비행기가 기차보다 빨라요" },
+    { "kr": "더 / 덜", "es": "más / menos (omisibles)", "glue": "보다 + (더/덜) + adjetivo", "result": "봄을 더 좋아해요" },
+    { "kr": "언니보다 동생이", "es": "orden invertido", "glue": "B보다 A가", "result": "동생이 더 커요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "봄을 좋아해요, 여름을 좋아해요?", "es": "¿Te gusta más la primavera o el verano?" },
+      { "speaker": "B", "kr": "여름보다 봄을 더 좋아해요.", "es": "Me gusta más la primavera que el verano." },
+      { "speaker": "A", "kr": "댄 씨, 토요일이 바빠요, 일요일이 바빠요?", "es": "Dane, ¿estás más ocupado el sábado o el domingo?" },
+      { "speaker": "B", "kr": "저는 일요일에 교회에 가요. 그래서 일요일이 더 바빠요.", "es": "Voy a la iglesia el domingo, así que el domingo estoy más ocupado." },
+      { "speaker": "A", "kr": "제주도하고 서울하고 어디가 더 따뜻해요?", "es": "¿Qué está más caliente, Jeju o Seúl?" },
+      { "speaker": "B", "kr": "제주도가 더 따뜻해요.", "es": "Jeju está más caliente." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "비행기", "es": "avión", "pos": "sustantivo", "fromExample": true },
+    { "kr": "백화점", "es": "grandes almacenes", "pos": "sustantivo", "fromExample": true },
+    { "kr": "교회", "es": "iglesia", "pos": "sustantivo", "fromExample": true },
+    { "kr": "따뜻하다", "es": "ser cálido", "pos": "adjetivo", "fromExample": true },
+    { "kr": "언니", "es": "hermana mayor", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-18", "note": "처럼/같이 = «como»; 보다 = «más… que»." },
+    { "ref": "U12-04", "note": "El superlativo se construye con 제일/가장 + adjetivo sobre el patrón de 보다." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 114,
+  "audioTrack": 68,
+  "items": [
+    { "id": "g033-ex1", "kind": "multiple-choice", "prompt": "«비행기가 기차보다 빨라요» significa…", "answer": "El avión es más rápido que el tren.", "options": ["El avión es más rápido que el tren.", "El tren es más rápido que el avión.", "El avión y el tren son igual de rápidos.", "El avión es rápido y el tren no."] },
+    { "id": "g033-ex2", "kind": "hangul-writing", "prompt": "Escribe «me gusta más la primavera que el verano» (여름보다 봄을 더).", "answer": "여름보다 봄을 더 좋아해요." },
+    { "id": "g033-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "동생이 언니보다 더 커요.", "options": ["동생이 언니보다 더 커요.", "동생이 언니를 더 커요.", "동생이 언니가 더 커요.", "동생이 언니는 더 커요."] },
+    { "id": "g033-ex4", "kind": "dialogue-completion", "prompt": "B prefiere la primavera al verano.", "answer": "여름보다 봄을 더 좋아해요." },
+    { "id": "g033-ex5", "kind": "multiple-choice", "prompt": "더 y 덜 con 보다…", "answer": "se pueden omitir sin cambiar el sentido básico", "options": ["se pueden omitir sin cambiar el sentido básico", "son obligatorias", "solo 덜 puede omitirse", "cambian el significado por completo"] }
+  ],
+  "usageNotes": [
+    "La comparación se construye A가 B보다 + adjetivo; el orden invertido es igualmente válido.",
+    "Para preguntar comparaciones: 어디가 더 따뜻해요? «¿dónde hace más calor?»."
+  ]
+}

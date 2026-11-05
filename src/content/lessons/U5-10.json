@@ -1,0 +1,161 @@
+{
+  "id": "g-048",
+  "type": "grammar",
+  "title": "«Desde hace / hace… que»: V–(으)ㄴ 지",
+  "titleKr": "–(으)ㄴ 지",
+  "level": "beginner",
+  "difficulty": "advanced",
+  "prerequisites": [
+    "g-047"
+  ],
+  "source": "Grammar in Use · Beginner U5-10",
+  "bookPage": 157,
+  "audioTrack": 97,
+  "explanation": "–(으)ㄴ 지 indica cuánto tiempo ha pasado desde que ocurrió una situación o acción: equivale a «desde hace / hace X tiempo que». Puede expresarse de varias formas: –(으)ㄴ 지 ~ 되다 (se cumple X tiempo), –(으)ㄴ 지 ~ 넘다 (supera X tiempo), –(으)ㄴ 지 ~ 안 되다 (aún no llega a X tiempo). Formación: raíz en vocal o ㄹ → –ㄴ 지 (가다 → 간 지); raíz en consonante → –은 지 (먹다 → 먹은 지).",
+  "structure": [
+    {
+      "kr": "V–ㄴ/은 지 + tiempo + 되다",
+      "es": "«se cumple X tiempo desde que»",
+      "glue": "–(으)ㄴ 지",
+      "result": "온 지 2년이 되었습니다 (hace dos años que vine)"
+    },
+    {
+      "kr": "V–ㄴ/은 지 + tiempo + 넘다",
+      "es": "«supera X tiempo desde que»",
+      "glue": "–(으)ㄴ 지",
+      "result": "사귄 지 3년이 넘었어요 (llevamos más de tres años saliendo)"
+    },
+    {
+      "kr": "V–ㄴ/은 지 + tiempo + 안 되다",
+      "es": "«aún no llega a X tiempo»",
+      "glue": "–(으)ㄴ 지",
+      "result": "공부한 지 6개월이 안 되었어요 (aún no hace seis meses que estudio)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "저는 한국에 온 지 2년이 되었습니다.",
+      "es": "Hace dos años que vine a Corea."
+    },
+    {
+      "kr": "담배 끊은 지 한 달 되었어요.",
+      "es": "Hace un mes que dejé de fumar."
+    },
+    {
+      "kr": "컴퓨터 게임을 한 지 5시간이 넘었어요.",
+      "es": "Llevo más de cinco horas jugando a videojuegos."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "언제부터 한국어를 공부했어요?",
+        "es": "¿Desde cuándo estudias coreano?"
+      },
+      {
+        "speaker": "B",
+        "kr": "한국어를 공부한 지 6개월이 되었어요.",
+        "es": "Hace seis meses que empecé a estudiar coreano."
+      },
+      {
+        "speaker": "A",
+        "kr": "남자 친구와 얼마나 사귀었어요?",
+        "es": "¿Cuánto tiempo llevas saliendo con tu novio?"
+      },
+      {
+        "speaker": "B",
+        "kr": "사귄 지 3년이 넘었어요.",
+        "es": "Llevamos más de tres años saliendo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "담배",
+      "es": "cigarrillo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "끊다",
+      "es": "dejar (un hábito) / cortar",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "사귀다",
+      "es": "salir con / tener relación",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "되다",
+      "es": "cumplirse (un tiempo)",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "넘다",
+      "es": "superar / pasar de",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-09",
+      "note": "동안 mide duración; –(으)ㄴ 지 mide tiempo transcurrido desde el inicio"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Hace dos años que vine a Corea»…",
+      "options": [
+        "한국에 온 지 2년이 되었습니다.",
+        "한국에 온 지 2년이 넘었습니다.",
+        "한국에 온 지 2년이 안 되었습니다.",
+        "한국에 온 지 2년이 있습니다."
+      ],
+      "answer": "한국에 온 지 2년이 되었습니다.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué forma se usa con raíz en consonante (먹다)?",
+      "options": [
+        "먹은 지",
+        "먹ㄴ 지",
+        "먹는 지",
+        "먹을 지"
+      ],
+      "answer": "먹은 지",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 남자 친구와 얼마나 사귀었어요? — 사귄 지 3년이 ___ .",
+      "answer": "사귄 지 3년이 넘었어요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Llevo más de cinco horas jugando a videojuegos.»",
+      "answer": "컴퓨터 게임을 한 지 5시간이 넘었어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "–(으)ㄴ 지 ~ 안 되다 significa…",
+      "options": [
+        "«aún no llega a X tiempo desde que»",
+        "«hace exactamente X tiempo»",
+        "«supera X tiempo»",
+        "«durante X tiempo»"
+      ],
+      "answer": "«aún no llega a X tiempo desde que»",
+      "id": "ex-5"
+    }
+  ]
+}

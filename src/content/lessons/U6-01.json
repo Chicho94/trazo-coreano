@@ -1,0 +1,178 @@
+{
+  "id": "g-049",
+  "type": "grammar",
+  "title": "«Poder / no poder»: V–(으)ㄹ 수 있다/없다",
+  "titleKr": "–(으)ㄹ 수 있다/없다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-048"
+  ],
+  "source": "Grammar in Use · Beginner U6-01",
+  "bookPage": 160,
+  "audioTrack": 99,
+  "explanation": "Este patrón expresa habilidad o posibilidad: alguien «puede» hacer algo o «no puede» hacerlo. Con raíz en vocal o ㄹ → –ㄹ 수 있다/없다 (갈 수 있어요); con raíz en consonante → –을 수 있다/없다 (먹을 수 있어요). Para dar más énfasis (la sensación de «de verdad no puedo / no hay manera»), se añade la partícula 가: –(으)ㄹ 수가 있다/없다 (떡볶이가 매워서 먹을 수가 없어요, 길이 막혀서 갈 수가 없어요).",
+  "structure": [
+    {
+      "kr": "V–ㄹ 수 있다/없다",
+      "es": "raíz en vocal o ㄹ",
+      "glue": "–ㄹ 수 있다/없다",
+      "result": "가다 → 갈 수 있어요 (puedo ir)"
+    },
+    {
+      "kr": "V–을 수 있다/없다",
+      "es": "raíz en consonante",
+      "glue": "–을 수 있다/없다",
+      "result": "먹다 → 먹을 수 없어요 (no puedo comer)"
+    },
+    {
+      "kr": "V–(으)ㄹ 수가 있다/없다",
+      "es": "variante enfática",
+      "glue": "–(으)ㄹ 수가",
+      "result": "갈 수가 없어요 (no hay manera de ir)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "이 영화를 볼 수 있어요.",
+      "es": "Podemos ver esta película."
+    },
+    {
+      "kr": "한국말을 할 수 있어요.",
+      "es": "Puedo hablar coreano."
+    },
+    {
+      "kr": "아프리카 말을 할 수 없어요.",
+      "es": "No puedo hablar afrikáans."
+    },
+    {
+      "kr": "한자를 읽을 수 있어요.",
+      "es": "Puedo leer caracteres hanja."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "무슨 운동을 할 수 있어요?",
+        "es": "¿Qué deportes sabes practicar?"
+      },
+      {
+        "speaker": "B",
+        "kr": "축구를 할 수 있어요. 그리고 태권도도 할 수 있어요. 그렇지만 수영은 할 수 없어요.",
+        "es": "Sé jugar al fútbol. Y también sé taekwondo. Pero no sé nadar."
+      },
+      {
+        "speaker": "A",
+        "kr": "요코 씨, 오늘 저녁에 만날 수 있어요?",
+        "es": "Yoko, ¿puedes quedar esta noche?"
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 만날 수 없어요. 약속이 있어요.",
+        "es": "Lo siento. No puedo, tengo otro compromiso."
+      },
+      {
+        "speaker": "A",
+        "kr": "한국 드라마를 이해할 수 있어요?",
+        "es": "¿Entiendes los dramas coreanos?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 드라마는 조금 이해할 수 있어요. 그렇지만 뉴스는 이해할 수 없어요.",
+        "es": "Sí, los dramas los entiendo un poco. Pero las noticias no las entiendo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "태권도",
+      "es": "taekwondo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "약속",
+      "es": "compromiso / cita",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "이해(하다)",
+      "es": "entender / comprensión",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "한자",
+      "es": "caracteres hanja",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "수영",
+      "es": "natación",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U6-02",
+      "note": "–(으)ㄹ 줄 알다/모르다 se usa para habilidades aprendidas (saber hacer)"
+    }
+  ],
+  "usageNotes": [
+    "Para enfatizar que algo «de verdad» no es posible, añade 가: –(으)ㄹ 수가 없어요."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«No puedo comer» se dice…",
+      "options": [
+        "먹을 수 없어요.",
+        "먹을 수가 없어요.",
+        "먹ㄹ 수 없어요.",
+        "먹는 수 없어요."
+      ],
+      "answer": "먹을 수 없어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué añade la partícula 가 en –(으)ㄹ 수가 없다?",
+      "options": [
+        "énfasis: «de verdad no puedo / no hay manera»",
+        "cambia el significado a futuro",
+        "indica pasado",
+        "hace la frase interrogativa"
+      ],
+      "answer": "énfasis: «de verdad no puedo / no hay manera»",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 요코 씨, 오늘 저녁에 만날 수 있어요? — 미안해요. 만날 수 ___ . 약속이 있어요.",
+      "answer": "만날 수 없어요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Sé jugar al fútbol, pero no sé nadar.»",
+      "answer": "축구를 할 수 있어요. 그렇지만 수영은 할 수 없어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "한자를 읽을 수 있어요 significa…",
+      "options": [
+        "Puedo leer caracteres hanja.",
+        "No puedo leer caracteres hanja.",
+        "Quiero leer caracteres hanja.",
+        "Voy a leer caracteres hanja."
+      ],
+      "answer": "Puedo leer caracteres hanja.",
+      "id": "ex-5"
+    }
+  ]
+}

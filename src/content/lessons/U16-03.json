@@ -1,0 +1,146 @@
+{
+  "id": "g-083",
+  "type": "grammar",
+  "title": "A/V–아/어도",
+  "titleKr": "이 옷이 마음에 들어요. 비싸도 사고 싶어요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-082"
+  ],
+  "source": "Grammar in Use · Beginner U16-03",
+  "bookPage": 257,
+  "audioTrack": 167,
+  "difficulty": "basic",
+  "explanation": "–아/어도 indica que la situación de la segunda cláusula ocurre con independencia de la acción o estado de la primera («aunque / a pesar de que / aun si»). Raíz en ㅏ o ㅗ → –아도; otras vocales → –어도; verbos en 하다 → –해도 (공부해도, 피곤해도). El sentido de –아/어도 puede enfatizarse con 아무리 delante del verbo: 나는 아무리 바빠도 아침을 꼭 먹어요 «por muy ocupado que esté, siempre desayuno».",
+  "structure": [
+    {
+      "kr": "가다 + 아도",
+      "es": "ir",
+      "glue": "+",
+      "result": "가도"
+    },
+    {
+      "kr": "먹다 + 어도",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹어도"
+    },
+    {
+      "kr": "피곤하다 + 해도",
+      "es": "cansado",
+      "glue": "+",
+      "result": "피곤해도"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "크게 말해도 할머니가 못 들어요.",
+      "es": "Aunque hables alto, la abuela no puede oírte."
+    },
+    {
+      "kr": "이 옷이 마음에 들어요. 비싸도 사고 싶어요.",
+      "es": "Esta ropa me gusta. Aunque sea cara, quiero comprarla."
+    },
+    {
+      "kr": "뉴스를 들어도 이해하지 못해요.",
+      "es": "Aunque escucho las noticias, no las entiendo."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "3시까지 명동에 가야 해요. 택시를 탑시다.",
+        "es": "Tenemos que estar en Myeongdong antes de las 3. Tomemos un taxi."
+      },
+      {
+        "speaker": "B",
+        "kr": "지금 2시 50분이에요. 택시를 타도 3시까지 못 가요.",
+        "es": "Son las 2:50. Aunque tomemos un taxi, no llegamos antes de las 3."
+      },
+      {
+        "speaker": "A",
+        "kr": "요즘 바빠서 아침을 못 먹어요.",
+        "es": "Últimamente estoy tan ocupado que no desayuno."
+      },
+      {
+        "speaker": "B",
+        "kr": "바빠도 아침 식사를 꼭 해야 해요. 아침 식사를 안 하면 건강에 안 좋아요.",
+        "es": "Aunque estés ocupado, tienes que desayunar sí o sí. No desayunar es malo para la salud."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "할머니",
+      "es": "abuela",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "비싸다",
+      "es": "caro",
+      "pos": "adjective",
+      "fromExample": true
+    },
+    {
+      "kr": "식사",
+      "es": "comida (refección)",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "아무리 + A/V–아/어도 = «por muy/mucho que…»: 그 옷이 아무리 비싸도 살 거예요 «por muy cara que sea esa ropa, la compraré»."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-054",
+      "note": "–아/어도 되다: permiso"
+    },
+    {
+      "ref": "g-081",
+      "note": "A/V–(으)면: condición"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Aunque sea cara, quiero comprarla.»",
+      "options": [
+        "비싸도 사고 싶어요.",
+        "비싸면 사고 싶어요.",
+        "비싸고 사고 싶어요.",
+        "비싸서 사고 싶어요."
+      ],
+      "answer": "비싸도 사고 싶어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Por muy ocupado que esté, siempre desayuno.»",
+      "options": [
+        "나는 아무리 바빠도 아침을 꼭 먹어요.",
+        "나는 아무리 바쁘면 아침을 꼭 먹어요.",
+        "나는 바빠도 아침을 아무리 먹어요.",
+        "나는 아무리 바쁘고 아침을 꼭 먹어요."
+      ],
+      "answer": "나는 아무리 바빠도 아침을 꼭 먹어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 택시를 타___ 3시까지 못 가요.",
+      "answer": "도",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "뉴스를 들어도 이해하지 못해요.",
+      "es": "Aunque escucho las noticias, no las entiendo.",
+      "id": "ex-4",
+      "prompt": "뉴스를 들어도 이해하지 못해요.",
+      "answer": "Aunque escucho las noticias, no las entiendo."
+    }
+  ]
+}

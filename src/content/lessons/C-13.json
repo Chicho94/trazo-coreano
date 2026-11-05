@@ -1,0 +1,144 @@
+{
+  "id": "c-013",
+  "type": "conversation",
+  "title": "Aprender coreano: razones y motivos",
+  "titleKr": "한국어 공부",
+  "level": "beginner",
+  "prerequisites": [
+    "g-059"
+  ],
+  "source": "King Sejong 1 · U11",
+  "bookPage": 142,
+  "explanation": "Para explicar por qué estudias algo: V–아/어서 enlaza razón y consecuencia (한국 회사에서 일해요. 그래서 한국어를 공부해요). 왜…? pregunta el motivo, y 토요일에 같이 …–ㄹ까요? convierte el motivo en plan.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "로라 씨는 왜 한국어를 공부해요?",
+        "es": "Laura, ¿por qué estudias coreano?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "저는 한국 회사에서 일해요. 그래서 한국어를 공부해요.",
+        "es": "Trabajo en una empresa coreana. Por eso estudio coreano."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "저는 한국 영화를 좋아해요.",
+        "es": "A mí me gusta el cine coreano."
+      },
+      {
+        "speaker": "로라",
+        "kr": "그러면 토요일에 같이 한국 영화를 볼까요?",
+        "es": "Entonces, ¿vamos el sábado a ver una película coreana?"
+      },
+      {
+        "speaker": "치엔",
+        "kr": "네, 좋아요.",
+        "es": "Sí, me encanta."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "왜",
+      "es": "por qué"
+    },
+    {
+      "kr": "한국어",
+      "es": "idioma coreano"
+    },
+    {
+      "kr": "공부하다",
+      "es": "estudiar"
+    },
+    {
+      "kr": "회사",
+      "es": "empresa"
+    },
+    {
+      "kr": "일하다",
+      "es": "trabajar"
+    },
+    {
+      "kr": "그래서",
+      "es": "por eso"
+    },
+    {
+      "kr": "그러면",
+      "es": "entonces"
+    },
+    {
+      "kr": "영화",
+      "es": "película"
+    },
+    {
+      "kr": "음악",
+      "es": "música"
+    },
+    {
+      "kr": "배우다",
+      "es": "aprender"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—로라 씨는 왜 한국어를 공부해요? —___ (Trabajo en una empresa coreana. Por eso estudio coreano.)",
+      "answer": "한국 회사에서 일해요. 그래서 한국어를 공부해요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U11: ¿por qué estudia 치엔?",
+      "answer": "한국 영화를 좋아해서",
+      "options": [
+        "한국 영화를 좋아해서",
+        "한국 회사에서 일해서",
+        "한국 음악을 싫어해서",
+        "학교에서 배워서"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «그러면 토요일에 같이 한국 영화를 볼까요?»?",
+      "answer": "Entonces, ¿vamos el sábado a ver una película coreana?",
+      "options": [
+        "Entonces, ¿vamos el sábado a ver una película coreana?",
+        "El sábado odio el cine coreano.",
+        "¿Por qué estudias coreano el sábado?",
+        "El sábado trabajo en una empresa coreana."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di ‘Por eso estudio coreano’ en coreano.",
+      "answer": "그래서 한국어를 공부해요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál conecta correctamente razón → consecuencia?",
+      "answer": "한국 회사에서 일해요. 그래서 한국어를 배워요.",
+      "options": [
+        "한국 회사에서 일해요. 그래서 한국어를 배워요.",
+        "한국 회사에서 일해요. 그래서 한국어를 안 배워요.",
+        "한국어를 배워요. 그래서 한국 회사에서 일해요.",
+        "한국 회사에서 일해요. 하지만 한국어를 배워요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-059",
+      "note": "–아/어서 — razón"
+    },
+    {
+      "ref": "g-061",
+      "note": "–기 때문에 — causa"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "id": "c-017",
+  "type": "conversation",
+  "title": "Cultura: las cuatro estaciones",
+  "titleKr": "한국의 사계절",
+  "level": "beginner",
+  "prerequisites": [
+    "g-004"
+  ],
+  "source": "King Sejong 1 · 문화 3",
+  "bookPage": 130,
+  "explanation": "Corea tiene cuatro estaciones bien marcadas y cada una tiene su actividad: en primavera (봄) se van a ver flores (꽃구경); en verano (여름), al agua (물놀이); en otoño (가을), a ver el follaje (단풍 구경); en invierno (겨울), a esquiar (스키).",
+  "vocabulary": [
+    {
+      "kr": "사계절",
+      "es": "las cuatro estaciones"
+    },
+    {
+      "kr": "계절",
+      "es": "estación del año"
+    },
+    {
+      "kr": "봄",
+      "es": "primavera"
+    },
+    {
+      "kr": "여름",
+      "es": "verano"
+    },
+    {
+      "kr": "가을",
+      "es": "otoño"
+    },
+    {
+      "kr": "겨울",
+      "es": "invierno"
+    },
+    {
+      "kr": "꽃구경",
+      "es": "ver las flores"
+    },
+    {
+      "kr": "물놀이",
+      "es": "juegos en el agua"
+    },
+    {
+      "kr": "단풍",
+      "es": "follaje otoñal"
+    },
+    {
+      "kr": "스키",
+      "es": "esquí"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuántas estaciones tiene Corea?",
+      "answer": "4",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "6"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué se hace en primavera?",
+      "answer": "꽃구경 — ir a ver las flores",
+      "options": [
+        "꽃구경 — ir a ver las flores",
+        "스키 — esquiar",
+        "물놀이 — jugar en el agua",
+        "단풍 구경 — ver el follaje"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué se hace en invierno?",
+      "answer": "스키를 타요 — esquiar",
+      "options": [
+        "스키를 타요 — esquiar",
+        "물놀이를 해요",
+        "꽃을 봐요",
+        "수영을 해요"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di ‘Corea tiene cuatro estaciones’ en coreano.",
+      "answer": "한국에는 사계절이 있어요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "Une la estación correcta: 단풍 구경 (follaje rojizo).",
+      "answer": "가을 (otoño)",
+      "options": [
+        "가을 (otoño)",
+        "봄 (primavera)",
+        "여름 (verano)",
+        "겨울 (invierno)"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-004",
+      "note": "Fechas y estaciones del año"
+    },
+    {
+      "ref": "g-043",
+      "note": "–(으)ㄹ 때 — cuando"
+    }
+  ]
+}

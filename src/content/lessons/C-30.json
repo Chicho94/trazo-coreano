@@ -1,0 +1,131 @@
+{
+  "id": "c-030",
+  "type": "conversation",
+  "title": "Cultura: atracciones en Corea",
+  "titleKr": "한국의 여행지",
+  "level": "beginner",
+  "prerequisites": [
+    "c-029"
+  ],
+  "source": "King Sejong 2 · 문화 3",
+  "bookPage": 106,
+  "explanation": "Corea tiene muchos lugares emblemáticos: Seúl, la capital moderna con el palacio Changdeokgung (Patrimonio de la Humanidad); la isla de Jeju con el monte Hallasan y el pico Seongsan Ilchulbong; la provincia de Gangwon-do con el parque nacional de Seoraksan, famoso por sus colores otoñales; y la ciudad histórica de Gyeongju con Seokguram, Bulguksa y Cheomseongdae.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Libro",
+        "kr": "한국의 수도인 서울은 현대적인 대도시입니다. 또 산과 강이 아름답고 유적지가 많은 곳입니다.",
+        "es": "Seúl es la capital de Corea. Es una moderna ciudad metropolitana llena de atracciones, incluyendo varias montañas, un ancho río y otros hermosos sitios históricos."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "제주도는 아름다운 섬입니다. 한라산, 성산 일출봉, 용암 동굴 등이 유명하고 영화와 드라마의 촬영지로도 인기가 많습니다.",
+        "es": "Jeju es una hermosa isla, rodeada de atracciones incluyendo una gran montaña, Seongsan Ilchulbong y una cueva volcánica. Es también conocida por ser la ubicación para el rodaje de numerosas series televisivas."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "설악산은 한국의 대표적인 국립공원입니다. 특히 가을에 단풍이 유명합니다. 바다가 가까워서 해수욕도 할 수 있습니다.",
+        "es": "La montaña Seoraksan es un icónico parque nacional en Corea. Es particularmente famosa por sus colores otoñales. La costa está también cerca, así que puedes disfrutar de un agradable baño en el océano."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "경주는 도시 전체가 유적지입니다. 석굴암, 불국사, 왕의 무덤 등 유적이 많고 다양합니다.",
+        "es": "Gyeongju es una ciudad llena de sitios históricos. Cuenta con una variedad de lugares históricos incluyendo Seokguram, el templo Bulguksa, las Tumbas Reales y mucho más."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "여행지",
+      "es": "lugar turístico / atracción"
+    },
+    {
+      "kr": "수도",
+      "es": "capital"
+    },
+    {
+      "kr": "대도시",
+      "es": "gran ciudad metropolitana"
+    },
+    {
+      "kr": "유적지",
+      "es": "lugar histórico / yacimiento"
+    },
+    {
+      "kr": "국립공원",
+      "es": "parque nacional"
+    },
+    {
+      "kr": "단풍",
+      "es": "follaje otoñal / hojas rojas"
+    },
+    {
+      "kr": "해수욕",
+      "es": "baño de mar"
+    },
+    {
+      "kr": "무덤",
+      "es": "tumba real"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "multiple-choice",
+      "prompt": "Según la 문화 3, ¿qué parque nacional coreano es famoso por sus colores otoñales?",
+      "answer": "설악산",
+      "options": [
+        "설악산",
+        "한라산",
+        "북한산",
+        "지리산"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué isla es famosa por ser ubicación de rodaje de series y películas?",
+      "answer": "제주도",
+      "options": [
+        "제주도",
+        "울릉도",
+        "거제도",
+        "진도"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "phrase-card",
+      "prompt": "Di: «Gyeongju es una ciudad llena de sitios históricos».",
+      "answer": "경주는 도시 전체가 유적지입니다."
+    },
+    {
+      "id": "ex-4",
+      "kind": "dialogue-completion",
+      "prompt": "제주도는 한라산, 성산 일출봉, 용암 ___ 등이 유명합니다.",
+      "answer": "동굴"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «도시 전체가 유적지입니다»?",
+      "answer": "Toda la ciudad es un lugar histórico.",
+      "options": [
+        "Toda la ciudad es un lugar histórico.",
+        "La ciudad tiene un solo museo.",
+        "La ciudad es moderna.",
+        "La ciudad no tiene historia."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-029",
+      "note": "여행 — hablar de viajes"
+    },
+    {
+      "ref": "c-033",
+      "note": "고향 — hablar de tu ciudad"
+    }
+  ]
+}

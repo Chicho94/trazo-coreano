@@ -1,0 +1,160 @@
+{
+  "id": "g-080",
+  "type": "grammar",
+  "title": "V–기로 하다",
+  "titleKr": "건강 때문에 올해부터 담베를 끊기로 했어요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-079"
+  ],
+  "source": "Grammar in Use · Beginner U15-05",
+  "bookPage": 248,
+  "audioTrack": 161,
+  "difficulty": "core",
+  "explanation": "–기로 하다 expresa el acuerdo o la promesa de hacer algo. (1) Promesa o acuerdo CON OTRA PERSONA: 정아 씨, 사랑해요. 우리 날년에 결혼합시다. → 좋아요. 날년에 결혼해요. → 정아 씨와 나는 서로 사랑하고 있어요. 우리는 날년에 결혼하기로 했어요. (2) Decisión o resolución personal (promesa a uno mismo): 나는 올해부터 매일 운동하기로 했어요. Se forma añadiendo –기로 했다 a la raíz del verbo. Aunque se usa sobre todo en pasado (–기로 했어요/했습니다), a veces aparece en presente (–기로 해요) cuando hablante y oyente pactan algo: 내일 뭐 할까요? → 등산하기로 해요 ( = 등산하기로 합시다).",
+  "structure": [
+    {
+      "kr": "가다 + 기로 했다",
+      "es": "ir",
+      "glue": "+",
+      "result": "가기로 했다"
+    },
+    {
+      "kr": "먹다 + 기로 했다",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹기로 했다"
+    },
+    {
+      "kr": "운동하다 + 기로 했다",
+      "es": "hacer ejercicio",
+      "glue": "+",
+      "result": "운동하기로 했다"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "건강 때문에 올해부터 담베를 끊기로 했어요.",
+      "es": "Por salud, he decidido dejar de fumar a partir de este año."
+    },
+    {
+      "kr": "주말에 친구하고 같이 등산하기로 했어요.",
+      "es": "He quedado con mi amigo para ir de excursión el fin de semana."
+    },
+    {
+      "kr": "우리는 3년 후에 결혼하기로 했습니다.",
+      "es": "Hemos decidido casarnos dentro de tres años."
+    },
+    {
+      "kr": "나는 올해부터 매일 운동하기로 했어요.",
+      "es": "He resuelto hacer ejercicio a diario a partir de este año."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "제준 씨, 오늘 왜 이렇게 기분이 좋아요?",
+        "es": "Jaejun, ¿por qué estás tan contento hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "이번 주말에 캐럴 씨와 데이트하기로 했어요.",
+        "es": "He quedado con Carol para tener una cita este fin de semana."
+      },
+      {
+        "speaker": "A",
+        "kr": "내일 등산 갈 때 누가 카메라를 가져와요?",
+        "es": "¿Quién trae la cámara mañana cuando vayamos de excursión?"
+      },
+      {
+        "speaker": "B",
+        "kr": "부디 씨가 가져오기로 했어요.",
+        "es": "Budi decidió traerla."
+      },
+      {
+        "speaker": "A",
+        "kr": "새해에 무슨 계획이 있어요?",
+        "es": "¿Qué planes tienes para el año nuevo?"
+      },
+      {
+        "speaker": "B",
+        "kr": "새해에는 자기 전에 꼭 일기를 쓰기로 했어요.",
+        "es": "He decidido escribir en mi diario todas las noches antes de dormir."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "기로 하다",
+      "es": "decidir/prometer hacer",
+      "pos": "verb ending",
+      "fromExample": true
+    },
+    {
+      "kr": "데이트하다",
+      "es": "tener una cita",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "일기",
+      "es": "diario (personal)",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–기로 해요 (presente) se usa cuando hablante y oyente llegan a un acuerdo en el momento: 등산하기로 해요 «(pues) decidido: vamos de excursión»."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-077",
+      "note": "–(으)려고: intención personal"
+    },
+    {
+      "ref": "g-079",
+      "note": "–기 위해(서): para lograr algo"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Hemos decidido casarnos dentro de tres años.»",
+      "options": [
+        "우리는 3년 후에 결혼하기로 했습니다.",
+        "우리는 3년 후에 결혼하려고 합니다.",
+        "우리는 3년 후에 결혼하겠습니다.",
+        "우리는 3년 후에 결혼할 거예요."
+      ],
+      "answer": "우리는 3년 후에 결혼하기로 했습니다.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál expresa un acuerdo entre dos personas?",
+      "options": [
+        "이번 주말에 캐럴 씨와 데이트하기로 했어요.",
+        "이번 주말에 캐럴 씨와 데이트하려고 해요.",
+        "이번 주말에 캐럴 씨와 데이트하고 싶어요.",
+        "이번 주말에 캐럴 씨와 데이트할 거예요."
+      ],
+      "answer": "이번 주말에 캐럴 씨와 데이트하기로 했어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 새해에는 매일 일기를 쓰___ ___ .",
+      "answer": "기로 했어요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "건강 때문에 올해부터 담베를 끊기로 했어요.",
+      "es": "Por salud, he decidido dejar de fumar a partir de este año.",
+      "id": "ex-4",
+      "prompt": "건강 때문에 올해부터 담베를 끊기로 했어요.",
+      "answer": "Por salud, he decidido dejar de fumar a partir de este año."
+    }
+  ]
+}

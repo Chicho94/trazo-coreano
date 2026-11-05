@@ -1,0 +1,150 @@
+{
+  "id": "g-060",
+  "type": "grammar",
+  "title": "A/V–(으)니까 ①",
+  "titleKr": "길이 막히니까 지하철을 탑시다",
+  "level": "beginner",
+  "prerequisites": [
+    "g-059"
+  ],
+  "source": "Grammar in Use · Beginner U9-02",
+  "bookPage": 191,
+  "audioTrack": 121,
+  "difficulty": "core",
+  "explanation": "–(으)니까 expresa la razón o causa («como / puesto que / así que»). Si la raíz del verbo o adjetivo termina en vocal o ㄹ, se usa –니까; si termina en consonante, –으니까. A diferencia de –아/어서, SÍ puede usarse en oraciones imperativas, propositivas y con marcadores de tiempo (–았/었–, –겠–). Se usa sobre todo cuando la razón es subjetiva o cuando la otra persona también conoce el tema. No se combina con saludos como 반갑다, 고맙다, 감사하다, 미안하다.",
+  "structure": [
+    {
+      "kr": "길이 막히다 + 니까",
+      "es": "la carretera está llena",
+      "glue": "+",
+      "result": "길이 막히니까"
+    },
+    {
+      "kr": "차다 + 니까",
+      "es": "hacer frío",
+      "glue": "+",
+      "result": "추우니까"
+    },
+    {
+      "kr": "먹다 + 으니까",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹으니까"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "길이 막히니까 지하철을 탑시다.",
+      "es": "La carretera está llena de tráfico, así que tomemos el metro."
+    },
+    {
+      "kr": "추우니까 창문 좀 닫아 주세요.",
+      "es": "Hace frío, así que cierra la ventana, por favor."
+    },
+    {
+      "kr": "사워를 하니까 기분이 좋아요.",
+      "es": "Me duché, así que ahora me siento bien."
+    },
+    {
+      "kr": "한국에서 살았으니까 한국어를 잘해요.",
+      "es": "Viví en Corea, así que hablo bien coreano."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "부장님, 이번 주에 회의가 있습니까?",
+        "es": "Jefe, ¿hay reunión esta semana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "이번 주는 바쁘니까 다음 주에 합시다.",
+        "es": "Esta semana estoy ocupado, así que hagámosla la semana que viene."
+      },
+      {
+        "speaker": "A",
+        "kr": "여자 친구에게 무슨 선물을 할까요?",
+        "es": "¿Qué regalo le doy a mi novia?"
+      },
+      {
+        "speaker": "B",
+        "kr": "여자들은 꽃을 좋아하니까 꽃을 선물하세요.",
+        "es": "A las chicas les gustan las flores, así que regálale flores."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "막히다",
+      "es": "atascarse, congestionarse",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "기분",
+      "es": "estado de ánimo",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "선물하다",
+      "es": "regalar",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–아/어서 vs –(으)니까: (1) –(으)니까 sí funciona en imperativos y propositivos (시간이 없으니까 빨리 가세요 ✓); (2) sí admite –았/었– y –겠– (한국에서 살았으니까 ✓); (3) –아/어서 expresa una razón general y se usa con saludos (만나서 반갑습니다 ✓, ✗만나니까 반갑습니다)."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-059",
+      "note": "–아/어서 ②: razón/causa sin imperativos ni tiempo pasado"
+    },
+    {
+      "ref": "g-061",
+      "note": "N 때문에 / A/V–기 때문에: «porque de / debido a»"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "Elige la forma correcta de 먹다 + (으)니까.",
+      "options": [
+        "먹으니까",
+        "먹니까",
+        "먹어니까",
+        "먹으니"
+      ],
+      "answer": "먹으니까",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Hace frío, así que cierra la ventana.»",
+      "options": [
+        "추우니까 창문 좀 닫아 주세요.",
+        "추아서 창문 좀 닫아 주세요.",
+        "추니까 창문 좀 닫아 주세요.",
+        "추었으니까 창문 좀 닫아 주세요."
+      ],
+      "answer": "추우니까 창문 좀 닫아 주세요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —이번 주에 회의가 있습니까? —이번 주는 바쁘___ 다음 주에 합시다.",
+      "answer": "니까",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "길이 막히니까 지하철을 탑시다.",
+      "es": "La carretera está llena de tráfico, así que tomemos el metro.",
+      "id": "ex-4",
+      "prompt": "길이 막히니까 지하철을 탑시다.",
+      "answer": "La carretera está llena de tráfico, así que tomemos el metro."
+    }
+  ]
+}

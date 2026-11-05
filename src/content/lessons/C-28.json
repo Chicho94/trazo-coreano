@@ -1,0 +1,145 @@
+{
+  "id": "c-028",
+  "type": "conversation",
+  "title": "La familia",
+  "titleKr": "가족",
+  "level": "beginner",
+  "prerequisites": [
+    "c-027"
+  ],
+  "source": "King Sejong 2 · U8",
+  "bookPage": 86,
+  "explanation": "Los miembros de la familia en coreano: 할머니 (abuela), 할아버지 (abuelo), 아버지 (padre), 어머니 (madre), 형/오빠 (hermano mayor de hombre/mujer), 누나/언니 (hermana mayor), 남동생/여동생 (hermano/hermana menor). Para contar personas se usa 명: 다섯 명 (cinco personas). «돌아가셨어요» es la forma honorífica de fallecer.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "유키 씨는 가족이 몇 명이에요?",
+        "es": "Yuki, ¿de cuántos miembros está compuesta tu familia?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "할머니, 아버지, 어머니, 언니, 나, 다섯 명이에요.",
+        "es": "Mi abuela, padre, madre, hermana mayor y yo. Somos cinco personas."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "할아버지는 안 계세요?",
+        "es": "¿Y tu abuelo?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "할아버지는 돌아가셨어요.",
+        "es": "Mi abuelo falleció."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "타완 씨는 동생이 있어요?",
+        "es": "Tawan, ¿tienes hermanos o hermanas pequeños?"
+      },
+      {
+        "speaker": "타완",
+        "kr": "네. 동생이 두 명 있어요. 한 명은 여동생이고, 한 명은 남동생이에요.",
+        "es": "Sí, tengo dos. Una hermana pequeña y un hermano pequeño."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "가족",
+      "es": "familia"
+    },
+    {
+      "kr": "할머니",
+      "es": "abuela"
+    },
+    {
+      "kr": "할아버지",
+      "es": "abuelo"
+    },
+    {
+      "kr": "부모님",
+      "es": "padres"
+    },
+    {
+      "kr": "형제",
+      "es": "hermanos (de hombre)"
+    },
+    {
+      "kr": "남동생",
+      "es": "hermano pequeño"
+    },
+    {
+      "kr": "여동생",
+      "es": "hermana pequeña"
+    },
+    {
+      "kr": "명",
+      "es": "clasificador de personas"
+    },
+    {
+      "kr": "돌아가시다",
+      "es": "fallecer (honorífico)"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "할머니, 아버지, 어머니, 언니, 나, 다섯 ___이에요.",
+      "answer": "명"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U8: ¿qué le pasó al abuelo de 유키?",
+      "answer": "돌아가셨어요.",
+      "options": [
+        "돌아가셨어요.",
+        "한국에 가셨어요.",
+        "아직 안 계세요.",
+        "병원에 계세요."
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «동생이 두 명 있어요»?",
+      "answer": "Tengo dos hermanos menores.",
+      "options": [
+        "Tengo dos hermanos menores.",
+        "Tengo dos hermanos mayores.",
+        "Tengo un hermano y una hermana mayores.",
+        "No tengo hermanos."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pregunta cuántas personas hay en la familia.",
+      "answer": "가족이 몇 명이에요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la palabra correcta para «hermana menor»?",
+      "answer": "여동생",
+      "options": [
+        "여동생",
+        "언니",
+        "누나",
+        "할머니"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-027",
+      "note": "외모 — describir personas"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

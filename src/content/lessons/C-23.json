@@ -1,0 +1,141 @@
+{
+  "id": "c-023",
+  "type": "conversation",
+  "title": "Medios de transporte",
+  "titleKr": "교통",
+  "level": "beginner",
+  "prerequisites": [
+    "c-022"
+  ],
+  "source": "King Sejong 2 · U4",
+  "bookPage": 44,
+  "explanation": "Para preguntar cómo se va a un lugar se usa «어떻게 가요?» y para cómo llegó alguien «뭘 타고 와요?». Los medios de transporte van con «타다»: 버스를 타요, 택시를 타요, 지하철을 타요. «때리다» no; para cambiar de transporte se usa «갈아타다».",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "유키",
+        "kr": "로라 씨, 어제 오후에 어디에 갔어요?",
+        "es": "Lora, ¿a dónde fuiste ayer por la tarde?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "한국에서 친구가 와서 공항에 갔다 왔어요.",
+        "es": "Fui al aeropuerto a recoger a un amigo que vino de Corea."
+      },
+      {
+        "speaker": "유키",
+        "kr": "그래요? 공항에 뭘 타고 갔어요?",
+        "es": "¿Ah, sí? ¿Cómo fuiste hasta ahí?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "학교 앞에서 공항까지 버스를 타고 갔어요.",
+        "es": "Tomé un autobús de la escuela al aeropuerto."
+      },
+      {
+        "speaker": "유키",
+        "kr": "학교 앞에서 공항까지 버스가 있어요?",
+        "es": "¿Hay una línea de autobús directa de la escuela al aeropuerto?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "아니요. 시청 앞에서 버스를 갈아탔어요.",
+        "es": "No. Cambié de autobús en el ayuntamiento."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "교통",
+      "es": "transporte"
+    },
+    {
+      "kr": "버스",
+      "es": "autobús"
+    },
+    {
+      "kr": "택시",
+      "es": "taxi"
+    },
+    {
+      "kr": "지하철",
+      "es": "metro"
+    },
+    {
+      "kr": "공항",
+      "es": "aeropuerto"
+    },
+    {
+      "kr": "갈아타다",
+      "es": "cambiar de transporte / transbordar"
+    },
+    {
+      "kr": "늦다",
+      "es": "llegar tarde"
+    },
+    {
+      "kr": "차가 많다",
+      "es": "hay mucho tráfico"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—학교 앞에서 공항까지 버스를 타고 갔어요. —학교 앞에서 공항까지 버스가 있어요? —아니요. 시청 앞에서 버스를 ___ 갔어요. (cambié de autobús)",
+      "answer": "갈아타고"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U4: ¿dónde transbordó 로라?",
+      "answer": "시청 앞",
+      "options": [
+        "시청 앞",
+        "학교 앞",
+        "공항",
+        "회사 앞"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «어제 오후에 어디에 갔어요?»?",
+      "answer": "¿A dónde fuiste ayer por la tarde?",
+      "options": [
+        "¿A dónde fuiste ayer por la tarde?",
+        "¿Qué hiciste ayer por la tarde?",
+        "¿A dónde vas mañana?",
+        "¿Cuándo vas al aeropuerto?"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di que normalmente vas a la empresa en autobús, pero hoy tomaste un taxi.",
+      "answer": "보통 버스를 타고 가요. 그런데 오늘은 택시를 타고 왔어요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma correcta: «tomé el metro»?",
+      "answer": "지하철을 탔어요.",
+      "options": [
+        "지하철을 탔어요.",
+        "지하철이 탔어요.",
+        "지하철를 탔어요.",
+        "지하철에서 탔어요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-022",
+      "note": "문화 1 — comida coreana"
+    },
+    {
+      "ref": "c-026",
+      "note": "문화 2 — transporte público en Corea"
+    }
+  ]
+}

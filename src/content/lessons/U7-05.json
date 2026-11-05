@@ -1,0 +1,175 @@
+{
+  "id": "g-055",
+  "type": "grammar",
+  "title": "Prohibición: A/V–(으)면 안 되다",
+  "titleKr": "–(으)면 안 되다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-054"
+  ],
+  "source": "Grammar in Use · Beginner U7-05",
+  "bookPage": 176,
+  "audioTrack": 111,
+  "explanation": "–(으)면 안 되다 expresa la prohibición o limitación de una acción del oyente, o una convención social / sentido común que la prohíbe: equivale a «no se puede / no deberías / está prohibido». Formación: raíz en vocal o ㄹ → –면 안 되다 (가다 → 가면 안 돼요); raíz en consonante → –으면 안 되다 (먹다 → 먹으면 안 돼요). Doble negativa –지 않으면 안 되다: enfatiza que algo SÍ debe hacerse («hay que / es obligatorio»).",
+  "structure": [
+    {
+      "kr": "A/V–면 안 되다",
+      "es": "raíz en vocal o ㄹ",
+      "glue": "–면 안 되다",
+      "result": "자다 → 자면 안 돼요 (no puedes dormir)"
+    },
+    {
+      "kr": "A/V–으면 안 되다",
+      "es": "raíz en consonante",
+      "glue": "–으면 안 되다",
+      "result": "받다 → 받으면 안 돼요 (no puedes recibirlo)"
+    },
+    {
+      "kr": "–지 않으면 안 되다",
+      "es": "doble negativa = obligación",
+      "glue": "–지 않으면 안 되다",
+      "result": "미리 사지 않으면 안 돼요 (hay que comprarlo con antelación)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "실내에서 담배를 피우면 안 돼요.",
+      "es": "No se puede fumar en interiores."
+    },
+    {
+      "kr": "운전 중에 전화하면 안 돼요.",
+      "es": "No se puede usar el teléfono mientras se conduce."
+    },
+    {
+      "kr": "지금 길을 걸너면 안 돼요.",
+      "es": "Ahora no puedes cruzar la calle."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "수업 시간에 영어로 말해도 돼요?",
+        "es": "¿Puedo hablar en inglés durante la clase?"
+      },
+      {
+        "speaker": "B",
+        "kr": "수업 시간에는 영어로 말하면 안 돼요. 한국말을 하세요.",
+        "es": "Durante la clase no puedes hablar en inglés. Habla en coreano."
+      },
+      {
+        "speaker": "A",
+        "kr": "한국에서는 밥을 먹을 때 코를 풀면 안 돼요.",
+        "es": "En Corea no se debe sonarse la nariz mientras se come."
+      },
+      {
+        "speaker": "B",
+        "kr": "아, 그래요? 몰랐어요.",
+        "es": "¿Ah, de verdad? No lo sabía."
+      },
+      {
+        "speaker": "A",
+        "kr": "도서관에서 얘기하면 안 돼요.",
+        "es": "No se puede hablar en la biblioteca."
+      },
+      {
+        "speaker": "B",
+        "kr": "아, 죄송합니다.",
+        "es": "Ah, lo siento."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "담배",
+      "es": "cigarrillo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "피우다",
+      "es": "fumar",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "걸너다",
+      "es": "cruzar (la calle)",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "코를 풀다",
+      "es": "sonarse la nariz",
+      "pos": "expresión",
+      "fromExample": false
+    },
+    {
+      "kr": "도서관",
+      "es": "biblioteca",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U7-04",
+      "note": "–아/어도 되다 concede permiso; –(으)면 안 되다 lo prohíbe"
+    },
+    {
+      "ref": "U7-03",
+      "note": "–지 않으면 안 되다 equivale a –아/어야 되다 (obligación)"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–(으)면 안 되다 expresa…",
+      "options": [
+        "prohibición («no se puede / está prohibido»)",
+        "permiso («se puede»)",
+        "obligación («hay que»)",
+        "habilidad («sé»)"
+      ],
+      "answer": "prohibición («no se puede / está prohibido»)",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Hay que comprarlo con antelación» con doble negativa…",
+      "options": [
+        "미리 사지 않으면 안 돼요.",
+        "미리 사면 안 돼요.",
+        "미리 사지 않아도 돼요.",
+        "미리 샀으면 안 돼요."
+      ],
+      "answer": "미리 사지 않으면 안 돼요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 수업 시간에 영어로 말___ ? — 안 돼요. 한국말을 하세요.",
+      "answer": "수업 시간에 영어로 말해도 돼요?",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «No se puede fumar en interiores.»",
+      "answer": "실내에서 담배를 피우면 안 돼요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "도서관에서 얘기하면 안 돼요.",
+        "도서관에서 얘기는 안 돼요.",
+        "도서관에서 얘기하도 안 돼요.",
+        "도서관에서 얘기는 안 돼요."
+      ],
+      "answer": "도서관에서 얘기하면 안 돼요.",
+      "id": "ex-5"
+    }
+  ]
+}

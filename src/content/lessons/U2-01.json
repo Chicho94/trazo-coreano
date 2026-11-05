@@ -1,0 +1,84 @@
+{
+  "id": "g-012",
+  "type": "grammar",
+  "title": "Negación de palabras (아니다 / 없다 / 모르다)",
+  "level": "beginner",
+  "prerequisites": ["g-007"],
+  "source": "Grammar in Use · Beginner U2-01",
+  "titleKr": "Word Negation",
+  "explanation": "Hay dos formas de negar en coreano: negar toda la oración (안/못, U2-02/03) o negar una palabra concreta cambiándola por su forma negativa. Los tres pares básicos: 이다 → 아니다 (ser → no ser), 있다 → 없다 (tener/haber → no tener/no haber), 알다 → 모르다 (saber/conocer → no saber). 아니다 se escribe formalmente 이/가 아니다, pero en habla cotidiana se omite 이/가: 한국 사람이 아니에요 «no es coreana». Conjugan igual que cualquier verbo: 아닙니다/아니에요, 없습니다/없어요, 모릅니다/몰라요.",
+  "examples": [
+    { "kr": "한국 사람이에요. → 한국 사람이 아니에요.", "es": "Es coreana. → No es coreana." },
+    { "kr": "돈이 있어요. → 돈이 없어요.", "es": "Tengo dinero. → No tengo dinero." },
+    { "kr": "한국말을 알아요. → 한국말을 몰라요.", "es": "Sé coreano. → No sé coreano." }
+  ],
+  "structure": [
+    { "kr": "이다 → 아니다", "es": "ser → no ser", "glue": "이/가 아니에요 (hablado: sin 이/가)", "result": "학생이 아니에요" },
+    { "kr": "있다 → 없다", "es": "tener/haber → no tener", "glue": "없 + 아/어요", "result": "시간 없어요" },
+    { "kr": "알다 → 모르다", "es": "saber → no saber", "glue": "모르 + 아/어요", "result": "일본어를 몰라요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "민우 씨가 학생이에요?", "es": "¿Minu es estudiante?" },
+      { "speaker": "B", "kr": "아니요, 학생이 아니에요. 선생님이에요.", "es": "No, no es estudiante. Es profesor." },
+      { "speaker": "A", "kr": "오늘 시간 있어요?", "es": "¿Tienes tiempo hoy?" },
+      { "speaker": "B", "kr": "아니요, 오늘 시간 없어요. 바빠요.", "es": "No, hoy no tengo tiempo. Estoy ocupado." },
+      { "speaker": "A", "kr": "일본어를 알아요?", "es": "¿Sabes japonés?" },
+      { "speaker": "B", "kr": "아니요, 몰라요.", "es": "No, no lo sé." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "시간", "es": "tiempo", "pos": "sustantivo", "fromExample": true },
+    { "kr": "돈", "es": "dinero", "pos": "sustantivo", "fromExample": true },
+    { "kr": "바쁘다", "es": "estar ocupado", "pos": "adjetivo", "fromExample": true },
+    { "kr": "동생", "es": "hermano/a menor", "pos": "sustantivo", "fromExample": false },
+    { "kr": "전화번호", "es": "número de teléfono", "pos": "sustantivo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "GR-01", "note": "이다/아니다 ya se presentaron en Getting Ready; aquí se integran con 있다/없다 y 알다/모르다." },
+    { "ref": "U2-02", "note": "La otra vía de negación: negar la oración entera con 안." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 60,
+  "audioTrack": 26,
+  "items": [
+    {
+      "id": "g012-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma negada (cortes informal) de 이다 («ser»)?",
+      "answer": "아니에요",
+      "options": ["아니에요", "없어요", "몰라요", "안 이에요"]
+    },
+    {
+      "id": "g012-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «no tengo tiempo hoy».",
+      "answer": "오늘 시간 없어요."
+    },
+    {
+      "id": "g012-ex3",
+      "kind": "multiple-choice",
+      "prompt": "«한국말을 몰라요» significa…",
+      "answer": "No sé coreano.",
+      "options": ["No sé coreano.", "No tengo coreano.", "No soy coreano.", "No hablo de coreano."]
+    },
+    {
+      "id": "g012-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «민우 씨가 학생이에요?» negando: no es estudiante, es profesor (선생님).",
+      "answer": "아니요, 학생이 아니에요. 선생님이에요."
+    },
+    {
+      "id": "g012-ex5",
+      "kind": "multiple-choice",
+      "prompt": "Elige la oración correcta.",
+      "answer": "집에 개가 없어요.",
+      "options": ["집에 개가 없어요.", "집에 개가 아니에요.", "집에 개가 몰라요.", "집에 개가 안 있어요."]
+    }
+  ],
+  "usageNotes": [
+    "En habla, 이/가 antes de 아니에요 casi siempre se omite: 학생 아니에요.",
+    "없다 se conjuga como adjetivo/verbo regular: 없어요, 없었어요.",
+    "모르다 es el opuesto de 알다; su pasado es 몰랐어요."
+  ]
+}

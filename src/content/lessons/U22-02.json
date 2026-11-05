@@ -1,0 +1,177 @@
+{
+  "id": "g-102",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Respuesta y contraste A/V–(으)ㄴ/는데요",
+  "titleKr": "A/V–(으)ㄴ/는데요",
+  "bookPage": 312,
+  "audioTrack": 205,
+  "source": "Grammar in Use · Beginner U22-02",
+  "prerequisites": [
+    "g-101"
+  ],
+  "explanation": "–(으)ㄴ/는데요 tiene tres usos: ① expresa desacuerdo u oposición respetuosa a lo que dice otra persona ('pues en mi caso…'); ② expresa la expectativa de una respuesta del otro ('…¿y?', '…¿pero?'); ③ expresa la sorpresa del hablante al descubrir o sentir algo inesperado al observar una situación ('¡vaya, …tan…!'). Con adjetivos: raíz en vocal → –ㄴ 데요, en consonante → –은데요; con verbos, –는데요; pasado, –았/었는데요.",
+  "structure": [
+    {
+      "kr": "저는 재미있는데요",
+      "glue": "재미있다 + –는데요",
+      "result": "Pues a mí me parece interesante",
+      "es": "Pues a mí me parece interesante"
+    },
+    {
+      "kr": "민우 씨는 지금 자리에 없는데요",
+      "glue": "없다 + –는데요",
+      "result": "Minu no está en su sitio ahora",
+      "es": "Minu no está en su sitio ahora"
+    },
+    {
+      "kr": "정말 높은데요!",
+      "glue": "높다 + –은데요",
+      "result": "¡Vaya, estamos muy altos!",
+      "es": "¡Vaya, estamos muy altos!"
+    },
+    {
+      "kr": "오늘 날씨가 안 추워요. — 저는 추욘데요",
+      "glue": "uso ①: oposición",
+      "result": "Hoy no hace frío. — Pues yo tengo frío",
+      "es": "Hoy no hace frío. — Pues yo tengo frío"
+    },
+    {
+      "kr": "여보세요. 저기 하영 씨 댁이지요? — 네, 맞는데요",
+      "glue": "uso ②: espera respuesta",
+      "result": "¿Diga? ¿Es la casa de Hayeong? — Sí, es… (¿quién es?)",
+      "es": "¿Diga? ¿Es la casa de Hayeong? — Sí, es… (¿quién es?)"
+    },
+    {
+      "kr": "여자 친구가 정말 예쁜데요!",
+      "glue": "uso ③: sorpresa",
+      "result": "¡Vaya, tu novia es muy guapa!",
+      "es": "¡Vaya, tu novia es muy guapa!"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "내일 저녁에 시간 있어요? — 내일은 시간이 없는데요",
+      "es": "¿Tienes tiempo mañana por la tarde? — Pues mañana no tengo tiempo"
+    },
+    {
+      "kr": "와, 맛있는데요",
+      "es": "¡Vaya, está muy rico!"
+    },
+    {
+      "kr": "와, 댄 씨, 공부 열심히 하는데요",
+      "es": "¡Vaya, Dane, estás estudiando muy duro!"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "내일 저녁에 시간 있어요?",
+        "es": "¿Tienes tiempo mañana por la tarde?"
+      },
+      {
+        "speaker": "B",
+        "kr": "내일은 시간이 없는데요.",
+        "es": "Pues mañana no tengo tiempo."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 그림 어때요?",
+        "es": "¿Qué te parece este cuadro?"
+      },
+      {
+        "speaker": "B",
+        "kr": "와, 맛있는데요.",
+        "es": "¡Vaya, está muy rico!"
+      },
+      {
+        "speaker": "A",
+        "kr": "와, 댄 씨, 공부 열심히 하는데요.",
+        "es": "¡Vaya, Dane, estás estudiando muy duro!"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니에요. 그냥 책을 읽고 있어요.",
+        "es": "No es nada, solo estoy leyendo un libro."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "그냥",
+      "es": "simplemente, sin más",
+      "pos": "adv",
+      "fromExample": true
+    },
+    {
+      "kr": "열심히",
+      "es": "con empeño, duro",
+      "pos": "adv",
+      "fromExample": true
+    },
+    {
+      "kr": "자리",
+      "es": "sitio, puesto",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "예쁜데요",
+      "es": "(¡vaya que) es bonita",
+      "pos": "frase",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Formas: 바쁘다→바쁜데요, 의사이다→의사인데요, 사는데요, 읽는데요, 있는데요, 없는데요, 샀는데요, 바빴는데요, 의사였는데요, 학생이었는데요, 예쁘다→예쁜데요, 작다→작은데요, 피곤하다→피곤한데요, 힘들다→힘든데요, 덥다→더욘데요, 친절했다→친절했는데요, 편하다→편한데요, 보다→보는데요, 듣다→듣는데요, 일하다→일했는데요, 만들다→만드는데요, 살다→사는데요, 받았다→받았는데요, 찾았다→찾았는데요."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "— 오늘 날씨가 안 추워요. — 저는 ___. (Pues yo tengo frío)",
+      "options": [
+        "추욘데요",
+        "춥는데요",
+        "춥던데요"
+      ],
+      "answer": "추욘데요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "'¡Vaya, tu novia es muy guapa!' expresa…",
+      "options": [
+        "sorpresa al observar",
+        "una orden",
+        "una promesa"
+      ],
+      "answer": "sorpresa al observar",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 민우 씨는 지금 자리에 ___는데요. (no está)",
+      "answer": "없",
+      "hint": "없다 + –는데요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Pues mañana no tengo tiempo' (내일은 시간이 없___)",
+      "answer": "는데요",
+      "hint": "–는데요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "아니에요. 그냥 책을 읽고 있어요.",
+      "es": "No es nada, solo estoy leyendo un libro.",
+      "id": "ex-5",
+      "prompt": "아니에요. 그냥 책을 읽고 있어요.",
+      "answer": "No es nada, solo estoy leyendo un libro."
+    }
+  ]
+}

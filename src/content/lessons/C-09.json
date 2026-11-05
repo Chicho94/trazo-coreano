@@ -1,0 +1,149 @@
+{
+  "id": "c-009",
+  "type": "conversation",
+  "title": "El tiempo: ¿qué tal hace?",
+  "titleKr": "날씨",
+  "level": "beginner",
+  "prerequisites": [
+    "g-007",
+    "g-013"
+  ],
+  "source": "King Sejong 1 · U7",
+  "bookPage": 100,
+  "explanation": "Para hablar del clima: 날씨가 어때요? (¿qué tal el tiempo?), 비가 와요 (llueve), 눈이 와요 (nieva), 따뜻해요 (hace bueno/calorcito), 춥다/덥다 (frío/calor). Con 안 se niega el verbo: 겨울을 안 좋아해요 (no me gusta el invierno).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "투이",
+        "kr": "투이 씨, 겨울을 좋아해요?",
+        "es": "Tui, ¿te gusta el invierno?"
+      },
+      {
+        "speaker": "치엔",
+        "kr": "아니요, 겨울을 안 좋아해요. 여름을 좋아해요.",
+        "es": "No, no me gusta el invierno. Me gusta el verano."
+      },
+      {
+        "speaker": "마크",
+        "kr": "오늘 날씨가 어때요?",
+        "es": "¿Qué tal está el tiempo hoy?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "눈이 와요. 추워요.",
+        "es": "Está nevando. Hace frío."
+      },
+      {
+        "speaker": "로라",
+        "kr": "한국은 날씨가 안 좋아요. 비가 와요.",
+        "es": "En Corea hace mal tiempo. Está lloviendo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "날씨",
+      "es": "tiempo (clima)"
+    },
+    {
+      "kr": "어때요?",
+      "es": "¿qué tal…?"
+    },
+    {
+      "kr": "봄",
+      "es": "primavera"
+    },
+    {
+      "kr": "여름",
+      "es": "verano"
+    },
+    {
+      "kr": "가을",
+      "es": "otoño"
+    },
+    {
+      "kr": "겨울",
+      "es": "invierno"
+    },
+    {
+      "kr": "비가 오다",
+      "es": "llover"
+    },
+    {
+      "kr": "눈이 오다",
+      "es": "nevar"
+    },
+    {
+      "kr": "춥다",
+      "es": "tener frío / hacer frío"
+    },
+    {
+      "kr": "덥다",
+      "es": "tener calor / hacer calor"
+    },
+    {
+      "kr": "따뜻하다",
+      "es": "ser templado"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—오늘 날씨가 어때요? —___ (Está lloviendo.)",
+      "answer": "비가 와요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U7: ¿qué estación le gusta a 치엔?",
+      "answer": "여름",
+      "options": [
+        "여름",
+        "겨울",
+        "봄",
+        "가을"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «눈이 와요»?",
+      "answer": "Está nevando.",
+      "options": [
+        "Está nevando.",
+        "Está lloviendo.",
+        "Hace sol.",
+        "Hace viento."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di ‘No me gusta el invierno’ en coreano.",
+      "answer": "겨울을 안 좋아해요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué tiempo hace si 덥고 해가 쨍쨍해요 (mucho calor y sol fuerte)?",
+      "answer": "더워요",
+      "options": [
+        "더워요",
+        "추워요",
+        "눈이 와요",
+        "바람이 불어요"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-013",
+      "note": "안 — negación"
+    },
+    {
+      "ref": "g-007",
+      "note": "–아/어요"
+    }
+  ]
+}

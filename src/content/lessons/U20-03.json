@@ -1,0 +1,189 @@
+{
+  "id": "g-098",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Confirmación A/V–지요?",
+  "titleKr": "A/V–지요?",
+  "bookPage": 301,
+  "audioTrack": 197,
+  "source": "Grammar in Use · Beginner U20-03",
+  "prerequisites": [
+    "g-097"
+  ],
+  "explanation": "–지요? se usa cuando el hablante quiere confirmar algo con el oyente u obtener su acuerdo sobre algo que ya sabe. Equivale a '¿verdad?', '¿no?', '¿a que sí?' en español. Para adjetivos y verbos en presente se añade –지요? a la raíz; para pasado, –았/었지요?; para futuro, –(으)ㄹ 거지요?. En habla coloquial se acorta a –죠?.",
+  "structure": [
+    {
+      "kr": "중국 사람이지요?",
+      "glue": "이다 → 이지요?",
+      "result": "Eres chino, ¿verdad?",
+      "es": "Eres chino, ¿verdad?"
+    },
+    {
+      "kr": "불고기가 맛있지요?",
+      "glue": "맛있다 + –지요?",
+      "result": "El bulgogi está rico, ¿a que sí?",
+      "es": "El bulgogi está rico, ¿a que sí?"
+    },
+    {
+      "kr": "한국어를 배우지요?",
+      "glue": "배우다 + –지요?",
+      "result": "Estudias coreano, ¿no?",
+      "es": "Estudias coreano, ¿no?"
+    },
+    {
+      "kr": "크다 + –지요? → 크지요?",
+      "glue": "presente",
+      "result": "es grande, ¿verdad?",
+      "es": "es grande, ¿verdad?"
+    },
+    {
+      "kr": "먹다 + –지요? → 먹지요?",
+      "glue": "presente",
+      "result": "come, ¿verdad?",
+      "es": "come, ¿verdad?"
+    },
+    {
+      "kr": "–았/었지요? / –(으)ㄹ 거지요?",
+      "glue": "pasado / futuro",
+      "result": "¿verdad que pasó? / ¿verdad que pasará?",
+      "es": "¿verdad que pasó? / ¿verdad que pasará?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "우리 아이가 벌써 10살이 되었어요. 세월이 참 빠르지요?",
+      "es": "Nuestro hijo ya tiene 10 años. El tiempo vuela, ¿verdad?"
+    },
+    {
+      "kr": "내일 회의에 참석할 거지요?",
+      "es": "Mañana asistirás a la reunión, ¿no?"
+    },
+    {
+      "kr": "세일 기간이라서 백화점에 사람이 많았지요?",
+      "es": "Como era época de rebajas había mucha gente en los grandes almacenes, ¿verdad?"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "우리 아이가 벌써 10살이 되었어요. 세월이 참 빠르지요?",
+        "es": "Nuestro hijo ya tiene 10 años. El tiempo vuela, ¿verdad?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 정말 세월이 빨라요.",
+        "es": "Sí, el tiempo vuela de verdad."
+      },
+      {
+        "speaker": "A",
+        "kr": "호앙 씨, 어제 밤 새웠지요?",
+        "es": "Hoang, te quedaste despierto toda la noche, ¿verdad?"
+      },
+      {
+        "speaker": "B",
+        "kr": "어떻게 알았어요? 제가 피곤해 보여요?",
+        "es": "¿Cómo lo sabes? ¿Parezco cansado?"
+      },
+      {
+        "speaker": "A",
+        "kr": "내일 회의에 참석할 거지요?",
+        "es": "Mañana asistirás a la reunión, ¿no?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 회의에 꼭 참석하겠습니다.",
+        "es": "Sí, asistiré sin falta a la reunión."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "벌써",
+      "es": "ya",
+      "pos": "adv",
+      "fromExample": true
+    },
+    {
+      "kr": "세월",
+      "es": "tiempo (los años)",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "밤을 새우다",
+      "es": "quedarse en vela",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "피곤해 보이다",
+      "es": "parecer cansado",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "꼭",
+      "es": "sin falta",
+      "pos": "adv",
+      "fromExample": true
+    },
+    {
+      "kr": "참석하다",
+      "es": "asistir",
+      "pos": "verbo",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Formas: 쓰다→쓰지요?, 많다→많지요?, 춥다→춥지요?, 멀다→멀지요?, 맛있다→맛있지요?, 재미없다→재미없지요?, 학생이다→학생이지요?, 학생이 아니다→학생이 아니지요?. Coloquial: –죠? (맛있죠?)."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'El bulgogi está rico, ¿verdad?'",
+      "options": [
+        "불고기가 맛있지요?",
+        "불고기가 맛있어지요?",
+        "불고기가 맛있는지요?"
+      ],
+      "answer": "불고기가 맛있지요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "La forma coloquial de –지요? es…",
+      "options": [
+        "–죠?",
+        "–나요?",
+        "–잖아요?"
+      ],
+      "answer": "–죠?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 한국어를 배우___? (Estudias coreano, ¿no?)",
+      "answer": "지요",
+      "hint": "presente + –지요?",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Mañana asistirás a la reunión, ¿no?' (내일 회의에 참석할 ___?)",
+      "answer": "거지요",
+      "hint": "futuro –(으)ㄹ 거지요?",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "세월이 참 빠르지요?",
+      "es": "El tiempo vuela, ¿verdad?",
+      "id": "ex-5",
+      "prompt": "세월이 참 빠르지요?",
+      "answer": "El tiempo vuela, ¿verdad?"
+    }
+  ]
+}

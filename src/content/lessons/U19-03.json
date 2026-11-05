@@ -1,0 +1,183 @@
+{
+  "id": "g-094",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Cambio de estado A–아/어지다",
+  "titleKr": "A–아/어지다",
+  "bookPage": 290,
+  "audioTrack": 189,
+  "source": "Grammar in Use · Beginner U19-03",
+  "prerequisites": [
+    "g-093"
+  ],
+  "explanation": "–아/어지다 expresa un cambio de estado con el tiempo; equivale a 'ponerse' o 'volverse' en español. Si la raíz termina en las vocales ㅏ o ㅗ se usa –아지다; en caso contrario, –어지다. Con adjetivos en –하다, la forma cambia a –해지다. Solo se usa con adjetivos, nunca con verbos.",
+  "structure": [
+    {
+      "kr": "풍선이 커졌어요",
+      "glue": "크다 + –아졌어요",
+      "result": "El globo se hizo más grande",
+      "es": "El globo se hizo más grande"
+    },
+    {
+      "kr": "언니가 날씬해졌어요",
+      "glue": "날씬하다 + –해졌어요",
+      "result": "Mi hermana mayor se puso más delgada",
+      "es": "Mi hermana mayor se puso más delgada"
+    },
+    {
+      "kr": "피노키오는 거짓말을 하면 코가 길어져요",
+      "glue": "길다 + –어져요",
+      "result": "A Pinocho se le alarga la nariz cuando miente",
+      "es": "A Pinocho se le alarga la nariz cuando miente"
+    },
+    {
+      "kr": "좋아지다",
+      "glue": "좋다 + –아지다",
+      "result": "ponerse mejor",
+      "es": "ponerse mejor"
+    },
+    {
+      "kr": "예뻐지다",
+      "glue": "예쁘다 + –어지다 → 예뻐지다",
+      "result": "ponerse bonito",
+      "es": "ponerse bonito"
+    },
+    {
+      "kr": "더워지다 / 빨개지다",
+      "glue": "덥다 → 더워지다, 빨갛다 → 빨개지다",
+      "result": "ponerse caluroso / ponerse rojo",
+      "es": "ponerse caluroso / ponerse rojo"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "이사해서 가까워졌어요",
+      "es": "Desde que me mudé quedó más cerca"
+    },
+    {
+      "kr": "비가 오고 나서 추워졌어요",
+      "es": "Después de llover el tiempo se puso frío"
+    },
+    {
+      "kr": "당근을 많이 먹으면 눈이 좋아져요",
+      "es": "Si comes muchas zanahorias, la vista mejora"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "회사가 멀어요?",
+        "es": "¿Está lejos tu empresa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "옛날에는 멀었는데 이사해서 가까워졌어요.",
+        "es": "Antes estaba lejos, pero desde que me mudé quedó más cerca."
+      },
+      {
+        "speaker": "A",
+        "kr": "날씨가 많이 추워요?",
+        "es": "¿Hace mucho frío?"
+      },
+      {
+        "speaker": "B",
+        "kr": "비가 오고 나서 추워졌어요.",
+        "es": "Después de llover el tiempo se puso frío."
+      },
+      {
+        "speaker": "A",
+        "kr": "눈이 나빠요. 어떻게 해야 돼요?",
+        "es": "Tengo mala vista. ¿Qué debería hacer?"
+      },
+      {
+        "speaker": "B",
+        "kr": "당근을 많이 먹으면 눈이 좋아져요.",
+        "es": "Si comes muchas zanahorias, la vista mejora."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "멀다",
+      "es": "estar lejos",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "날씬하다",
+      "es": "estar delgado",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "당근",
+      "es": "zanahoria",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "눈이 나쁘다",
+      "es": "tener mala vista",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "이사하다",
+      "es": "mudarse",
+      "pos": "verbo",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Solo con adjetivos (요코 씨가 예뻐졌습니다 'Yoko se puso bonita'; X 요코 씨가 한국말을 잘해졌습니다 → 요코 씨가 한국말을 잘하게 되었습니다). El pasado –아/어졌어요 expresa un cambio resultante de una acción pasada (아이스크림을 많이 먹어서 뚱뚱해졌어요), mientras que el presente –아/어져요 describe un cambio que ocurre en general al realizar una acción (아이스크림을 많이 먹으면 뚱뚱해져요). Ver también U19-04 V–게 되다."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'El tiempo se puso frío' (춥다)",
+      "options": [
+        "추워졌어요",
+        "춥아졌어요",
+        "춥혀졌어요"
+      ],
+      "answer": "추워졌어요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "A–아/어지다 se puede usar con…",
+      "options": [
+        "solo adjetivos",
+        "solo verbos",
+        "adjetivos y verbos"
+      ],
+      "answer": "solo adjetivos",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 이사해서 가까___어요 (quedó cerca)",
+      "answer": "워졌",
+      "hint": "가깝다 → 가까워지다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Si comes muchas zanahorias, la vista mejora' (당근을 많이 먹으면 눈이 ___요)",
+      "answer": "좋아져",
+      "hint": "좋다 + –아지다",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "비가 오고 나서 추워졌어요",
+      "es": "Después de llover el tiempo se puso frío",
+      "id": "ex-5",
+      "prompt": "비가 오고 나서 추워졌어요",
+      "answer": "Después de llover el tiempo se puso frío"
+    }
+  ]
+}

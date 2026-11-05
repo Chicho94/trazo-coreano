@@ -1,0 +1,169 @@
+{
+  "id": "g-041",
+  "type": "grammar",
+  "title": "«Después de (terminar)»: V–고 나서",
+  "titleKr": "–고 나서",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-040"
+  ],
+  "source": "Grammar in Use · Beginner U5-03",
+  "bookPage": 136,
+  "audioTrack": 83,
+  "explanation": "–고 나서 expresa que una acción terminó completamente y después comienza otra: equivale a «después de (hacer algo)», «una vez terminado». A veces –고 solo basta (일을 하고 쉬세요), pero –고 나서 deja claro que la primera acción terminó del todo. Como expresa orden temporal, solo se usa con verbos. Ojo: cuando el sujeto es el mismo y el verbo es de movimiento o cambio de postura (가다, 오다, 들어가다, 들어오다, 나가다, 나오다, 올라가다, 내려가다, 일어나다, 앉다, 눕다, 만나다…), se usa –아/어서 en lugar de –고 나서: 나는 학교에 가서 공부해요 (✓), no 가고 나서.",
+  "structure": [
+    {
+      "kr": "V–고 나서",
+      "es": "«después de V»",
+      "glue": "–고 나서",
+      "result": "먹다 → 먹고 나서 (después de comer)"
+    },
+    {
+      "kr": "V–아/어서 (verbos de movimiento)",
+      "es": "mismo sujeto + movimiento",
+      "glue": "–아/어서",
+      "result": "학교에 가서 공부해요 (voy a la escuela y estudio)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "일을 하고 나서 쉽니다.",
+      "es": "Descanso después de terminar mi trabajo."
+    },
+    {
+      "kr": "텔레비전을 보고 나서 잡니다.",
+      "es": "Duermo después de ver la tele."
+    },
+    {
+      "kr": "아침을 먹고 나서 신문을 봅니다.",
+      "es": "Leo el periódico después de desayunar."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "김 부장님, 서류를 언제까지 드릴까요?",
+        "es": "Jefe Kim, ¿para cuándo le doy los documentos?"
+      },
+      {
+        "speaker": "B",
+        "kr": "회의가 끝나고 나서 주세요.",
+        "es": "Démelos después de la reunión."
+      },
+      {
+        "speaker": "A",
+        "kr": "듣기 시험을 어떻게 봐요?",
+        "es": "¿Cómo se hace el examen de comprensión oral?"
+      },
+      {
+        "speaker": "B",
+        "kr": "문제를 두 번 읽을 거예요. 문제를 잘 듣고 나서 대답을 찾으세요.",
+        "es": "Leerán las preguntas dos veces. Escucha bien las preguntas y luego busca la respuesta."
+      },
+      {
+        "speaker": "A",
+        "kr": "‘독후감’이 뭐예요?",
+        "es": "¿Qué es un ‘독후감’?"
+      },
+      {
+        "speaker": "B",
+        "kr": "책을 읽고 나서 쓰는 글이에요.",
+        "es": "Es un texto que se escribe después de terminar un libro."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "서류",
+      "es": "documentos",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "회의",
+      "es": "reunión",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "듣기 시험",
+      "es": "examen de comprensión oral",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "대답",
+      "es": "respuesta",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "독후감",
+      "es": "reseña / reflexión tras leer un libro",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-02",
+      "note": "–(으)ㄴ 후에 también significa «después de»; –고 나서 enfatiza que la acción terminó"
+    },
+    {
+      "ref": "U5-04",
+      "note": "–아/어서 conecta acciones en secuencia y es obligatorio con verbos de movimiento de mismo sujeto"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–고 나서 expresa…",
+      "options": [
+        "que la primera acción terminó y luego ocurre la segunda",
+        "una elección («o»)",
+        "una causa («porque»)",
+        "un contraste («pero»)"
+      ],
+      "answer": "que la primera acción terminó y luego ocurre la segunda",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Con verbos de movimiento y mismo sujeto (가다, 오다, 앉다…), en lugar de –고 나서 se usa…",
+      "options": [
+        "–아/어서",
+        "–고",
+        "–지만",
+        "–기 전에"
+      ],
+      "answer": "–아/어서",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 김 부장님, 서류를 언제까지 드릴까요? — 회의가 끝나___ 주세요.",
+      "answer": "회의가 끝나고 나서 주세요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Duermo después de ver la tele.»",
+      "answer": "텔레비전을 보고 나서 잡니다.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "나는 학교에 가서 공부해요.",
+        "나는 학교에 가고 나서 공부해요.",
+        "나는 학교에 가기 전에 공부해요.",
+        "나는 학교에 가거나 공부해요."
+      ],
+      "answer": "나는 학교에 가서 공부해요.",
+      "id": "ex-5"
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "g-075",
+  "type": "grammar",
+  "title": "V–(으)니까 ② (descubrimiento)",
+  "titleKr": "집에 들어오니까 맛있는 냄새가 나요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-074"
+  ],
+  "source": "Grammar in Use · Beginner U14-02",
+  "bookPage": 235,
+  "audioTrack": 151,
+  "difficulty": "advanced",
+  "explanation": "–(으)니까 ② expresa el descubrimiento de lo descrito en la segunda cláusula como resultado de realizar la acción de la primera («al hacer…, (descubrí que)…»). Solo se adjunta a verbos. Raíz en vocal → –니까; raíz en consonante → –으니까. Cuando expresa descubrimiento, no puede ir precedido de –았 ni –겠 (✗아침에 회사에 갔으니까 아묵도 없었어요 → ✓아침에 회사에 가니까 아묵도 없었어요).",
+  "structure": [
+    {
+      "kr": "가다 + 니까",
+      "es": "ir",
+      "glue": "+",
+      "result": "가니까"
+    },
+    {
+      "kr": "받다 + 으니까",
+      "es": "recibir",
+      "glue": "+",
+      "result": "받으니까"
+    },
+    {
+      "kr": "일어나다 + 니까",
+      "es": "despertarse",
+      "glue": "+",
+      "result": "일어나니까"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "집에 들어오니까 맛있는 냄새가 나요.",
+      "es": "Al llegar a casa, noté un olor rico."
+    },
+    {
+      "kr": "아침에 일어나니까 선물이 있었어요.",
+      "es": "Al despertarme por la mañana, vi que el regalo ya había llegado."
+    },
+    {
+      "kr": "집에 오니까 밤 12시였어요.",
+      "es": "Al llegar a casa, era medianoche."
+    },
+    {
+      "kr": "저녁에 집에 오니까 어머니가 계셨어요.",
+      "es": "Al volver a casa por la tarde, mi madre estaba allí."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "제이슨 씨한테 전화해 봤어요?",
+        "es": "¿Llamaste a Jason?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 그런데 전화하니까 안 받아요.",
+        "es": "Sí, pero al llamar, vi que no contestaba."
+      },
+      {
+        "speaker": "A",
+        "kr": "그 모자 얼마예요?",
+        "es": "¿Cuánto costó ese sombrero?"
+      },
+      {
+        "speaker": "B",
+        "kr": "만 원이요. 어제 백화점에 가니까 세일을 하고 있었어요.",
+        "es": "10.000 won. Al ir ayer a los grandes almacenes, vi que había rebajas."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "냄새가 나다",
+      "es": "oler (dar olor)",
+      "pos": "verb phrase",
+      "fromExample": true
+    },
+    {
+      "kr": "선물",
+      "es": "regalo",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "세일",
+      "es": "rebajas",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Compare con –(으)니까 ① (U9-02, razón/causa): aquí la segunda cláusula es algo que el hablante descubre al realizar la acción. Con verbos de llegada (오다, 들어오다) la forma correcta es –오니까/–들어오니까, sin –았–."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-060",
+      "note": "A/V–(으)니까 ①: razón o causa"
+    },
+    {
+      "ref": "g-074",
+      "note": "A/V–(으)ㄴ/는데 ②: contexto y descubrimiento"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Al llegar a casa, noté un olor rico.»",
+      "options": [
+        "집에 들어오니까 맛있는 냄새가 나요.",
+        "집에 들어오는데 맛있는 냄새가 나요.",
+        "집에 들어가니까 맛있는 냄새가 나요.",
+        "집에 들어왔으니까 맛있는 냄새가 나요."
+      ],
+      "answer": "집에 들어오니까 맛있는 냄새가 나요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es incorrecta? (–(으)니까 de descubrimiento)",
+      "options": [
+        "아침에 회사에 갔으니까 아묵도 없었어요.",
+        "아침에 회사에 가니까 아묵도 없었어요.",
+        "저녁에 집에 오니까 어머니가 계셨어요.",
+        "집에 오니까 밤 12시였어요."
+      ],
+      "answer": "아침에 회사에 갔으니까 아묵도 없었어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 아침에 일어나 ___ 선물이 있었어요.",
+      "answer": "니까",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "집에 오니까 밤 12시였어요.",
+      "es": "Al llegar a casa, era medianoche.",
+      "id": "ex-4",
+      "prompt": "집에 오니까 밤 12시였어요.",
+      "answer": "Al llegar a casa, era medianoche."
+    }
+  ]
+}

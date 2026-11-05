@@ -1,0 +1,144 @@
+{
+  "id": "c-004",
+  "type": "conversation",
+  "title": "Rutinas: ¿adónde vas y qué haces?",
+  "titleKr": "일상생활",
+  "level": "beginner",
+  "prerequisites": [
+    "g-007"
+  ],
+  "source": "King Sejong 1 · U2",
+  "bookPage": 46,
+  "explanation": "Para hablar de la rutina se combina destino (lugar + 에 가요) y acción (V–아/어요). 오늘 뭐 해요? es la pregunta coloquial por ‘¿qué haces hoy?’. N 씨는요? devuelve la misma pregunta al interlocutor.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "투이",
+        "kr": "민수 씨, 집에 가요?",
+        "es": "Minsu, ¿te vas a casa?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "아니요. 식당에 가요.",
+        "es": "No. Voy al restaurante."
+      },
+      {
+        "speaker": "민수",
+        "kr": "유키 씨는 오늘 뭐 해요?",
+        "es": "Yuki, ¿qué haces hoy?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "학교에 가요. 공부해요.",
+        "es": "Voy a la escuela. Estudio."
+      },
+      {
+        "speaker": "로라",
+        "kr": "저는 오늘 공원에 가요. 운동해요.",
+        "es": "Hoy voy al parque. Hago ejercicio."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "집",
+      "es": "casa"
+    },
+    {
+      "kr": "식당",
+      "es": "restaurante"
+    },
+    {
+      "kr": "학교",
+      "es": "escuela"
+    },
+    {
+      "kr": "공원",
+      "es": "parque"
+    },
+    {
+      "kr": "시장",
+      "es": "mercado"
+    },
+    {
+      "kr": "회사",
+      "es": "empresa"
+    },
+    {
+      "kr": "오늘",
+      "es": "hoy"
+    },
+    {
+      "kr": "공부하다",
+      "es": "estudiar"
+    },
+    {
+      "kr": "운동하다",
+      "es": "hacer ejercicio"
+    },
+    {
+      "kr": "전화하다",
+      "es": "llamar por teléfono"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—민수 씨, 집에 가요? —아니요. ___ (Voy al mercado.)",
+      "answer": "시장에 가요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U2: ¿adónde va 유키?",
+      "answer": "학교",
+      "options": [
+        "학교",
+        "공원",
+        "식당",
+        "집"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «오늘 뭐 해요?»?",
+      "answer": "¿Qué haces hoy?",
+      "options": [
+        "¿Qué haces hoy?",
+        "¿Adónde vas mañana?",
+        "¿Qué hora es?",
+        "¿Qué es esto?"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di ‘Hoy voy al parque’ en coreano.",
+      "answer": "오늘 공원에 가요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "Escoge la partícula correcta: 집 ___ 가요 (ir a casa).",
+      "answer": "에",
+      "options": [
+        "에",
+        "를",
+        "하고",
+        "에서"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-007",
+      "note": "Presente cortés –아/어요"
+    },
+    {
+      "ref": "g-020",
+      "note": "에 — dirección y lugar"
+    }
+  ]
+}

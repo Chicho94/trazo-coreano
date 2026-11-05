@@ -1,0 +1,149 @@
+{
+  "id": "c-007",
+  "type": "conversation",
+  "title": "De compras 2: cantidades y contadores",
+  "titleKr": "물건 사기 2",
+  "level": "beginner",
+  "prerequisites": [
+    "g-003",
+    "g-017"
+  ],
+  "source": "King Sejong 1 · U5",
+  "bookPage": 78,
+  "explanation": "Para pedir cantidades se usa número nativo + contador: 개 (cosas), 병 (botellas), 권 (libros), 마리 (animales). El contador va después del número y la frase termina en 주세요: 사과 세 개 주세요. Y conecta productos: 빵하고 우유 (pan y leche).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "가게 주인",
+        "kr": "뭐 드릴까요?",
+        "es": "¿Qué le doy?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "사과 세 개 주세요.",
+        "es": "Deme tres manzanas."
+      },
+      {
+        "speaker": "유키",
+        "kr": "빵하고 우유 주세요.",
+        "es": "Deme pan y leche."
+      },
+      {
+        "speaker": "마크",
+        "kr": "사과 있어요?",
+        "es": "¿Hay manzanas?"
+      },
+      {
+        "speaker": "가게 주인",
+        "kr": "네, 있습니다. 다섯 개 주세요. 모두 육천 원입니다.",
+        "es": "Sí, las hay. Le doy cinco. Son 6.000 won en total."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "뭐 드릴까요?",
+      "es": "¿qué le doy?"
+    },
+    {
+      "kr": "개",
+      "es": "contador de cosas"
+    },
+    {
+      "kr": "병",
+      "es": "contador de botellas"
+    },
+    {
+      "kr": "권",
+      "es": "contador de libros"
+    },
+    {
+      "kr": "하나",
+      "es": "uno (nativo)"
+    },
+    {
+      "kr": "둘",
+      "es": "dos (nativo)"
+    },
+    {
+      "kr": "셋",
+      "es": "tres (nativo)"
+    },
+    {
+      "kr": "다섯",
+      "es": "cinco (nativo)"
+    },
+    {
+      "kr": "여섯",
+      "es": "seis (nativo)"
+    },
+    {
+      "kr": "모두",
+      "es": "en total / todos"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—뭐 드릴까요? —___ (Deme dos naranjas.)",
+      "answer": "오렌지 두 개 주세요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U5: ¿qué compra 마크 en total?",
+      "answer": "사과 다섯 개",
+      "options": [
+        "사과 다섯 개",
+        "사과 세 개",
+        "빵하고 우유",
+        "오렌지 세 개"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué contador se usa con 물 (agua embotellada)?",
+      "answer": "병",
+      "options": [
+        "병",
+        "권",
+        "마리",
+        "명"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pide cuatro botellas de leche.",
+      "answer": "우유 네 병 주세요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «모두 육천 원입니다»?",
+      "answer": "Son 6.000 won en total.",
+      "options": [
+        "Son 6.000 won en total.",
+        "Son 6 won.",
+        "Son 600 won cada uno.",
+        "Es gratis."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-003",
+      "note": "Números nativos + contadores"
+    },
+    {
+      "ref": "g-018",
+      "note": "하고 — y"
+    },
+    {
+      "ref": "g-062",
+      "note": "주세요"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "g-010",
+  "type": "grammar",
+  "title": "Progresivo –고 있어요",
+  "level": "beginner",
+  "prerequisites": ["g-007"],
+  "source": "Grammar in Use · Beginner U1-05",
+  "titleKr": "V–고 있어요 ①",
+  "explanation": "El progresivo («estoy -ando/-iendo»): raíz del verbo + -고 + 있어요 (o, en pasado, -고 있었어요). -고 une el verbo principal con 있어요 (estar/existir): 사다→사고 있어요, 보다→보고 있어요, 만들다→만들고 있어요, 공부하다→공부하고 있어요. En pasado expresa lo que estaba ocurriendo: 자고 있었다→자고 있었어요 «estaba durmiendo». No uses el progresivo para una acción puntual del pasado: 집에서 쉬었어요 «descansé en casa», no 쉬고 있었어요.",
+  "examples": [
+    { "kr": "웬 씨가 지금 음악을 듣고 있어요.", "es": "Wen está escuchando música ahora." },
+    { "kr": "민우 씨가 지금 집에 가고 있어요.", "es": "Minu está yendo a casa ahora." },
+    { "kr": "그때 웬 씨는 자고 있었어요.", "es": "En ese momento Wen estaba durmiendo." }
+  ],
+  "structure": [
+    { "kr": "듣고 있어요", "es": "progresivo presente", "glue": "듣 + 고 있어요", "result": "듣다 → 듣고 있어요" },
+    { "kr": "공부하고 있어요", "es": "verbos 하다", "glue": "공부하 + 고 있어요", "result": "공부하다 → 공부하고 있어요" },
+    { "kr": "자고 있었어요", "es": "progresivo pasado", "glue": "자 + 고 있었어요", "result": "자다 → 자고 있었어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "왕정 씨, 지금 시장에 같이 가요.", "es": "Wangjung, vamos juntos al mercado ahora." },
+      { "speaker": "B", "kr": "미안해요. 지금 숙제를 하고 있어요.", "es": "Lo siento. Ahora estoy haciendo los deberes." },
+      { "speaker": "A", "kr": "왜 아까 전화를 안 받았어요?", "es": "¿Por qué no contestaste el teléfono antes?" },
+      { "speaker": "B", "kr": "샤워하고 있었어요.", "es": "Estaba duchándome." },
+      { "speaker": "A", "kr": "지금 어디에서 살고 있어요?", "es": "¿Dónde estás viviendo ahora?" },
+      { "speaker": "B", "kr": "서울에서 살고 있어요.", "es": "Estoy viviendo en Seúl." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "숙제", "es": "deberes", "pos": "sustantivo", "fromExample": true },
+    { "kr": "샤워하다", "es": "ducharse", "pos": "verbo", "fromExample": true },
+    { "kr": "전화", "es": "llamada / teléfono", "pos": "sustantivo", "fromExample": true },
+    { "kr": "받다", "es": "recibir / contestar", "pos": "verbo", "fromExample": true },
+    { "kr": "살다", "es": "vivir", "pos": "verbo", "fromExample": true },
+    { "kr": "찾다", "es": "buscar", "pos": "verbo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "U1-02", "note": "El presente simple -아/어요 también puede expresar progresivo en contexto; -고 있어요 lo hace explícito." },
+    { "ref": "U1-03", "note": "Para acciones pasadas puntuales se usa -았/었어요, no el progresivo." },
+    { "ref": "U1-06", "note": "El pasado remoto -았/었었어요 frente al progresivo pasado." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 54,
+  "audioTrack": 22,
+  "items": [
+    {
+      "id": "g010-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma progresiva de 보다 («ver»)?",
+      "answer": "보고 있어요",
+      "options": ["보고 있어요", "보고 있어요", "봐고 있어요", "보고 있요"]
+    },
+    {
+      "id": "g010-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «estoy haciendo los deberes» con la forma progresiva.",
+      "answer": "숙제를 하고 있어요"
+    },
+    {
+      "id": "g010-ex3",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «왜 아까 전화를 안 받았어요?» diciendo que estaba duchándose (샤워하다, pasado).",
+      "answer": "샤워하고 있었어요."
+    },
+    {
+      "id": "g010-ex4",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué frase describe una acción puntual del pasado (correcta)?",
+      "answer": "집에서 쉬었어요.",
+      "options": ["집에서 쉬었어요.", "집에서 쉬고 있었어요.", "집에서 쉬고 있어요.", "집에서 쉴 거예요."]
+    },
+    {
+      "id": "g010-ex5",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «está escuchando música» (음악을 듣다) ahora mismo.",
+      "answer": "음악을 듣고 있어요"
+    }
+  ],
+  "usageNotes": [
+    "-고 있어요 también expresa un estado actual: 살고 있어요 «estoy viviendo» (dónde resides ahora).",
+    "El pasado -고 있었어요 se refiere a una acción en curso interrumpida por otra: 그때 자고 있었어요 «en ese momento estaba durmiendo»."
+  ]
+}

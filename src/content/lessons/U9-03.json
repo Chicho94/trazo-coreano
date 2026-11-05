@@ -1,0 +1,160 @@
+{
+  "id": "g-061",
+  "type": "grammar",
+  "title": "N 때문에, A/V–기 때문에",
+  "titleKr": "비 때문에 차가 많이 막혔어요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-060"
+  ],
+  "source": "Grammar in Use · Beginner U9-03",
+  "bookPage": 194,
+  "audioTrack": 123,
+  "difficulty": "core",
+  "explanation": "–(으)니까 y –기 때문에 expresan la razón o causa («porque / debido a») de la situación de la segunda cláusula. –기 때문에 se usa con una razón clara y es más formal/escrito que –아/어서 y –(으)니까. Tras sustantivos se añade 때문에; tras verbos y adjetivos, –기 때문에 (기 때문에 después de la raíz). –기 때문에 NO puede usarse en imperativos ni propositivos (para eso, –(으)니까).",
+  "structure": [
+    {
+      "kr": "아기 + 때문에",
+      "es": "el bebé",
+      "glue": "+",
+      "result": "아기 때문에"
+    },
+    {
+      "kr": "감기 + 때문에",
+      "es": "el resfriado",
+      "glue": "+",
+      "result": "감기 때문에"
+    },
+    {
+      "kr": "바쁘다 + 기 때문에",
+      "es": "ocupado",
+      "glue": "+",
+      "result": "바쁘기 때문에"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "눈 때문에 길이 미끄러워요.",
+      "es": "La carretera está resbaladiza por la nieve."
+    },
+    {
+      "kr": "아이 때문에 피곤해요.",
+      "es": "Estoy cansado por los niños."
+    },
+    {
+      "kr": "외국인이기 때문에 한국말을 잘 못해요.",
+      "es": "No hablo bien coreano porque soy extranjero."
+    },
+    {
+      "kr": "친구 생일이기 때문에 만날 수 없어요.",
+      "es": "No puedo quedar porque es el cumpleaños de mi amigo."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "왜 늦었어요?",
+        "es": "¿Por qué llegaste tarde?"
+      },
+      {
+        "speaker": "B",
+        "kr": "비 때문에 차가 많이 막혔어요.",
+        "es": "Había mucho tráfico por la lluvia."
+      },
+      {
+        "speaker": "A",
+        "kr": "토요일에 만날 수 있어요?",
+        "es": "¿Puedes quedar el sábado?"
+      },
+      {
+        "speaker": "B",
+        "kr": "토요일은 친구 생일이기 때문에 만날 수 없어요.",
+        "es": "El sábado es el cumpleaños de un amigo, así que no puedo quedar."
+      },
+      {
+        "speaker": "A",
+        "kr": "방학에 여행 갈 거예요?",
+        "es": "¿Irás de viaje en las vacaciones?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 가고 싶지만 아르바이트를 하기 때문에 못 가요.",
+        "es": "No, quisiera ir, pero como tengo un trabajo a tiempo parcial, no puedo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "미끄럽다",
+      "es": "resbaladizo",
+      "pos": "adjective",
+      "fromExample": true
+    },
+    {
+      "kr": "외국인",
+      "es": "extranjero/a",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "방학",
+      "es": "vacaciones escolares",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "N 때문에 vs N이기 때문에: N porque se refiere a algo relacionado con el sustantivo (아기 때문에 잠을 못 자요 «no puedo dormir por el bebé»), mientras N이기 때문에 indica una razón de estado/identidad (아기이기 때문에 밥을 못 먹어요 «no puede comer porque es un bebé»). –기 때문에 no va en imperativos ni propositivos: ✗날씨가 좋기 때문에 산에 갑시다 → ✓날씨가 좋으니까 산에 갑시다."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-059",
+      "note": "–아/어서 ②: razón general, sin imperativos"
+    },
+    {
+      "ref": "g-060",
+      "note": "–(으)니까 ①: razón subjetiva, sí con imperativos y pasado"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "Elige la forma correcta de 바쁘다 en «Estoy ocupado, así que no puedo quedar.»",
+      "options": [
+        "바쁘기 때문에 만날 수 없어요.",
+        "바쁘 때문에 만날 수 없어요.",
+        "바쁘니 때문에 만날 수 없어요.",
+        "바쁘서기 때문에 만날 수 없어요."
+      ],
+      "answer": "바쁘기 때문에 만날 수 없어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«No hablo bien coreano porque soy extranjero.»",
+      "options": [
+        "외국인이기 때문에 한국말을 잘 못해요.",
+        "외국인 때문에 한국말을 잘 못해요.",
+        "외국인기 때문에 한국말을 잘 못해요.",
+        "외국인으로 때문에 한국말을 잘 못해요."
+      ],
+      "answer": "외국인이기 때문에 한국말을 잘 못해요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —왜 늦었어요? —___ 때문에 차가 많이 막혔어요.",
+      "answer": "비",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "방학에 여행 가고 싶지만 아르바이트를 하기 때문에 못 가요.",
+      "es": "Quisiera viajar en vacaciones, pero como tengo un trabajo a tiempo parcial, no puedo.",
+      "id": "ex-4",
+      "prompt": "방학에 여행 가고 싶지만 아르바이트를 하기 때문에 못 가요.",
+      "answer": "Quisiera viajar en vacaciones, pero como tengo un trabajo a tiempo parcial, no puedo."
+    }
+  ]
+}

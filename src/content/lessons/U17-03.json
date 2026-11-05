@@ -1,0 +1,156 @@
+{
+  "id": "g-086",
+  "type": "grammar",
+  "title": "A/V–(으)ㄹ까요? ③ (suposición interrogativa)",
+  "titleKr": "주말에 날씨가 더울까요?",
+  "level": "beginner",
+  "prerequisites": [
+    "g-085"
+  ],
+  "source": "Grammar in Use · Beginner U17-03",
+  "bookPage": 265,
+  "audioTrack": 173,
+  "difficulty": "core",
+  "explanation": "–(으)ㄹ까요? ③ expresa en forma de pregunta la suposición sobre una acción o estado que aún no ha ocurrido («¿crees que…? / me pregunto si…»). En las respuestas se usan a menudo –(으)ㄹ 거예요 y –(으)ㄴ/는 것 같아요. Raíz en vocal o ㄹ → –ㄹ까요?; raíz en consonante → –을까요?. Para suposición en pasado: –았/었을까요?.",
+  "structure": [
+    {
+      "kr": "가다 + ㄹ까요",
+      "es": "ir",
+      "glue": "+",
+      "result": "갈까요?"
+    },
+    {
+      "kr": "먹다 + 을까요",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹을까요?"
+    },
+    {
+      "kr": "읽다 + 었을까요",
+      "es": "leer (pasado)",
+      "glue": "+",
+      "result": "읽었을까요?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "주말에 날씨가 더울까요?",
+      "es": "¿Crees que hará calor el fin de semana?"
+    },
+    {
+      "kr": "캐럴 씨가 오늘 나올까요?",
+      "es": "¿Crees que Carol aparecerá hoy?"
+    },
+    {
+      "kr": "덴 씨가 이 책을 읽었을까요?",
+      "es": "¿Crees que Dane habrá leído este libro?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "요즘 꽃이 비쌀까요?",
+        "es": "¿Crees que las flores están caras estos días?"
+      },
+      {
+        "speaker": "B",
+        "kr": "졸업식 때니까 비쌀 거예요.",
+        "es": "Como es época de graduaciones, supongo que estarán caras."
+      },
+      {
+        "speaker": "A",
+        "kr": "이번에 누가 승진을 할까요?",
+        "es": "¿Quién crees que ascenderá esta vez?"
+      },
+      {
+        "speaker": "B",
+        "kr": "덴 씨가 일을 잘하니까 이번에 승진할 거예요.",
+        "es": "Como Dane trabaja bien, creo que ascenderá esta vez."
+      },
+      {
+        "speaker": "A",
+        "kr": "지금 가면 길이 막힐까요?",
+        "es": "¿Crees que habrá mucho tráfico si vamos ahora?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 이 시간에는 길이 안 막혀요.",
+        "es": "No. A esta hora no hay mucho tráfico."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "졸업식",
+      "es": "ceremonia de graduación",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "승진",
+      "es": "ascenso",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "막히다",
+      "es": "atascarse",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Compare con –(으)ㄹ까요? ① (propuesta, U12-01) y ② (ofrecimiento, U12-02): la ③ es la única que pregunta por una suposición. Las respuestas usan –(으)ㄹ 거예요 o –(으)ㄴ/는 것 같아요."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-066",
+      "note": "–(으)ㄹ까요? ①: propuesta conjunta"
+    },
+    {
+      "ref": "g-085",
+      "note": "A/V–(으)ㄹ 거예요 ②: suposición enunciada"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Crees que hará calor el fin de semana?»",
+      "options": [
+        "주말에 날씨가 더울까요?",
+        "주말에 날씨가 더울 거예요?",
+        "주말에 날씨가 더운가요?",
+        "주말에 날씨가 더울래요?"
+      ],
+      "answer": "주말에 날씨가 더울까요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Crees que Dane habrá leído este libro?»",
+      "options": [
+        "덴 씨가 이 책을 읽었을까요?",
+        "덴 씨가 이 책을 읽을까요?",
+        "덴 씨가 이 책을 읽었어요?",
+        "덴 씨가 이 책을 읽을 거예요?"
+      ],
+      "answer": "덴 씨가 이 책을 읽었을까요?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —지금 가면 길이 막힐___? —아니요, 이 시간에는 안 막혀요.",
+      "answer": "까요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "캐럴 씨가 오늘 나올까요?",
+      "es": "¿Crees que Carol aparecerá hoy?",
+      "id": "ex-4",
+      "prompt": "캐럴 씨가 오늘 나올까요?",
+      "answer": "¿Crees que Carol aparecerá hoy?"
+    }
+  ]
+}

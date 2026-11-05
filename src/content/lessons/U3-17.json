@@ -1,0 +1,55 @@
+{
+  "id": "g-031",
+  "type": "grammar",
+  "title": "Aproximación: 쯤",
+  "level": "beginner",
+  "prerequisites": ["g-030"],
+  "source": "Grammar in Use · Beginner U3-17",
+  "titleKr": "N쯤",
+  "explanation": "쯤 se añade a números, cantidades y tiempos para expresar aproximación: «aproximadamente/unos»: 파티에 20명쯤 왔어요 «vinieron unas 20 personas a la fiesta», 공항에 한 시쯤 도착했어요 «llegué al aeropuerto sobre la una», 요즘 토마토가 3,000원쯤 해요 «estos días el tomate cuesta unos 3.000 won». Para precios, «Noun쯤 하다» es más frecuente que 쯤이다.",
+  "examples": [
+    { "kr": "파티에 20명쯤 왔어요.", "es": "Vinieron unas 20 personas a la fiesta." },
+    { "kr": "공항에 한 시쯤 도착했어요.", "es": "Llegué al aeropuerto sobre la una." },
+    { "kr": "요즘 토마토가 3,000원쯤 해요.", "es": "Últimamente el tomate anda por los 3.000 won." }
+  ],
+  "structure": [
+    { "kr": "20명쯤", "es": "cantidad aproximada", "glue": "número + clasificador + 쯤", "result": "20명쯤 왔어요" },
+    { "kr": "한 시쯤", "es": "hora aproximada", "glue": "hora + 쯤", "result": "한 시쯤 도착했어요" },
+    { "kr": "10,000원쯤", "es": "precio aproximado", "glue": "precio + 쯤 있어요/해요", "result": "10,000원쯤 있어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "내일 몇 시쯤 만날까요?", "es": "¿A eso de qué hora nos vemos mañana?" },
+      { "speaker": "B", "kr": "1시쯤 어때요? 수업이 12시 50분에 끝나요.", "es": "¿Sobre la una? Mi clase termina a las 12:50." },
+      { "speaker": "A", "kr": "학교에서 집까지 얼마나 걸려요?", "es": "¿Cuánto tardas de la escuela a casa?" },
+      { "speaker": "B", "kr": "버스로 30분쯤 걸려요.", "es": "Unos 30 minutos en autobús." },
+      { "speaker": "A", "kr": "한국에 언제 오셨어요?", "es": "¿Cuándo vino a Corea?" },
+      { "speaker": "B", "kr": "1년 전쯤 왔어요.", "es": "Hace aproximadamente un año." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "쯤", "es": "aproximadamente", "pos": "partícula", "fromExample": true },
+    { "kr": "도착하다", "es": "llegar", "pos": "verbo", "fromExample": true },
+    { "kr": "공항", "es": "aeropuerto", "pos": "sustantivo", "fromExample": true },
+    { "kr": "원", "es": "won (moneda)", "pos": "sustantivo", "fromExample": true },
+    { "kr": "전", "es": "hace (tiempo)", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "GR-03", "note": "Números nativos y sinocoreanos para formar cantidades con 쯤." },
+    { "ref": "U3-16", "note": "쯤 ≈ «aprox.»; (이)나 ② añade matiz de sorpresa por cantidad." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 110,
+  "audioTrack": 64,
+  "items": [
+    { "id": "g031-ex1", "kind": "multiple-choice", "prompt": "«파티에 20명쯤 왔어요» significa…", "answer": "Vinieron unas 20 personas a la fiesta.", "options": ["Vinieron unas 20 personas a la fiesta.", "Vinieron exactamente 20 personas.", "Vinieron más de 20 personas.", "Vinieron menos de 10 personas."] },
+    { "id": "g031-ex2", "kind": "hangul-writing", "prompt": "Escribe «llegué sobre la una al aeropuerto» (공항에 한 시).", "answer": "공항에 한 시쯤 도착했어요." },
+    { "id": "g031-ex3", "kind": "multiple-choice", "prompt": "Para decir el precio aproximado, lo más natural es…", "answer": "토마토가 3,000원쯤 해요.", "options": ["토마토가 3,000원쯤 해요.", "토마토가 3,000원쯤 이에요.", "토마토가 3,000원이에요쯤.", "토마토쯤 3,000원이에요."] },
+    { "id": "g031-ex4", "kind": "dialogue-completion", "prompt": "B propone verse sobre la una; su clase termina a las 12:50.", "answer": "1시쯤 어때요? 수업이 12시 50분에 끝나요." },
+    { "id": "g031-ex5", "kind": "multiple-choice", "prompt": "¿Dónde va 쯤?", "answer": "tras números, cantidades y tiempos", "options": ["tras números, cantidades y tiempos", "antes del verbo siempre", "tras la partícula 도", "al final de toda oración"] }
+  ],
+  "usageNotes": [
+    "쯤 equivale al «-ish» español: 한 시쯤 «a la una y pico».",
+    "«Noun쯤 하다» para precios; «Noun쯤 있다/이다» para posesión o tiempo."
+  ]
+}

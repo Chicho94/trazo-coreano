@@ -1,0 +1,183 @@
+{
+  "id": "g-089",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Nominalización A/V–기",
+  "titleKr": "A/V–기",
+  "bookPage": 275,
+  "audioTrack": 179,
+  "source": "Grammar in Use · Beginner U18-02",
+  "prerequisites": [
+    "g-088"
+  ],
+  "explanation": "–기 convierte verbos y adjetivos en sustantivos; equivale aproximadamente al '-ing' en español. Dentro de una oración puede representar varias partes del discurso, incluidos sujeto y objeto. Se añade –기 a la raíz de verbos y adjetivos. Con verbos irregulares: 달리다 → 달리기, 받다 → 받기.",
+  "structure": [
+    {
+      "kr": "한국말을 공부하기가 어려워요",
+      "glue": "공부하다 + –기",
+      "result": "Estudiar coreano es difícil",
+      "es": "Estudiar coreano es difícil"
+    },
+    {
+      "kr": "제 취미는 요리하기예요",
+      "glue": "요리하다 + –기",
+      "result": "Mi afición es cocinar",
+      "es": "Mi afición es cocinar"
+    },
+    {
+      "kr": "다리가 아파서 걷기가 힘들어요",
+      "glue": "걷다 + –기 → 걷기",
+      "result": "Me duelen las piernas, así que caminar es difícil",
+      "es": "Me duelen las piernas, así que caminar es difícil"
+    },
+    {
+      "kr": "학교에 오기가 힘들어요",
+      "glue": "오다 + –기",
+      "result": "Venir a la escuela es difícil",
+      "es": "Venir a la escuela es difícil"
+    },
+    {
+      "kr": "한국 노래 듣기를 좋아해요",
+      "glue": "듣다 + –기 → 듣기",
+      "result": "Me gusta escuchar canciones coreanas",
+      "es": "Me gusta escuchar canciones coreanas"
+    },
+    {
+      "kr": "혼자 밥 먹기를 싫어해요",
+      "glue": "먹다 + –기",
+      "result": "No me gusta comer solo",
+      "es": "No me gusta comer solo"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "말하기가 제일 어려워요",
+      "es": "Hablar es lo más difícil"
+    },
+    {
+      "kr": "그 옷은 입기가 불편해요",
+      "es": "Esa ropa es incómoda de llevar puesta"
+    },
+    {
+      "kr": "여기는 버스 타기가 불편해요",
+      "es": "Desde aquí es incómodo tomar el autobús"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "한국어 공부할 때 뭐가 제일 어려워요?",
+        "es": "Cuando estudias coreano, ¿qué es lo más difícil?"
+      },
+      {
+        "speaker": "B",
+        "kr": "말하기가 제일 어려워요.",
+        "es": "Hablar es lo más difícil."
+      },
+      {
+        "speaker": "A",
+        "kr": "왜 이 옷을 안 사요?",
+        "es": "¿Por qué no compras esta ropa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "그 옷은 입기가 불편해요. 그래서 안 사요.",
+        "es": "Esa ropa es incómoda de llevar. Así que no la compro."
+      },
+      {
+        "speaker": "A",
+        "kr": "우리 버스를 탈까요?",
+        "es": "¿Tomamos el autobús?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 여기는 버스 타기가 불편해요. 지하철을 탑시다.",
+        "es": "No, desde aquí es incómodo tomar el autobús. Tomemos el metro."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "말하기",
+      "es": "hablar (el hecho de)",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "취미",
+      "es": "afición",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "불편하다",
+      "es": "ser incómodo",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "지하철",
+      "es": "metro",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "버스",
+      "es": "autobús",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Puede usarse como sujeto (–기가 힘들어요) o como objeto con 를 (–기를 좋아해요). Con frases completas: 집이 멀어서 학교에 오기가 힘들어요. Verbos irregulares: 달리다 → 달리기, 받다 → 받기. Combina con partículas: –기(를) 좋아하다/싫어하다, –기(를) 바라다/원하다, –기(를) 시작하다/끝내다/그만두다, –기가 쉽다/어렵다/좋다/싫다/나쁘다/재미있다/편하다/불편하다/힘들다, –기(에) 좋다/나쁘다. Ejemplos: 한국말을 잘하면 한국에서 살기가 편해요; 댄 씨, 대학에 꼭 합격하기를 바라요; 이 책은 글씨가 커서 보기에 좋아요."
+  ],
+  "items": [
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe la forma nominal de 먹다",
+      "answer": "먹기",
+      "hint": "raíz + –기",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'Caminar es difícil' (걷다)",
+      "options": [
+        "걷기가 힘들어요",
+        "걷는기가 힘들어요",
+        "걸기가 힘들어요"
+      ],
+      "answer": "걷기가 힘들어요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Completa: 한국 노래 ___ 좋아해요 (escuchar)",
+      "options": [
+        "듣기를",
+        "듣는을",
+        "들기를"
+      ],
+      "answer": "듣기를",
+      "id": "ex-3"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 말___가 제일 어려워요 (hablar)",
+      "answer": "하기",
+      "hint": "말하다 + –기",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "혼자 밥 먹기를 싫어해요",
+      "es": "No me gusta comer solo",
+      "id": "ex-5",
+      "prompt": "혼자 밥 먹기를 싫어해요",
+      "answer": "No me gusta comer solo"
+    }
+  ]
+}

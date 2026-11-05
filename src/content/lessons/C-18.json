@@ -1,0 +1,117 @@
+{
+  "id": "c-018",
+  "type": "conversation",
+  "title": "Cultura: el fin de semana en Corea",
+  "titleKr": "한국인의 주말 활동",
+  "level": "beginner",
+  "prerequisites": [
+    "g-009"
+  ],
+  "source": "King Sejong 1 · 문화 4",
+  "bookPage": 162,
+  "explanation": "Los fines de semana los coreanos salen: excursión a la montaña (등산), ejercicio, parque con la familia, partidos de deporte en el estadio, quedadas con amigos o cine. Pero también hay quien prefiere quedarse en casa a ver la tele (텔레비전) o hacer los quehaceres (집안일).",
+  "vocabulary": [
+    {
+      "kr": "주말",
+      "es": "fin de semana"
+    },
+    {
+      "kr": "활동",
+      "es": "actividad"
+    },
+    {
+      "kr": "등산",
+      "es": "excursión a la montaña"
+    },
+    {
+      "kr": "운동",
+      "es": "ejercicio / deporte"
+    },
+    {
+      "kr": "경기",
+      "es": "partido"
+    },
+    {
+      "kr": "놀이공원",
+      "es": "parque de atracciones"
+    },
+    {
+      "kr": "집안일",
+      "es": "quehaceres domésticos"
+    },
+    {
+      "kr": "텔레비전",
+      "es": "televisión"
+    },
+    {
+      "kr": "즐기다",
+      "es": "disfrutar"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué hacen muchos coreanos los fines de semana según el texto?",
+      "answer": "등산이나 운동을 즐겨요",
+      "options": [
+        "등산이나 운동을 즐겨요",
+        "dormir todo el día",
+        "ir solo a la oficina",
+        "cerrar los parques"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué actividad en casa menciona el texto?",
+      "answer": "텔레비전을 보거나 집안일을 해요",
+      "options": [
+        "텔레비전을 보거나 집안일을 해요",
+        "esquiar en casa",
+        "nadar en casa",
+        "dormir en el parque"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Dónde ven partidos de deporte?",
+      "answer": "운동경기장 (en el estadio)",
+      "options": [
+        "운동경기장 (en el estadio)",
+        "en el cine",
+        "en la biblioteca",
+        "en el museo"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di ‘¿Qué vas a hacer el fin de semana?’ en coreano.",
+      "answer": "주말에 뭐 할 거예요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «친구들과 영화를 보기도 합니다»?",
+      "answer": "También van al cine con amigos.",
+      "options": [
+        "También van al cine con amigos.",
+        "Nunca salen con amigos.",
+        "Solo ven la tele.",
+        "Odian el cine."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-009",
+      "note": "Futuro –(으)ㄹ 거예요"
+    },
+    {
+      "ref": "g-010",
+      "note": "Progresivo –고 있어요"
+    }
+  ]
+}

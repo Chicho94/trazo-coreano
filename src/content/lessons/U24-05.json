@@ -1,0 +1,179 @@
+{
+  "id": "g-110",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Irregularidad en 르",
+  "titleKr": "'르' 불규칙",
+  "bookPage": 337,
+  "audioTrack": 221,
+  "source": "Grammar in Use · Beginner U24-05",
+  "prerequisites": [
+    "g-109"
+  ],
+  "explanation": "Con la mayoría de las raíces de verbos y adjetivos que terminan en 르, se omite el ㅡ de 르 y se añade una ㄹ adicional para formar ㄹㄹ.",
+  "structure": [
+    {
+      "kr": "다르다 + –아요 → 다ㄹㄹ + 아요 → 달라요",
+      "glue": "르 → ㄹㄹ",
+      "result": "ser diferente",
+      "es": "ser diferente"
+    },
+    {
+      "kr": "부르다 + –어요 → 부ㄹㄹ + 어요 → 불러요",
+      "glue": "르 → ㄹㄹ",
+      "result": "llamar, cantar",
+      "es": "llamar, cantar"
+    },
+    {
+      "kr": "댄 씨는 노래를 잘 불러서 인기가 많아요",
+      "glue": "부르다 → 불러서",
+      "result": "Dane es popular porque canta bien",
+      "es": "Dane es popular porque canta bien"
+    },
+    {
+      "kr": "출근 시간에는 지하철이 버스보다 빨라요",
+      "glue": "빠르다 → 빨라요",
+      "result": "En hora punta el metro es más rápido que el autobús",
+      "es": "En hora punta el metro es más rápido que el autobús"
+    },
+    {
+      "kr": "저는 영어를 몰라요",
+      "glue": "모르다 → 몰라요",
+      "result": "No hablo (sé) inglés",
+      "es": "No hablo (sé) inglés"
+    },
+    {
+      "kr": "다릅니다 / 다르고 / 다류면 / 달라요 / 달랐어요 / 달라서",
+      "glue": "tabla 다르다",
+      "result": "ser diferente (formas)",
+      "es": "ser diferente (formas)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "준호 씨, 머리 잘랐어요? 멋있네요",
+      "es": "Junho, ¿te cortaste el pelo? Te queda bien"
+    },
+    {
+      "kr": "에릭 씨와 제이슨 씨는 쌍둥이인데 얼굴이 안 닮았어요",
+      "es": "Eric y Jason son gemelos, pero no se parecen"
+    },
+    {
+      "kr": "아직도 한국말이 서툴어서 실수를 많이 해요",
+      "es": "Como aún se me da mal el coreano, cometo muchos errores"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "준호 씨, 머리 잘랐어요? 멋있네요.",
+        "es": "Junho, ¿te cortaste el pelo? Te queda bien."
+      },
+      {
+        "speaker": "B",
+        "kr": "그래요? 고마워요.",
+        "es": "¿Ah, sí? Gracias."
+      },
+      {
+        "speaker": "A",
+        "kr": "에릭 씨와 제이슨 씨는 쌍둥이인데 얼굴이 안 닮았어요.",
+        "es": "Eric y Jason son gemelos, pero no se parecen."
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 성격도 많이 달라요.",
+        "es": "Sí, y además tienen personalidades muy distintas."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "다르다",
+      "es": "ser diferente",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "빠르다",
+      "es": "ser rápido",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "모르다",
+      "es": "no saber",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "부르다",
+      "es": "llamar, cantar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "자르다",
+      "es": "cortar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "쌍둥이",
+      "es": "gemelos",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tabla: 다르다→다릅니다/다르고/다류면/달라요/달랐어요/달라서, 빠르다→빠릅니다/빠르고/빠류면/빨라요/빨랐어요/빨라서, 자르다→자릅니다/자르고/자류면/잘라요/잘랐어요/잘라서, 모르다→모릅니다/모르고/모류면/몰라요/몰랐어요/몰라서, 부르다→부릅니다/부르고/부류면/불러요/불렀어요/불러서, 기르다→기릅니다/기르고/기류면/길러요/길렀어요/길러서."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (다르다 + –아요)",
+      "options": [
+        "달라요",
+        "다라요",
+        "다르아요"
+      ],
+      "answer": "달라요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? (모르다 + –아서)",
+      "options": [
+        "몰라서",
+        "모라서",
+        "모르아서"
+      ],
+      "answer": "몰라서",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 성격도 많이 달___요 (distintas)",
+      "answer": "라",
+      "hint": "다르다 → 달라요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: (부르다) 노래를 잘 불___서 인기가 많아요",
+      "answer": "러",
+      "hint": "부르다 → 불러서",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "출근 시간에는 지하철이 버스보다 빨라요",
+      "es": "En hora punta el metro es más rápido que el autobús",
+      "id": "ex-5",
+      "prompt": "출근 시간에는 지하철이 버스보다 빨라요",
+      "answer": "En hora punta el metro es más rápido que el autobús"
+    }
+  ]
+}

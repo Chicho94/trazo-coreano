@@ -1,0 +1,183 @@
+{
+  "id": "g-096",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "advanced",
+  "title": "Cláusulas interrogativas indirectas A/V–(으)ㄴ/는지",
+  "titleKr": "A/V–(으)ㄴ/는지",
+  "bookPage": 296,
+  "audioTrack": 193,
+  "source": "Grammar in Use · Beginner U20-01",
+  "prerequisites": [
+    "g-095"
+  ],
+  "explanation": "–(으)ㄴ/는지 es una terminación conectiva que une una cláusula que requiere información adicional al verbo que sigue. Equivale a 'si/quién/qué/dónde/cuándo/cómo + oración' en español. Suele ir seguida de verbos como 알다 (saber), 모르다 (no saber), 궁금하다 (tener curiosidad), 질문하다 (preguntar), 조사하다 (investigar), 알아보다 (averiguar), 생각나다 (recordar), 말하다 (decir) y 가르치다 (enseñar).",
+  "structure": [
+    {
+      "kr": "명동에 어떻게 가는지 알아요?",
+      "glue": "가다 + –는지 + 알다",
+      "result": "¿Sabes cómo se va a Myeongdong?",
+      "es": "¿Sabes cómo se va a Myeongdong?"
+    },
+    {
+      "kr": "저 분이 누구인지 모르겠어요",
+      "glue": "이다 → 인지 + 모르다",
+      "result": "No sé quién es esa persona",
+      "es": "No sé quién es esa persona"
+    },
+    {
+      "kr": "어제 무엇을 했는지 생각이 안 나요",
+      "glue": "하다 + –는지 + 생각나다",
+      "result": "No recuerdo qué hice ayer",
+      "es": "No recuerdo qué hice ayer"
+    },
+    {
+      "kr": "내일 날씨가 좋은지 나쁜지 알아요?",
+      "glue": "adj pasado/presente + –(으)ㄴ지",
+      "result": "¿Sabes si el tiempo de mañana será bueno o malo?",
+      "es": "¿Sabes si el tiempo de mañana será bueno o malo?"
+    },
+    {
+      "kr": "예쁜지 / 작은지 / 긴지 / 추운지",
+      "glue": "adj presente: –ㄴ지 (vocal o ㄹ) / –은지 (consonante)",
+      "result": "si es bonito / pequeño / largo / frío",
+      "es": "si es bonito / pequeño / largo / frío"
+    },
+    {
+      "kr": "갈 건지 / 먹을 건지",
+      "glue": "verbo futuro + –(으)ㄹ 건지",
+      "result": "si irá / si comerá",
+      "es": "si irá / si comerá"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "제이슨 씨가 병원에 입원했어요. 어디가 아픈지 알아요?",
+      "es": "Jason está ingresado en el hospital. ¿Sabes qué le duele?"
+    },
+    {
+      "kr": "방에 있는데 공부하는지 자는지 잘 모르겠어요",
+      "es": "Está en su habitación, pero no sé si está estudiando o durmiendo"
+    },
+    {
+      "kr": "와, 맛있어요. 이거 어떻게 만들었는지 가르쳐 주세요",
+      "es": "Está delicioso. Por favor dime cómo lo hiciste"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "제이슨 씨가 병원에 입원했어요. 어디가 아픈지 알아요?",
+        "es": "Jason está ingresado en el hospital. ¿Sabes qué le duele?"
+      },
+      {
+        "speaker": "B",
+        "kr": "글쎄요. 저도 어디가 아픈지 모르겠어요.",
+        "es": "Vaya, yo tampoco sé qué le duele."
+      },
+      {
+        "speaker": "A",
+        "kr": "여보, 우리 아들이 지금 공부하고 있어요?",
+        "es": "Cariño, ¿nuestro hijo está estudiando ahora?"
+      },
+      {
+        "speaker": "B",
+        "kr": "방에 있는데 공부하는지 자는지 잘 모르겠어요.",
+        "es": "Está en su habitación, pero no sé si está estudiando o durmiendo."
+      },
+      {
+        "speaker": "A",
+        "kr": "이거 제가 만들었어요. 드셔 보세요.",
+        "es": "Hice esto. Pruébalo."
+      },
+      {
+        "speaker": "B",
+        "kr": "와, 맛있어요. 이거 어떻게 만들었는지 가르쳐 주세요.",
+        "es": "Está delicioso. Por favor dime cómo lo hiciste."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "입원하다",
+      "es": "ser ingresado (hospital)",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "글쎄요",
+      "es": "vaya / no sé",
+      "pos": "expresión",
+      "fromExample": true
+    },
+    {
+      "kr": "아들",
+      "es": "hijo",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "드시다",
+      "es": "comer/beber (honorífico)",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "가르쳐 주세요",
+      "es": "dime / enséñame",
+      "pos": "frase",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Formas: adjetivo presente –ㄴ지 (raíz en vocal o ㄹ: 큰지, 긴지) / –은지 (consonante: 작은지, 춥다→추운지); verbo presente –는지 (가는지, 먹는지); pasado –았/었는지 (갔는지, 의사였는지, 선생님이었는지); futuro –(으)ㄹ 건지 (갈 건지, 먹을 건지). Combinaciones: interrogativa + V–(으)ㄴ/는지 (무엇을 하는지 모르겠어요); V1–(으)ㄴ/는지 V2–(으)ㄴ/는지 'si… o…' (자는지 공부하는지); V–(으)ㄴ/는지 안 V–(으)ㄴ/는지 'si… o no…' (공부를 하는지 안 하는지)."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'No sé quién es esa persona' (이다)",
+      "options": [
+        "누구인지 모르겠어요",
+        "누구는지 모르겠어요",
+        "누구를지 모르겠어요"
+      ],
+      "answer": "누구인지 모르겠어요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "'No sé si está estudiando o durmiendo' usa…",
+      "options": [
+        "공부하는지 자는지",
+        "공부하는데 자는데",
+        "공부한지 자는지"
+      ],
+      "answer": "공부하는지 자는지",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 어디가 아___ 알아요? (¿sabes qué le duele?)",
+      "answer": "픈지",
+      "hint": "아프다 + –(으)ㄴ지",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe la forma –지 de 먹다 (presente)",
+      "answer": "먹는지",
+      "hint": "verbo presente → –는지",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "이거 어떻게 만들었는지 가르쳐 주세요",
+      "es": "Por favor dime cómo hiciste esto",
+      "id": "ex-5",
+      "prompt": "이거 어떻게 만들었는지 가르쳐 주세요",
+      "answer": "Por favor dime cómo hiciste esto"
+    }
+  ]
+}

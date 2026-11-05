@@ -1,0 +1,175 @@
+{
+  "id": "g-035",
+  "type": "grammar",
+  "title": "Conectar acciones y descripciones: A/V–고",
+  "titleKr": "–고",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-034"
+  ],
+  "source": "Grammar in Use · Beginner U4-01",
+  "bookPage": 120,
+  "audioTrack": 71,
+  "explanation": "–고 se añade a la raíz de un verbo o adjetivo para conectar dos acciones o descripciones. Puede significar «y» (enumerar), «y luego» (secuencia) o simplemente enlazar cláusulas. En una secuencia de pasado, solo la ÚLTIMA cláusula lleva el tiempo pasado; las anteriores van con –고 (어제 밥을 먹고 숙제를 했어요 ✓ / 어제 밥을 먹었고 숙제를 했어요 ✗). Con el patrón N도 V–고 N도 V se resume «también… y también…»: 형은 수영도 잘하고 농구도 잘해요.",
+  "structure": [
+    {
+      "kr": "A/V–고 + oración",
+      "es": "acción/descripción + y…",
+      "glue": "–고",
+      "result": "열심히 일하고 있어요 (trabaja duro y sigue así / está trabajando duro)"
+    },
+    {
+      "kr": "V–고 V–았/었어요",
+      "es": "secuencia: «hizo X y luego Y»",
+      "glue": "–고 + final conjugada",
+      "result": "밥을 먹고 숙제를 했어요 (comí y luego hice los deberes)"
+    },
+    {
+      "kr": "N도 V–고 N도 V",
+      "es": "«tanto X como Y»",
+      "glue": "도 + –고 + 도",
+      "result": "피자도 먹고 영화도 봤어요 (comí pizza y también vi una película)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "캐럴 씨는 키가 크고 날씬해요.",
+      "es": "Carol es alta y delgada."
+    },
+    {
+      "kr": "어제 친구를 만나고 영화를 봤어요.",
+      "es": "Ayer quedé con un amigo y luego vi una película."
+    },
+    {
+      "kr": "오전에는 친구를 만나고 오후에는 도서관에 갈 거예요.",
+      "es": "Por la mañana quedaré con un amigo y por la tarde iré a la biblioteca."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "내일 뭐 할 거예요?",
+        "es": "¿Qué vas a hacer mañana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "오전에는 친구를 만나고 오후에는 도서관에 갈 거예요.",
+        "es": "Por la mañana quedaré con un amigo y por la tarde iré a la biblioteca."
+      },
+      {
+        "speaker": "A",
+        "kr": "어제 뭐 했어요?",
+        "es": "¿Qué hiciste ayer?"
+      },
+      {
+        "speaker": "B",
+        "kr": "피자도 먹고 영화도 봤어요.",
+        "es": "Comí pizza y también vi una película."
+      },
+      {
+        "speaker": "A",
+        "kr": "여자 친구가 어때요?",
+        "es": "¿Cómo es tu novia?"
+      },
+      {
+        "speaker": "B",
+        "kr": "똑똑하고 예뻐요.",
+        "es": "Es lista y guapa."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "날씬하다",
+      "es": "ser delgado/a",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "똑똑하다",
+      "es": "ser listo/a",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "도서관",
+      "es": "biblioteca",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "수영",
+      "es": "natación",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "피자",
+      "es": "pizza",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U4-02",
+      "note": "–거나 conecta con «o»; –고 conecta con «y»"
+    },
+    {
+      "ref": "U4-04",
+      "note": "–(으)ㄴ/는데 ① también conecta cláusulas con contraste"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál frase es correcta para «ayer comí y luego hice los deberes»?",
+      "options": [
+        "어제 밥을 먹고 숙제를 했어요.",
+        "어제 밥을 먹었고 숙제를 했어요.",
+        "어제 밥을 먹아서 숙제를 했어요.",
+        "어제 밥을 먹지만 숙제를 했어요."
+      ],
+      "answer": "어제 밥을 먹고 숙제를 했어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "–고 conecta dos acciones con el significado de…",
+      "options": [
+        "«y / y luego»",
+        "«o»",
+        "«pero»",
+        "«porque»"
+      ],
+      "answer": "«y / y luego»",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 여자 친구가 어때요? — 똑똑___ 예뻐요.",
+      "answer": "똑똑하고 예뻐요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Por la mañana quedaré con un amigo y por la tarde iré a la biblioteca.»",
+      "answer": "오전에는 친구를 만나고 오후에는 도서관에 갈 거예요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "En «피자도 먹고 영화도 봤어요», 도…고…도 indica…",
+      "options": [
+        "«también… y también…»",
+        "«solo… y solo…»",
+        "«ni… ni…»",
+        "«o… o…»"
+      ],
+      "answer": "«también… y también…»",
+      "id": "ex-5"
+    }
+  ]
+}

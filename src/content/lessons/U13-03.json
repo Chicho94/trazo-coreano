@@ -1,0 +1,156 @@
+{
+  "id": "g-073",
+  "type": "grammar",
+  "title": "V–(으)ㄹ래요 ② (intención)",
+  "titleKr": "너무 배가 불러요. 그만 먹을래요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-072"
+  ],
+  "source": "Grammar in Use · Beginner U13-03",
+  "bookPage": 228,
+  "audioTrack": 147,
+  "difficulty": "core",
+  "explanation": "–(으)ㄹ래요 ② expresa la voluntad o intención del hablante («voy a / pienso a»). Es coloquial, se usa entre personas cercanas y no añade cortesía. Solo se usa con verbos (✗저는 키가 클래요 → ✓저는 키가 컸으면 좋겠어요) y solo con sujeto en primera persona (✗호앙 씨는 다음 주에 고향에 갈래요 → 갈 거예요). En preguntas sirve para preguntar la intención del otro (ver U12-05). Raíz en vocal o ㄹ → –ㄹ래요; raíz en consonante → –을래요.",
+  "structure": [
+    {
+      "kr": "가다 + ㄹ래요",
+      "es": "ir",
+      "glue": "+",
+      "result": "갈래요"
+    },
+    {
+      "kr": "먹다 + 을래요",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹을래요"
+    },
+    {
+      "kr": "받다 + 을래요",
+      "es": "recibir",
+      "glue": "+",
+      "result": "받을래요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "너무 배가 불러요. 그만 먹을래요.",
+      "es": "Estoy muy lleno. No voy a comer más."
+    },
+    {
+      "kr": "커피 마실래요.",
+      "es": "Voy a tomar un café."
+    },
+    {
+      "kr": "이번 방학에는 여행을 할래요.",
+      "es": "Estas vacaciones voy a viajar."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "하미 씨, 이따가 액션 영화 볼래요, 공포 영화 볼래요?",
+        "es": "Hami, ¿quieres ver una película de acción o de terror luego?"
+      },
+      {
+        "speaker": "B",
+        "kr": "저는 공포 영화는 싫어요. 액션 영화 볼래요.",
+        "es": "No me gustan las de terror. Voy a ver una de acción."
+      },
+      {
+        "speaker": "A",
+        "kr": "뭐 드실래요?",
+        "es": "¿Qué va a tomar?"
+      },
+      {
+        "speaker": "B",
+        "kr": "저는 커피를 마실래요.",
+        "es": "Yo voy a tomar un café."
+      },
+      {
+        "speaker": "A",
+        "kr": "오늘 리라 씨의 생일 파티에 안 가요?",
+        "es": "¿No vas a la fiesta de cumpleaños de Lila hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 안 갈래요. 피곤해서 집에서 쉴래요.",
+        "es": "No, no voy. Estoy cansado, así que pienso descansar en casa."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "그만",
+      "es": "parar de, no más",
+      "pos": "adverb",
+      "fromExample": true
+    },
+    {
+      "kr": "방학",
+      "es": "vacaciones escolares",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "붓다",
+      "es": "estar lleno",
+      "pos": "adjective",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)ㄹ래요 ② (intención) es declarativa; –(으)ㄹ래요? ① (U12-05) es interrogativa y pregunta la preferencia del oyente. La forma –(으)ㄹ게요 implica compromiso con el oyente; –(으)ㄹ래요 ② solo expresa el plan propio."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-070",
+      "note": "–(으)ㄹ래요? ①: preferencia del oyente"
+    },
+    {
+      "ref": "g-072",
+      "note": "–(으)ㄹ게요: promesa dirigida al oyente"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Estoy muy lleno. No voy a comer más.»",
+      "options": [
+        "너무 배가 불러요. 그만 먹을래요.",
+        "너무 배가 불러요. 그만 먹을게요.",
+        "너무 배가 불러요. 그만 먹겠어요.",
+        "너무 배가 불러요. 그만 먹어요."
+      ],
+      "answer": "너무 배가 불러요. 그만 먹을래요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál expresa solo un plan propio, sin compromiso con el oyente?",
+      "options": [
+        "이번 방학에는 여행을 할래요.",
+        "이번 방학에는 여행을 할게요.",
+        "이번 방학에는 여행을 하겠습니다.",
+        "이번 방학에 여행하세요."
+      ],
+      "answer": "이번 방학에는 여행을 할래요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —점심 뭐 ___? —비빔밥 먹을래요.",
+      "answer": "먹을래요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "커피 마실래요.",
+      "es": "Voy a tomar un café.",
+      "id": "ex-4",
+      "prompt": "커피 마실래요.",
+      "answer": "Voy a tomar un café."
+    }
+  ]
+}

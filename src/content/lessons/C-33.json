@@ -1,0 +1,151 @@
+{
+  "id": "c-033",
+  "type": "conversation",
+  "title": "Hablar de tu ciudad natal",
+  "titleKr": "고향",
+  "level": "beginner",
+  "prerequisites": [
+    "c-032"
+  ],
+  "source": "King Sejong 2 · U12",
+  "bookPage": 128,
+  "explanation": "Para describir tu ciudad natal: «제 고향은 N입니다» (mi ciudad natal es N), «조용하고 깨끗해요» (tranquilo y limpio). Comparativos: «여기보다 공기가 맑아요» (el aire es más fresco que aquí). «그래서» da la razón; «그렇지만» contrasta (pero).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "투이 씨의 고향은 어떤 곳이에요?",
+        "es": "Tui, ¿qué tipo de lugar es tu ciudad natal?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "제 고향은 시골이라서 조용하고 깨끗해요.",
+        "es": "Mi ciudad natal es un lugar tranquilo y limpio en el campo."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "여기보다 공기가 맑아요?",
+        "es": "¿Es el aire más fresco que el de aquí?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "네, 여기보다 공기도 맑고 경치도 좋아요.",
+        "es": "Sí, el aire es más fresco que el de aquí y el paisaje también es mejor."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "마크 씨는 도시에서 살았지요?",
+        "es": "Tú vivías en una ciudad. ¿Cierto, Mark?"
+      },
+      {
+        "speaker": "마크",
+        "kr": "네. 큰 도시에서 살았어요.",
+        "es": "Sí, vivía en una gran ciudad."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "그럼 높은 건물도 많고 사람들도 많았어요?",
+        "es": "Debías haber estado rodeado de rascacielos y gente."
+      },
+      {
+        "speaker": "마크",
+        "kr": "네. 그래서 좀 복잡했어요. 그렇지만 교통이 편리해서 살기 좋았어요. 그리고 산이 많아서 경치도 아주 좋았어요.",
+        "es": "Sí, la vida en la ciudad era frenética, pero tenía buen transporte y era práctico vivir allí. La ciudad tenía una buena vista, porque tenía muchas montañas."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "고향",
+      "es": "ciudad/pueblo natal"
+    },
+    {
+      "kr": "시골",
+      "es": "campo / zona rural"
+    },
+    {
+      "kr": "도시",
+      "es": "ciudad"
+    },
+    {
+      "kr": "조용하다",
+      "es": "ser tranquilo/silencioso"
+    },
+    {
+      "kr": "깨끗하다",
+      "es": "ser limpio"
+    },
+    {
+      "kr": "복잡하다",
+      "es": "ser congestionado / caótico"
+    },
+    {
+      "kr": "여기보다",
+      "es": "que aquí (comparativo)"
+    },
+    {
+      "kr": "그렇지만",
+      "es": "pero / sin embargo"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "제 고향은 시골이라서 ___하고 깨끗해요. (Mi pueblo es tranquilo y limpio.)",
+      "answer": "조용"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U12: ¿por qué era frenética la ciudad de 마크?",
+      "answer": "높은 건물도 많고 사람들도 많았어요",
+      "options": [
+        "높은 건물도 많고 사람들도 많았어요",
+        "교통이 불편해서",
+        "산과 바다가 없어서",
+        "공기가 안 좋아서"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «그래서 좀 복잡했어요»?",
+      "answer": "Por eso era un poco caótico.",
+      "options": [
+        "Por eso era un poco caótico.",
+        "Por eso era muy tranquilo.",
+        "Por eso era muy grande.",
+        "Por eso era muy limpio."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di que tu ciudad natal es tranquila y limpia porque es del campo.",
+      "answer": "제 고향은 시골이라서 조용하고 깨끗해요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "«여기보다 공기가 맑아요» — ¿qué compara esta frase?",
+      "answer": "El aire de allí con el aire de aquí.",
+      "options": [
+        "El aire de allí con el aire de aquí.",
+        "El agua de allí con la de aquí.",
+        "La comida de allí con la de aquí.",
+        "La gente de allí con la de aquí."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-032",
+      "note": "모임 — quedar con amigos"
+    },
+    {
+      "ref": "c-030",
+      "note": "문화 3 — atracciones en Corea"
+    }
+  ]
+}

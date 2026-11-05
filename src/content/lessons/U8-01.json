@@ -1,0 +1,161 @@
+{
+  "id": "g-057",
+  "type": "grammar",
+  "title": "«Quiero / me gustaría»: V–고 싶다",
+  "titleKr": "–고 싶다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-056"
+  ],
+  "source": "Grammar in Use · Beginner U8-01",
+  "bookPage": 182,
+  "audioTrack": 115,
+  "explanation": "–고 싶다 expresa el deseo o la esperanza del hablante: equivale a «quiero / me gustaría». Se añade –고 싶다 a la raíz del verbo (사다 → 사고 싶다). Si el sujeto es de primera o segunda persona se usa –고 싶다; con tercera persona se usa –고 싶어하다 (에릭 씨는 자동차를 사고 싶어해요). Con adjetivos hay que pasarlos primero a verbo con –아/어지다 (✗날씬하고 싶어요 ✓날씬해지고 싶어요). Puede combinarse con las partículas 을/를 e 이/가: 가족이 보고 싶어요 / 가족을 보고 싶어요.",
+  "structure": [
+    {
+      "kr": "V–고 싶다",
+      "es": "«quiero V» (1ª/2ª persona)",
+      "glue": "–고 싶다",
+      "result": "사다 → 사고 싶어요 (quiero comprar)"
+    },
+    {
+      "kr": "V–고 싶어하다",
+      "es": "tercera persona",
+      "glue": "–고 싶어하다",
+      "result": "에릭 씨는 자동차를 사고 싶어해요"
+    },
+    {
+      "kr": "Adj–아/어지다 + –고 싶다",
+      "es": "deseo de cambio de estado",
+      "glue": "–아/어지고 싶다",
+      "result": "날씬해지고 싶어요 (quiero ponerme delgado)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "한국말을 잘하고 싶어요.",
+      "es": "Quiero hablar bien coreano."
+    },
+    {
+      "kr": "가족이 보고 싶어요.",
+      "es": "Echo de menos a mi familia. / Quiero ver a mi familia."
+    },
+    {
+      "kr": "딸기를 먹고 싶어요.",
+      "es": "Quiero comer fresas."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "뭐 마시고 싶어요?",
+        "es": "¿Qué quieres beber?"
+      },
+      {
+        "speaker": "B",
+        "kr": "졸려요. 커피를 마시고 싶어요.",
+        "es": "Tengo sueño. Quiero tomar un café."
+      },
+      {
+        "speaker": "A",
+        "kr": "크리스마스에 무슨 선물을 받고 싶어요?",
+        "es": "¿Qué regalo quieres recibir en Navidad?"
+      },
+      {
+        "speaker": "B",
+        "kr": "예쁜 장갑을 받고 싶어요.",
+        "es": "Quiero recibir unos guantes bonitos."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "선물",
+      "es": "regalo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "장갑",
+      "es": "guantes",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "졸리다",
+      "es": "tener sueño",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "자동차",
+      "es": "coche",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "날씬해지다",
+      "es": "ponerse delgado",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U8-02",
+      "note": "–았/었으면 좋겠다 expresa deseos hipotéticos («ojalá»)"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«에릭 quiere comprar un coche»…",
+      "options": [
+        "에릭 씨는 자동차를 사고 싶어해요.",
+        "에릭 씨는 자동차를 사고 싶어요.",
+        "에릭 씨는 자동차를 사고 싶다.",
+        "에릭 씨는 자동차를 사고 싶습니다."
+      ],
+      "answer": "에릭 씨는 자동차를 사고 싶어해요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta para «quiero ponerme delgado»?",
+      "options": [
+        "날씬해지고 싶어요.",
+        "날씬하고 싶어요.",
+        "날씬해고 싶어요.",
+        "날씬하고 싶어해요."
+      ],
+      "answer": "날씬해지고 싶어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 뭐 마시고 싶어요? — 졸려요. 커피를 마시___ .",
+      "answer": "커피를 마시고 싶어요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Quiero recibir unos guantes bonitos.»",
+      "answer": "예쁜 장갑을 받고 싶어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "–고 싶다 se usa cuando el sujeto es…",
+      "options": [
+        "primera o segunda persona",
+        "solo tercera persona",
+        "cualquier persona",
+        "nunca primera persona"
+      ],
+      "answer": "primera o segunda persona",
+      "id": "ex-5"
+    }
+  ]
+}

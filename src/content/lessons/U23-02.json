@@ -1,0 +1,178 @@
+{
+  "id": "g-104",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "advanced",
+  "title": "Citas indirectas A/V–다고 하다",
+  "titleKr": "Indirect Quotations",
+  "bookPage": 319,
+  "audioTrack": 209,
+  "source": "Grammar in Use · Beginner U23-02",
+  "prerequisites": [
+    "g-103"
+  ],
+  "explanation": "Una cita indirecta reproduce, sin comillas, lo que alguien escribió o dijo. La forma cambia según el tipo de frase citada, el tiempo y la categoría gramatical. Tras cambiar la forma del contenido citado se añade –고 y un verbo como 말하다, 물어보다, 전하다 o 듣다 (sustituibles por 하다 o 그러다).",
+  "structure": [
+    {
+      "kr": "민우 씨가 저에게 정말 아름답다고 했어요",
+      "glue": "A + –다고 하다",
+      "result": "Minu dijo que era muy bonita",
+      "es": "Minu dijo que era muy bonita"
+    },
+    {
+      "kr": "하영 씨가 저에게 사랑한다고 그랬어요",
+      "glue": "V + –ㄴ다고/는다고 그러다",
+      "result": "Hayeong dijo que me quiere",
+      "es": "Hayeong dijo que me quiere"
+    },
+    {
+      "kr": "민우 씨가 결혼하자고 했어요",
+      "glue": "–자고 하다 (propuesta)",
+      "result": "Minu dijo que nos casáramos",
+      "es": "Minu dijo que nos casáramos"
+    },
+    {
+      "kr": "의사 선생님이 담패를 피우지 말라고 하셨어요",
+      "glue": "–(으)라고 하다 (imperativo)",
+      "result": "El médico dijo que no fumara",
+      "es": "El médico dijo que no fumara"
+    },
+    {
+      "kr": "제이슨 씨가 오면 식당으로 오라고 전해 주세요",
+      "glue": "–라고 전하다",
+      "result": "Cuando venga Jason, dile que venga al comedor",
+      "es": "Cuando venga Jason, dile que venga al comedor"
+    },
+    {
+      "kr": "제니퍼 씨가 비행기 표가 너무 비싸다고 했어요",
+      "glue": "A + –다고 했어요",
+      "result": "Jennifer dijo que el billete de avión era muy caro",
+      "es": "Jennifer dijo que el billete de avión era muy caro"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "왕징 씨가 저한테 얘기하세요 라고 말했어요 → 왕징 씨가 자기한테 말하라고 했어요",
+      "es": "Wang Jing dijo «dímelo a mí» → dijo que se lo dijera a ella"
+    },
+    {
+      "kr": "먹어 본 친구들이 맛있다고 해요",
+      "es": "Los amigos que lo han probado dicen que está rico"
+    },
+    {
+      "kr": "민우 씨가 언제 고향에 가냐고 물어봤어요",
+      "es": "Minu preguntó cuándo iba a mi pueblo natal"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "제이슨 씨 여기 있어요?",
+        "es": "¿Está Jason aquí?"
+      },
+      {
+        "speaker": "B",
+        "kr": "없는데요.",
+        "es": "No, no está."
+      },
+      {
+        "speaker": "A",
+        "kr": "제이슨 씨가 오면 식당으로 오라고 전해 주세요.",
+        "es": "Cuando venga Jason, dile que venga al comedor."
+      },
+      {
+        "speaker": "A",
+        "kr": "삼계탕 먹어 봤어요?",
+        "es": "¿Has probado el samgyetang?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 그렇지만 먹어 본 친구들이 맛있다고 해요.",
+        "es": "No, pero los amigos que lo han probado dicen que está rico."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "삼계탕",
+      "es": "samgyetang (sopa de pollo)",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "전하다",
+      "es": "transmitir, hacer llegar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "피우다",
+      "es": "fumar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "담패",
+      "es": "cigarrillo",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "고향",
+      "es": "pueblo natal",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Tipos de frase citada: declarativa A/V–다고 (예쁘다고, 사랑한다고, 비싸다고); pregunta –냐고/느냐고 (가냐고 물어봤어요); propuesta –자고 (가지 말자고 했어요); imperativo –(으)라고 (피우지 말라고 하셨어요); petición –아/어 달라고 (pedir para uno mismo) y –아/어 주라고 (pedir para un tercero): 제준 씨는 물을 달라고 했어요 / 캐럴 씨는 웨슬리 씨에게 물을 주라고 했어요. Si aparece 나/내 o 저/제 dentro de la cita indirecta cambia a 자기: 저한테 얘기하세요 → 자기한테 말하라고 했어요. Negativas: propuesta –지 말자고, imperativo –지 말라고."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "'El médico dijo que no fumara' usa…",
+      "options": [
+        "–지 말라고 하다",
+        "–지 말자고 하다",
+        "–지 않다고 하다"
+      ],
+      "answer": "–지 말라고 하다",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "Carol pide agua para Wesley (tercero): 물을 ___ 했어요",
+      "options": [
+        "주라고",
+        "달라고",
+        "주세요라고"
+      ],
+      "answer": "주라고",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 먹어 본 친구들이 맛있___ 해요 (dicen que está rico)",
+      "answer": "다고",
+      "hint": "A + –다고 하다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe la cita indirecta: 제이슨 씨가 오면 식당으로 오___ 전해 주세요",
+      "answer": "라고",
+      "hint": "imperativo + –라고",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "민우 씨가 언제 고향에 가냐고 물어봤어요",
+      "es": "Minu preguntó cuándo iba a mi pueblo natal",
+      "id": "ex-5",
+      "prompt": "민우 씨가 언제 고향에 가냐고 물어봤어요",
+      "answer": "Minu preguntó cuándo iba a mi pueblo natal"
+    }
+  ]
+}

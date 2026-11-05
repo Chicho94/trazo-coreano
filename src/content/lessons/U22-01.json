@@ -1,0 +1,193 @@
+{
+  "id": "g-101",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Preguntas suaves A–(으)ㄴ가요?, V–나요?",
+  "titleKr": "A–(으)ㄴ가요?, V–나요?",
+  "bookPage": 310,
+  "audioTrack": 203,
+  "source": "Grammar in Use · Beginner U22-01",
+  "prerequisites": [
+    "g-100"
+  ],
+  "explanation": "–(으)ㄴ가요? y –나요? se usan para preguntar a alguien de forma cortés y suave. Con adjetivos: raíz en vocal → –ㄴ가요?, raíz en consonante → –은가요?. Con verbos se añade –나요? a la raíz. Pasado: –았/었나요?; futuro: –(으)ㄹ 건가요?.",
+  "structure": [
+    {
+      "kr": "한국 친구가 많은가요?",
+      "glue": "많다 + –은가요?",
+      "result": "¿Tienes muchos amigos coreanos?",
+      "es": "¿Tienes muchos amigos coreanos?"
+    },
+    {
+      "kr": "나를 사랑하나요?",
+      "glue": "사랑하다 + –나요?",
+      "result": "¿Me quieres?",
+      "es": "¿Me quieres?"
+    },
+    {
+      "kr": "주말에 재미있게 보내셨나요?",
+      "glue": "pasado + –나요?",
+      "result": "¿Pasaste un buen fin de semana?",
+      "es": "¿Pasaste un buen fin de semana?"
+    },
+    {
+      "kr": "아픈가요? / 많은가요? / 학생인가요?",
+      "glue": "adjetivo/이다",
+      "result": "¿está enfermo? / ¿es mucho? / ¿es estudiante?",
+      "es": "¿está enfermo? / ¿es mucho? / ¿es estudiante?"
+    },
+    {
+      "kr": "가나요? / 있나요?",
+      "glue": "verbo presente",
+      "result": "¿va? / ¿hay?",
+      "es": "¿va? / ¿hay?"
+    },
+    {
+      "kr": "갈 건가요? / 먹을 건가요?",
+      "glue": "futuro –(으)ㄹ 건가요?",
+      "result": "¿irá? / ¿comerá?",
+      "es": "¿irá? / ¿comerá?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "오늘 시간이 있나요?",
+      "es": "¿Tienes tiempo hoy?"
+    },
+    {
+      "kr": "요즘 바쁜가요?",
+      "es": "¿Estás ocupado estos días?"
+    },
+    {
+      "kr": "몇 시에 집에서 출발할 건가요?",
+      "es": "¿A qué hora saldrás de casa?"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "오늘 시간이 있나요?",
+        "es": "¿Tienes tiempo hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 있는데 왜 그러세요?",
+        "es": "Sí, tengo, ¿por qué lo preguntas?"
+      },
+      {
+        "speaker": "A",
+        "kr": "요즘 바쁜가요?",
+        "es": "¿Estás ocupado estos días?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요. 그렇게 많이 바쁘지 않아요.",
+        "es": "No, no estoy tan ocupado."
+      },
+      {
+        "speaker": "A",
+        "kr": "댄 씨 어머님이 언제 서울에 오시나요?",
+        "es": "Dane, ¿cuándo viene tu madre a Seúl?"
+      },
+      {
+        "speaker": "B",
+        "kr": "다음 주에 오실 거예요.",
+        "es": "Vendrá la semana que viene."
+      },
+      {
+        "speaker": "A",
+        "kr": "몇 시에 집에서 출발할 건가요?",
+        "es": "¿A qué hora saldrás de casa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "조금 이따가 할 거예요.",
+        "es": "Saldré dentro de un rato."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "바쁘다",
+      "es": "estar ocupado",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "어머님",
+      "es": "madre (de otro, honorífico)",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "출발하다",
+      "es": "salir, partir",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "조금 이따가",
+      "es": "dentro de un rato",
+      "pos": "adv",
+      "fromExample": true
+    },
+    {
+      "kr": "사랑하다",
+      "es": "amar, querer",
+      "pos": "verbo",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Formas: 빠르다→빠른가요?, 친절하다→친절한가요?, 오다→오나요?, 찾다→찾나요?, 의사이다→의사인가요?, 작다→작은가요?, 아프다→아팠나요?, 받다→받았나요?, 무섭다→무서운가요?, 만들다→만드나요?, 멀다→먼가요?, 살다→사나요?."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? '¿Tienes tiempo hoy?' (있다)",
+      "options": [
+        "시간이 있나요?",
+        "시간이 있는가요?",
+        "시간이 있을 건가요?"
+      ],
+      "answer": "시간이 있나요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? '¿Estás ocupado?' (바쁘다)",
+      "options": [
+        "바쁜가요?",
+        "바나요?",
+        "바쁘나요?"
+      ],
+      "answer": "바쁜가요?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 한국 친구가 많___? (¿tienes muchos amigos coreanos?)",
+      "answer": "은가요",
+      "hint": "consonante → –은가요?",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: '¿Me quieres?' (나를 사랑하___?)",
+      "answer": "나요",
+      "hint": "verbo → –나요?",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "댄 씨 어머님이 언제 서울에 오시나요?",
+      "es": "Dane, ¿cuándo viene tu madre a Seúl?",
+      "id": "ex-5",
+      "prompt": "댄 씨 어머님이 언제 서울에 오시나요?",
+      "answer": "Dane, ¿cuándo viene tu madre a Seúl?"
+    }
+  ]
+}

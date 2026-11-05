@@ -1,0 +1,173 @@
+{
+  "id": "g-097",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Coste en tiempo/dinero V–는 데 걸리다/들다",
+  "titleKr": "V–는 데 걸리다/들다",
+  "bookPage": 299,
+  "audioTrack": 195,
+  "source": "Grammar in Use · Beginner U20-02",
+  "prerequisites": [
+    "g-096"
+  ],
+  "explanation": "–는 데 걸리다/들다 se añade a la raíz de los verbos para expresar cuánto dinero, tiempo o esfuerzo implica hacer una tarea. Equivale a 'tardar/costar … en (hacer)'. –는 데 걸리다 se usa con cantidades de tiempo, y –는 데 들다 con cantidades de dinero.",
+  "structure": [
+    {
+      "kr": "운전을 배우는 데 두 달 걸렸어요",
+      "glue": "배우다 + –는 데 걸리다",
+      "result": "Tardé dos meses en aprender a conducir",
+      "es": "Tardé dos meses en aprender a conducir"
+    },
+    {
+      "kr": "숙제하는 데 한 시간 걸려요",
+      "glue": "하다 + –는 데 걸리다",
+      "result": "Tardo una hora en hacer los deberes",
+      "es": "Tardo una hora en hacer los deberes"
+    },
+    {
+      "kr": "차를 고치는 데 30만 원 들었어요",
+      "glue": "고치다 + –는 데 들다",
+      "result": "Me costó 300.000 wones arreglar el coche",
+      "es": "Me costó 300.000 wones arreglar el coche"
+    },
+    {
+      "kr": "여행하는 데",
+      "glue": "여행하다 + –는 데",
+      "result": "en viajar",
+      "es": "en viajar"
+    },
+    {
+      "kr": "읽는 데",
+      "glue": "읽다 + –는 데",
+      "result": "en leer",
+      "es": "en leer"
+    },
+    {
+      "kr": "만드는 데",
+      "glue": "만들다 → 만드는 데 (irregular ㄹ)",
+      "result": "en hacer",
+      "es": "en hacer"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "여기에서 명동까지 가는 데 얼마나 걸려요?",
+      "es": "¿Cuánto se tarda desde aquí hasta Myeongdong?"
+    },
+    {
+      "kr": "버스로 가면 40분, 지하철로 가면 20분 걸려요",
+      "es": "En autobús se tardan 40 minutos y en metro 20"
+    },
+    {
+      "kr": "갈비 만들기 10시간이나 걸렸어요",
+      "es": "Hacer galbi me llevó nada menos que 10 horas"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "여기에서 명동까지 가는 데 얼마나 걸려요?",
+        "es": "¿Cuánto se tarda desde aquí hasta Myeongdong?"
+      },
+      {
+        "speaker": "B",
+        "kr": "버스로 가면 40분, 지하철로 가면 20분 걸려요.",
+        "es": "En autobús 40 minutos y en metro 20."
+      },
+      {
+        "speaker": "A",
+        "kr": "지난주에 이사했어요? 이사하는 데 얼마 들었어요?",
+        "es": "¿Te mudaste la semana pasada? ¿Cuánto costó la mudanza?"
+      },
+      {
+        "speaker": "B",
+        "kr": "150만 원쯤 들었어요.",
+        "es": "Costó unos 1.500.000 wones."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "운전",
+      "es": "conducción",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "숙제",
+      "es": "deberes",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "고치다",
+      "es": "arreglar, reparar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "이사하다",
+      "es": "mudarse",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "원쯤",
+      "es": "aproximadamente wones",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "걸리다 = tiempo, 들다 = dinero: 차를 고쳐요. 30만 원 들어요 → 차를 고치는 데 30만 원 들어요. Irregular: 만들다 → 만드는 데. También se usa –기에 걸리다/들다 (갈비 만들기에 10시간이나 걸렸어요)."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál se usa para dinero?",
+      "options": [
+        "–는 데 들다",
+        "–는 데 걸리다",
+        "–는 데 좋다"
+      ],
+      "answer": "–는 데 들다",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'Tardé dos meses en aprender a conducir'",
+      "options": [
+        "운전을 배우는 데 두 달 걸렸어요",
+        "운전을 배운 데 두 달 걸렸어요",
+        "운전을 배우기 두 달 걸렸어요"
+      ],
+      "answer": "운전을 배우는 데 두 달 걸렸어요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 이사하는 ___ 얼마 들었어요? (¿cuánto costó la mudanza?)",
+      "answer": "데",
+      "hint": "–는 데 들다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Me costó 300.000 wones arreglar el coche' (차를 고치는 데 30만 원 ___어요)",
+      "answer": "들었",
+      "hint": "들다 → 들었어요",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "지하철로 가면 20분 걸려요",
+      "es": "En metro se tardan 20 minutos",
+      "id": "ex-5",
+      "prompt": "지하철로 가면 20분 걸려요",
+      "answer": "En metro se tardan 20 minutos"
+    }
+  ]
+}

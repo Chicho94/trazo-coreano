@@ -1,0 +1,136 @@
+{
+  "id": "c-020",
+  "type": "conversation",
+  "title": "Hablar de aficiones y deportes",
+  "titleKr": "취미 활동",
+  "level": "beginner",
+  "prerequisites": [
+    "c-019"
+  ],
+  "source": "King Sejong 2 · U2",
+  "bookPage": 22,
+  "explanation": "Para hablar de aficiones se usa «N을/를 좋아해요» (me gusta) y «N을/를 해요» (practico). «그저 그래요» significa «no está mal / más o menos». Para proponer un plan conjunto se usa «-을까요?».",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "kr": "투이 씨는 이번 주말에 뭐 할 거예요?",
+        "es": "Tui, ¿qué vas a hacer este fin de semana?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "저는 공원에서 자전거를 탈 거예요.",
+        "es": "Voy a montar en bicicleta por el parque."
+      },
+      {
+        "speaker": "민수",
+        "kr": "투이 씨는 자전거를 자주 타요?",
+        "es": "¿Montas en bicicleta frecuentemente?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "네. 저는 주말에 언제나 자전거를 타요. 그런데 지난 주말에는 비가 많이 와서 자전거를 못 탔어요. 민수 씨, 우리 주말에 같이 자전거를 탈까요?",
+        "es": "Sí. Monto en bicicleta todos los fines de semana. Pero el fin de semana pasado no pude porque llovió mucho. Minsoo, ¿vamos en bicicleta juntos este fin de semana?"
+      },
+      {
+        "speaker": "민수",
+        "kr": "미안해요. 저는 자전거를 못 타요.",
+        "es": "Lo siento. No sé montar en bicicleta."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "취미",
+      "es": "afición / hobby"
+    },
+    {
+      "kr": "활동",
+      "es": "actividad"
+    },
+    {
+      "kr": "낚시",
+      "es": "pesca"
+    },
+    {
+      "kr": "등산",
+      "es": "senderismo / montaña"
+    },
+    {
+      "kr": "배드민턴",
+      "es": "bádminton"
+    },
+    {
+      "kr": "자전거",
+      "es": "bicicleta"
+    },
+    {
+      "kr": "주말",
+      "es": "fin de semana"
+    },
+    {
+      "kr": "그저 그래요",
+      "es": "no está mal / más o menos"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—저는 공원에서 자전거를 ___ 거예요. (Voy a montar en bici por el parque.)",
+      "answer": "탈"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U2: ¿por qué 투이 no montó en bicicleta el fin de semana pasado?",
+      "answer": "비가 많이 와서",
+      "options": [
+        "비가 많이 와서",
+        "아팠어요",
+        "자전거가 없어서",
+        "일이 많아서"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «그저 그래요»?",
+      "answer": "más o menos / no está mal",
+      "options": [
+        "más o menos / no está mal",
+        "me encanta",
+        "no me gusta nada",
+        "no lo sé"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Propón montar en bicicleta juntos este fin de semana.",
+      "answer": "우리 주말에 같이 자전거를 탈까요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma correcta: «me gusta el senderismo»?",
+      "answer": "등산을 좋아해요.",
+      "options": [
+        "등산을 좋아해요.",
+        "등산이 좋아해요.",
+        "등산을 좋아해.",
+        "등산은 좋아해요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-019",
+      "note": "안부 — saludos y cómo estás"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

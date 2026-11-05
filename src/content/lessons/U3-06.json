@@ -1,0 +1,55 @@
+{
+  "id": "g-020",
+  "type": "grammar",
+  "title": "Dirección y lugar: 에 ①",
+  "level": "beginner",
+  "prerequisites": ["g-019"],
+  "source": "Grammar in Use · Beginner U3-06",
+  "titleKr": "N에 ①",
+  "explanation": "에 tiene dos usos básicos aquí: ① DIRECCIÓN con verbos de movimiento (가다, 오다, 다니다, 돌아가다, 도착하다, 올라가다, 날아가다 «a/hacia»): 친구가 한국에 와요 «mi amigo viene a Corea». ② UBICACIÓN con 있다/없다 «en»: 소파 위에 강아지가 있어요 «el perro está en el sofá». No es objeto: la partícula la lleva el lugar, no el verbo.",
+  "examples": [
+    { "kr": "친구가 한국에 와요.", "es": "Mi amigo viene a Corea." },
+    { "kr": "동생이 대학교에 다녀요.", "es": "Mi hermano pequeño va a la universidad." },
+    { "kr": "소파 위에 강아지가 있어요.", "es": "Hay un perrito en el sofá." }
+  ],
+  "structure": [
+    { "kr": "한국에 와요", "es": "dirección (a/hacia)", "glue": "lugar + 에 + 가다/오다/다니다", "result": "친구가 한국에 와요" },
+    { "kr": "집에 있어요", "es": "ubicación (en)", "glue": "lugar + 에 + 있다/없다", "result": "지금 집에 어머니와 동생이 있어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "어디에 가요?", "es": "¿Adónde vas?" },
+      { "speaker": "B", "kr": "백화점에 가요.", "es": "Voy a los grandes almacenes." },
+      { "speaker": "A", "kr": "요코 씨가 생일 파티에 와요?", "es": "¿Viene Yoko a la fiesta de cumpleaños?" },
+      { "speaker": "B", "kr": "아니요, 안 와요.", "es": "No, no viene." },
+      { "speaker": "A", "kr": "오늘 오후에 뭐 해요?", "es": "¿Qué harás esta tarde?" },
+      { "speaker": "B", "kr": "서점에 가요.", "es": "Iré a la librería." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "백화점", "es": "grandes almacenes", "pos": "sustantivo", "fromExample": true },
+    { "kr": "서점", "es": "librería", "pos": "sustantivo", "fromExample": true },
+    { "kr": "돌아가다", "es": "regresar", "pos": "verbo", "fromExample": true },
+    { "kr": "도착하다", "es": "llegar", "pos": "verbo", "fromExample": false },
+    { "kr": "소파", "es": "sofá", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-08", "note": "에서 marca el lugar donde ocurre la ACCIÓN (estudiar, comer), no la dirección." },
+    { "ref": "U3-07", "note": "에 ② marca el TIEMPO: 아침 8시에 일어나요." },
+    { "ref": "GR-02", "note": "있다/없다 con 에 para ubicación." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 81,
+  "audioTrack": 42,
+  "items": [
+    { "id": "g020-ex1", "kind": "multiple-choice", "prompt": "«학교에 가요» significa…", "answer": "Voy a la escuela.", "options": ["Voy a la escuela.", "Estoy en la escuela.", "Estudio en la escuela.", "Salgo de la escuela."] },
+    { "id": "g020-ex2", "kind": "hangul-writing", "prompt": "Escribe «¿Adónde vas?».", "answer": "어디에 가요?" },
+    { "id": "g020-ex3", "kind": "multiple-choice", "prompt": "«집에 있어요» indica…", "answer": "estoy en casa (ubicación)", "options": ["estoy en casa (ubicación)", "voy a casa (dirección)", "salgo de casa", "vivo en casa"] },
+    { "id": "g020-ex4", "kind": "dialogue-completion", "prompt": "B responde a «어디에 가요?»: va a la librería (서점).", "answer": "서점에 가요." },
+    { "id": "g020-ex5", "kind": "multiple-choice", "prompt": "¿Qué verbo NO lleva 에 de dirección?", "answer": "먹다", "options": ["먹다", "가다", "오다", "돌아가다"] }
+  ],
+  "usageNotes": [
+    "에 de dirección solo con verbos de movimiento o existencia.",
+    "Con verbos de acción (공부하다, 먹다) en un lugar, usa 에서 (véase U3-08)."
+  ]
+}

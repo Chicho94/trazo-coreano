@@ -1,0 +1,166 @@
+{
+  "id": "g-047",
+  "type": "grammar",
+  "title": "«Durante»: N 동안, V–는 동안",
+  "titleKr": "동안",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-046"
+  ],
+  "source": "Grammar in Use · Beginner U5-09",
+  "bookPage": 154,
+  "audioTrack": 95,
+  "explanation": "동안 expresa la duración desde que empieza una acción hasta que termina: equivale a «durante / mientras». Tras un sustantivo o periodo de tiempo: N 동안 (4시간 동안, 방학 동안); tras la raíz de un verbo: –는 동안 (가는 동안, 먹는 동안). Con V–는 동안 los sujetos de ambas cláusulas pueden ser iguales o distintos (친구들이 점심을 먹는 동안 나는 숙제를 했어요).",
+  "structure": [
+    {
+      "kr": "N + 동안",
+      "es": "«durante N»",
+      "glue": "동안",
+      "result": "방학 동안 (durante las vacaciones)"
+    },
+    {
+      "kr": "V–는 동안",
+      "es": "«mientras V»",
+      "glue": "–는 동안",
+      "result": "먹는 동안 (mientras come)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "어제 4시간 동안 공부했어요.",
+      "es": "Ayer estudié durante cuatro horas."
+    },
+    {
+      "kr": "곰은 겨울 동안에 겨울잠을 자요.",
+      "es": "Los osos hibernan durante el invierno."
+    },
+    {
+      "kr": "친구들이 점심을 먹는 동안 나는 숙제를 했어요.",
+      "es": "Mientras mis amigos comían, yo hice los deberes."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "얼마 동안 한국에 있을 거예요?",
+        "es": "¿Cuánto tiempo estarás en Corea?"
+      },
+      {
+        "speaker": "B",
+        "kr": "3년 동안 있을 거예요.",
+        "es": "Estaré aquí tres años."
+      },
+      {
+        "speaker": "A",
+        "kr": "방학 동안에 뭐 할 거예요?",
+        "es": "¿Qué harás durante las vacaciones?"
+      },
+      {
+        "speaker": "B",
+        "kr": "친척 집을 방문할 거예요.",
+        "es": "Pienso visitar la casa de mis parientes."
+      },
+      {
+        "speaker": "A",
+        "kr": "비행기가 2시간 후에 출발해요.",
+        "es": "El avión sale dentro de dos horas."
+      },
+      {
+        "speaker": "B",
+        "kr": "그러면 비행기를 기다리는 동안 면세점에서 쇼핑을 합시다.",
+        "es": "Entonces, mientras esperamos el vuelo, hagamos compras en la tienda libre de impuestos."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "동안",
+      "es": "durante / mientras",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "겨울잠",
+      "es": "hibernación / sueño invernal",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "친척",
+      "es": "parientes",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "출발(하다)",
+      "es": "salir (un transporte)",
+      "pos": "sustantivo/verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "면세점",
+      "es": "tienda libre de impuestos",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U5-06",
+      "note": "–(으)면서 requiere mismo sujeto; –는 동안 admite sujetos distintos"
+    }
+  ],
+  "differenceNote": "–(으)면서 se usa cuando una misma persona realiza dos acciones a la vez (하영 씨는 음악을 들으면서 책을 읽었습니다). –는 동안(에) también puede usarse cuando los sujetos son distintos (하영 씨가 음악을 듣는 동안 재준 씨는 책을 읽었습니다).",
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Mientras mis amigos comían» se dice…",
+      "options": [
+        "친구들이 점심을 먹는 동안",
+        "친구들이 점심을 먹으면서",
+        "친구들이 점심을 먹고 나서",
+        "친구들이 점심을 먹은 후에"
+      ],
+      "answer": "친구들이 점심을 먹는 동안",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué diferencia hay entre –(으)면서 y –는 동안?",
+      "options": [
+        "–(으)면서 = mismo sujeto realizando ambas acciones; –는 동안 = sujetos pueden ser distintos",
+        "Son idénticas",
+        "–는 동안 solo se usa con sustantivos",
+        "–(으)면서 solo se usa en pasado"
+      ],
+      "answer": "–(으)면서 = mismo sujeto realizando ambas acciones; –는 동안 = sujetos pueden ser distintos",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 얼마 동안 한국에 있을 거예요? — 3년 ___ 있을 거예요.",
+      "answer": "3년 동안 있을 거예요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «Ayer estudié durante cuatro horas.»",
+      "answer": "어제 4시간 동안 공부했어요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Hagamos compras mientras esperamos el vuelo»…",
+      "options": [
+        "비행기를 기다리는 동안 면세점에서 쇼핑을 합시다.",
+        "비행기를 기다리면서 면세점에서 쇼핑을 합시다.",
+        "비행기를 기다리고 나서 면세점에서 쇼핑을 합시다.",
+        "비행기를 기다리기 전에 면세점에서 쇼핑을 합시다."
+      ],
+      "answer": "비행기를 기다리는 동안 면세점에서 쇼핑을 합시다.",
+      "id": "ex-5"
+    }
+  ]
+}

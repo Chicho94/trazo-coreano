@@ -1,0 +1,135 @@
+{
+  "id": "c-022",
+  "type": "conversation",
+  "title": "Cultura: la comida coreana",
+  "titleKr": "한국 음식",
+  "level": "beginner",
+  "prerequisites": [
+    "c-021"
+  ],
+  "source": "King Sejong 2 · 문화 1",
+  "bookPage": 42,
+  "explanation": "Los coreanos cocinan y comparten distintos platos cuando la familia se reúne o hay algo que celebrar. En las fiestas como el año nuevo lunar (설날) y Chuseok (추석) se come comida de temporada: 떡국 en 설날, 송편 en Chuseok y 미역국 en los cumpleaños. El arroz se acompaña de sopa, guiso y 반찬, y se come con cuchara y palillos.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Libro",
+        "kr": "한국인들은 가족들이 다 함께 모이거나 즐거운 일이 있을 때 여러 가지 음식을 만들어 식사를 합니다.",
+        "es": "Los coreanos cocinan y comparten distintos tipos de comida cuando todos los miembros de la familia se reúnen o cuando celebran un evento."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "설날과 추석 같은 명절에는 그 명절에 맞는 음식을 즐겨 먹습니다.",
+        "es": "Los coreanos disfrutan de comida de temporada durante cada fiesta como el año nuevo lunar y Chuseok."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "설날 음식인 떡국, 생일날 먹는 미역국, 추석에 먹는 송편",
+        "es": "La sopa de tortitas de arroz en el año nuevo lunar, la sopa de alga marina en los cumpleaños y el songpyeon en Chuseok."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "한국인들은 밥을 국이나 찌개, 반찬과 함께 먹습니다. 숟가락과 젓가락으로 먹습니다.",
+        "es": "Los coreanos suelen comer arroz cocido con sopas, guisos y guarniciones. Usan una cuchara y un par de palillos."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "명절",
+      "es": "fiesta tradicional"
+    },
+    {
+      "kr": "설날",
+      "es": "año nuevo lunar"
+    },
+    {
+      "kr": "추석",
+      "es": "Chuseok (fiesta del otoño)"
+    },
+    {
+      "kr": "떡국",
+      "es": "sopa de tortitas de arroz"
+    },
+    {
+      "kr": "미역국",
+      "es": "sopa de alga marina"
+    },
+    {
+      "kr": "송편",
+      "es": "songpyeon (pastelitos de arroz)"
+    },
+    {
+      "kr": "반찬",
+      "es": "acompañamientos / guarniciones"
+    },
+    {
+      "kr": "숟가락",
+      "es": "cuchara"
+    },
+    {
+      "kr": "젓가락",
+      "es": "palillos"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "multiple-choice",
+      "prompt": "Según la 문화 1, ¿qué comen los coreanos en el año nuevo lunar?",
+      "answer": "떡국",
+      "options": [
+        "떡국",
+        "미역국",
+        "송편",
+        "김밥"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué comida se sirve tradicionalmente en los cumpleaños en Corea?",
+      "answer": "미역국",
+      "options": [
+        "미역국",
+        "떡국",
+        "불고기",
+        "라면"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "phrase-card",
+      "prompt": "Di: «Los coreanos comen arroz con sopa, guiso y acompañamientos».",
+      "answer": "한국인들은 밥을 국이나 찌개, 반찬과 함께 먹습니다."
+    },
+    {
+      "id": "ex-4",
+      "kind": "dialogue-completion",
+      "prompt": "설날과 추석 같은 ___에는 그 명절에 맞는 음식을 즐겨 먹습니다.",
+      "answer": "명절"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Con qué utensilios comen los coreanos según el texto?",
+      "answer": "숟가락과 젓가락",
+      "options": [
+        "숟가락과 젓가락",
+        "sólo 젓가락",
+        "tenedor y cuchillo",
+        "sólo 숟가락"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-021",
+      "note": "음식 — pedir comida"
+    },
+    {
+      "ref": "c-015",
+      "note": "King Sejong 1 문화 1 — saludos en Corea"
+    }
+  ]
+}

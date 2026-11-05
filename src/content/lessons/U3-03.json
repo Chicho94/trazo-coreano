@@ -1,0 +1,55 @@
+{
+  "id": "g-017",
+  "type": "grammar",
+  "title": "Objeto: 을/를",
+  "level": "beginner",
+  "prerequisites": ["g-016"],
+  "source": "Grammar in Use · Beginner U3-03",
+  "titleKr": "N을/를",
+  "explanation": "Marcador del OBJETO DIRECTO: señala el sustantivo sobre el que recae la acción. Tras vocal va 를, tras consonante 을: 커피를 마셔요. Verbos típicos que lo exigen: 먹다, 마시다, 좋아하다, 읽다, 보다, 만나다, 사다, 가르치다, 배우다, 쓰다. En conversación coloquial puede omitirse. Ojo: 공부를 하다 y similares se acortan a 공부하다; 무엇을 해요? → 뭘 해요? → 뭐 해요?",
+  "examples": [
+    { "kr": "부디 씨가 영화를 봐요.", "es": "Budi ve una película." },
+    { "kr": "아버지가 신문을 읽어요.", "es": "Papá lee el periódico." },
+    { "kr": "무엇을 해요? → 뭘 해요? → 뭐 해요?", "es": "¿Qué haces?" }
+  ],
+  "structure": [
+    { "kr": "커피를 마셔요", "es": "objeto termina en vocal", "glue": "커피 + 를", "result": "커피를 마셔요" },
+    { "kr": "물을 마셔요", "es": "objeto termina en consonante", "glue": "물 + 을", "result": "물을 마셔요" },
+    { "kr": "뭐 해요?", "es": "pregunta coloquial", "glue": "무엇을 → 뭘 → 뭐", "result": "지금 뭐 해요?" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "무슨 운등을 좋아해요?", "es": "¿Qué deporte te gusta?" },
+      { "speaker": "B", "kr": "축구를 좋아해요.", "es": "Me gusta el fútbol." },
+      { "speaker": "A", "kr": "무엇을 배워요?", "es": "¿Qué estudias?" },
+      { "speaker": "B", "kr": "한국어를 배워요.", "es": "Estudio coreano." },
+      { "speaker": "A", "kr": "오늘 누구를 만나요?", "es": "¿A quién vas a ver hoy?" },
+      { "speaker": "B", "kr": "여자 친구를 만나요.", "es": "Voy a ver a mi novia." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "신문", "es": "periódico", "pos": "sustantivo", "fromExample": true },
+    { "kr": "음악", "es": "música", "pos": "sustantivo", "fromExample": true },
+    { "kr": "가르치다", "es": "enseñar", "pos": "verbo", "fromExample": true },
+    { "kr": "배우다", "es": "aprender", "pos": "verbo", "fromExample": true },
+    { "kr": "여자 친구", "es": "novia", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-01", "note": "Sujeto 이/가 frente a objeto 을/를." },
+    { "ref": "U3-11", "note": "Con 도, el objeto 을/를 se omite: 사과도 좋아해요." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 74,
+  "audioTrack": 36,
+  "items": [
+    { "id": "g017-ex1", "kind": "multiple-choice", "prompt": "¿Qué partícula va tras un objeto que termina en consonante?", "answer": "을", "options": ["을", "를", "가", "는"] },
+    { "id": "g017-ex2", "kind": "hangul-writing", "prompt": "Escribe «estudio coreano».", "answer": "한국어를 배워요." },
+    { "id": "g017-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "커피를 마셔요.", "options": ["커피를 마셔요.", "커피을 마셔요.", "커피가 마셔요.", "커피는 마셔요."] },
+    { "id": "g017-ex4", "kind": "dialogue-completion", "prompt": "B responde a «무엇을 배워요?»: estudia coreano.", "answer": "한국어를 배워요." },
+    { "id": "g017-ex5", "kind": "multiple-choice", "prompt": "La forma más coloquial de «¿qué haces?» es…", "answer": "뭐 해요?", "options": ["뭐 해요?", "무엇을 하십니까?", "무엇을 해요?", "뭘 하십니까?"] }
+  ],
+  "usageNotes": [
+    "En frases tipo 공부를 하다 la forma larga es correcta pero rara; lo normal es 공부해요.",
+    "좋아하다 y 싫어하다 llevan objeto: 음악을 좋아해요."
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "g-014",
+  "type": "grammar",
+  "title": "Imposibilidad: 못 V–아/어요",
+  "level": "beginner",
+  "prerequisites": ["g-013"],
+  "source": "Grammar in Use · Beginner U2-03",
+  "titleKr": "못 V–아/어요 (V–지 못해요)",
+  "explanation": "못 expresa FALTA DE HABILIDAD o IMPOSIBILIDAD por una circunstancia externa («no poder»): 저는 수영을 못 해요 = 수영하지 못해요 «no sé nadar / no puedo nadar». Con 'sustantivo + 하다' va delante de 해요: 요리 못 해요 (✓), 못 요리해요 (✗). Combina solo con VERBOS, no con adjetivos: 치마가 못 예뻐요 ✗. Contraste con 안: 안 가요 «no voy (no quiero/no es el caso)» vs 못 가요 «no puedo ir». En imperativos tampoco se usa; para «no puedas…» se usa -지 마세요.",
+  "examples": [
+    { "kr": "저는 수영을 못 해요. (= 수영하지 못해요.)", "es": "No sé nadar." },
+    { "kr": "오늘은 술을 못 마셔요.", "es": "Hoy no puedo beber (alcohol)." },
+    { "kr": "저는 노래를 못 불러요.", "es": "No sé cantar." }
+  ],
+  "structure": [
+    { "kr": "못 가요 / 가지 못해요", "es": "no poder ir", "glue": "못 + V–아/어요 / V + 지 못해요", "result": "가다 → 못 가요" },
+    { "kr": "요리 못 해요", "es": "sustantivo + 하다", "glue": "요리 + 못 + 해요", "result": "요리하다 → 요리 못 해요" },
+    { "kr": "못 들어요", "es": "irregular ㄷ→ㄹ", "glue": "듣 → 들 + 못…", "result": "듣다 → 못 들어요" },
+    { "kr": "못 써요", "es": "irregular 쓰→써", "glue": "못 + 써요", "result": "쓰다 → 못 써요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "운전해요?", "es": "¿Conduces?" },
+      { "speaker": "B", "kr": "아니요, 운전 못 해요. 운전을 안 배웠어요.", "es": "No, no sé conducir. Nunca aprendí." },
+      { "speaker": "A", "kr": "왜 밥을 안 먹어요?", "es": "¿Por qué no comes?" },
+      { "speaker": "B", "kr": "이가 아파요. 그래서 먹지 못해요.", "es": "Me duele la muela, así que no puedo comer." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "수영", "es": "natación", "pos": "sustantivo", "fromExample": true },
+    { "kr": "술", "es": "alcohol / bebida", "pos": "sustantivo", "fromExample": true },
+    { "kr": "운전", "es": "conducción", "pos": "sustantivo", "fromExample": true },
+    { "kr": "이", "es": "diente / muela", "pos": "sustantivo", "fromExample": true },
+    { "kr": "아프다", "es": "doler / estar enfermo", "pos": "adjetivo", "fromExample": true },
+    { "kr": "배우다", "es": "aprender", "pos": "verbo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U2-02", "note": "안 niega el hecho; 못 niega la capacidad o posibilidad." },
+    { "ref": "U6-01", "note": "V–(으)ㄹ 수 있다/없다 («poder/no poder») es la otra cara de la posibilidad." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 65,
+  "audioTrack": 30,
+  "items": [
+    {
+      "id": "g014-ex1",
+      "kind": "multiple-choice",
+      "prompt": "«저는 운전 못 해요» significa…",
+      "answer": "No sé conducir (no tengo la habilidad).",
+      "options": [
+        "No sé conducir (no tengo la habilidad).",
+        "No conduzco (aunque podría).",
+        "No quiero conducir.",
+        "Voy a conducir."
+      ]
+    },
+    {
+      "id": "g014-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «no puedo comer porque me duele la muela» usando -지 못해요.",
+      "answer": "이가 아파요. 그래서 먹지 못해요."
+    },
+    {
+      "id": "g014-ex3",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es INCORRECTA?",
+      "answer": "치마가 못 예뻐요.",
+      "options": ["치마가 못 예뻐요.", "학교에 못 가요.", "요리 못 해요.", "노래를 못 불러요."]
+    },
+    {
+      "id": "g014-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "A pregunta «운전해요?». B dice que no sabe conducir porque nunca aprendió (운전을 안 배웠어요).",
+      "answer": "아니요, 운전 못 해요. 운전을 안 배웠어요."
+    },
+    {
+      "id": "g014-ex5",
+      "kind": "multiple-choice",
+      "prompt": "Elige la diferencia correcta entre 안 가요 y 못 가요.",
+      "answer": "안 가요 = no voy (decisión/hecho); 못 가요 = no puedo ir (imposibilidad).",
+      "options": [
+        "안 가요 = no voy (decisión/hecho); 못 가요 = no puedo ir (imposibilidad).",
+        "못 가요 es más formal que 안 가요.",
+        "안 가요 implica incapacidad; 못 가yo implica deseo.",
+        "Son completamente intercambiables."
+      ]
+    }
+  ],
+  "differenceNote": "안 (-지 않다): se combina con verbos y adjetivos; niega la acción/estado sin importar la capacidad (학교에 안 가요 «no voy al cole»). 못 (-지 못하다): solo con verbos; indica que no se PUEDE por falta de habilidad o circunstancia externa (운전을 못 해요 «no sé conducir», 오늘 쇼핑을 못 해요 «hoy no puedo ir de compras por falta de dinero/tiempo»).",
+  "usageNotes": [
+    "En la vida diaria 못 해요 equivale al «no puedo/no sé» español más frecuente.",
+    "Recuerda: 못 요리해요 ✗ → 요리 못 해요 ✓.",
+    "Para la capacidad afirmativa véase U6-01 -(으)ㄹ 수 있어요."
+  ]
+}

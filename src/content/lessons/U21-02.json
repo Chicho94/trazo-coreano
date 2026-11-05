@@ -1,0 +1,183 @@
+{
+  "id": "g-100",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Sorpresa directa y acuerdo A/V–네요",
+  "titleKr": "A/V–네요",
+  "bookPage": 306,
+  "audioTrack": 201,
+  "source": "Grammar in Use · Beginner U21-02",
+  "prerequisites": [
+    "g-099"
+  ],
+  "explanation": "–네요 expresa sorpresa o asombro al descubrir algo mediante la experiencia directa, o acuerdo con algo dicho por otra persona. Se añade –네요 a las raíces de adjetivos y verbos. Equivale a '¡vaya!', 'de verdad', '¡qué…!' en español. También se usa para dar la razón a alguien: 오늘 날씨가 춥지요? — 네, 정말 춥네요.",
+  "structure": [
+    {
+      "kr": "벌써 여름이네요",
+      "glue": "이다 → 이네요",
+      "result": "¡Vaya, ya es verano!",
+      "es": "¡Vaya, ya es verano!"
+    },
+    {
+      "kr": "가족이 많네요",
+      "glue": "많다 + –네요",
+      "result": "¡Tienes una familia grande!",
+      "es": "¡Tienes una familia grande!"
+    },
+    {
+      "kr": "글씨를 잘 쓰네요",
+      "glue": "쓰다 + –네요",
+      "result": "¡Escribes muy bien!",
+      "es": "¡Escribes muy bien!"
+    },
+    {
+      "kr": "책을 많이 읽었네요",
+      "glue": "읽다 pasado + –네요",
+      "result": "¡Has leído muchos libros!",
+      "es": "¡Has leído muchos libros!"
+    },
+    {
+      "kr": "오다 + –네요 → 오네요",
+      "glue": "irregular",
+      "result": "¡vaya, viene!",
+      "es": "¡vaya, viene!"
+    },
+    {
+      "kr": "가깝다 + –네요 → 가깝네요",
+      "glue": "irregular ㅂ",
+      "result": "¡está cerca!",
+      "es": "¡está cerca!"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "한국말을 정말 잘하시네요",
+      "es": "¡Habla usted coreano muy bien!"
+    },
+    {
+      "kr": "아니에요. 더 많이 공부해야 돼요",
+      "es": "No es cierto. Tengo que estudiar mucho más"
+    },
+    {
+      "kr": "남편이 키가 크시네요",
+      "es": "¡Su marido es realmente alto!"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "남편이 키가 크시네요.",
+        "es": "¡Su marido es realmente alto!"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 187cm(센티미터)예요.",
+        "es": "Sí, mide 187 centímetros."
+      },
+      {
+        "speaker": "A",
+        "kr": "제 선물이에요. 빨리 열어 보세요.",
+        "es": "Es un regalo (para ti). Ábrelo pronto."
+      },
+      {
+        "speaker": "B",
+        "kr": "예쁜 목도리네요. 고마워요. 겨울에 잘할게요.",
+        "es": "¡Qué bufanda más bonita! Gracias. La usaré mucho en invierno."
+      },
+      {
+        "speaker": "A",
+        "kr": "우리 딸이 그린 그림인데 어때요?",
+        "es": "¿Qué te parece este cuadro pintado por mi hija?"
+      },
+      {
+        "speaker": "B",
+        "kr": "정말 잘 그렸네요. 언제부터 그림을 배웠어요?",
+        "es": "¡Vaya, pinta muy bien! ¿Cuándo empezó a aprender a pintar?"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "남편",
+      "es": "marido",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "키가 크다",
+      "es": "ser alto",
+      "pos": "frase",
+      "fromExample": true
+    },
+    {
+      "kr": "목도리",
+      "es": "bufanda",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "그림",
+      "es": "cuadro, dibujo",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "배우다",
+      "es": "aprender",
+      "pos": "verbo",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Formas: 책상이다→책상이네요, 아니다→아니네요, 예쁘다→예쁘네요, 친절하다→친절하네요, 주다→주네요, 마시다→마시네요, 춥다→춥네요, 찍다→찍네요, 듣다→듣네요, 요리하다→요리하네요, 멀다→머네요, 살다→사네요. Diferencia con –군요/는군요: 군요 se usa sobre todo en libros y textos escritos, y vale también para cosas oídas de otros (이 식당의 이 집 갈비가 맛있군요); 네요 se usa sobre todo en la conversación diaria y no puede expresar algo que el hablante no aprendió por experiencia propia (그래요? 이 집 갈비가 맛있네요 X si no lo ha probado)."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? '¡Vaya, ya es verano!'",
+      "options": [
+        "벌써 여름이네요",
+        "벌써 여름이군요",
+        "벌써 여름이는군요"
+      ],
+      "answer": "벌써 여름이네요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "–네요 no puede expresar algo que…",
+      "options": [
+        "el hablante no aprendió por experiencia propia",
+        "el hablante vio directamente",
+        "el hablante escuchó directamente"
+      ],
+      "answer": "el hablante no aprendió por experiencia propia",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 예쁜 목도리___. (¡Qué bufanda más bonita!)",
+      "answer": "네요",
+      "hint": "sustantivo + –이네요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: '¡Habla usted coreano muy bien!' (한국말을 정말 잘하시___)",
+      "answer": "네요",
+      "hint": "–시네요 honorífico",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "정말 잘 그렸네요. 언제부터 그림을 배웠어요?",
+      "es": "¡Vaya, pinta muy bien! ¿Cuándo empezó a aprender a pintar?",
+      "id": "ex-5",
+      "prompt": "정말 잘 그렸네요. 언제부터 그림을 배웠어요?",
+      "answer": "¡Vaya, pinta muy bien! ¿Cuándo empezó a aprender a pintar?"
+    }
+  ]
+}

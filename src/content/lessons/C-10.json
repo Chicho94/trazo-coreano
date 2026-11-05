@@ -1,0 +1,149 @@
+{
+  "id": "c-010",
+  "type": "conversation",
+  "title": "Fechas y horas: ¿cuándo y a qué hora?",
+  "titleKr": "시간",
+  "level": "beginner",
+  "prerequisites": [
+    "g-004",
+    "g-005"
+  ],
+  "source": "King Sejong 1 · U8",
+  "bookPage": 110,
+  "explanation": "시험이 언제예요? pregunta la fecha (7월 25일이에요) y 몇 시에…? pregunta la hora (저녁 일곱 시에 — a las siete de la tarde). 몇 시에 만나요? = ¿a qué hora quedamos?. Los días de la semana: 월요일…일요일.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "민수",
+        "kr": "한국어 시험이 언제예요?",
+        "es": "¿Cuándo es el examen de coreano?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "7월 25일이에요.",
+        "es": "El 25 de julio."
+      },
+      {
+        "speaker": "유키",
+        "kr": "수요일 몇 시에 타완 씨를 만나요?",
+        "es": "¿A qué hora quedas con Tawan el miércoles?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "저녁 일곱 시에 만나요.",
+        "es": "Quedamos a las siete de la tarde."
+      },
+      {
+        "speaker": "유키",
+        "kr": "월요일하고 수요일에는 저녁 여섯 시에 한국어 수업이 있어요. 목요일 저녁은 괜찮아요.",
+        "es": "El lunes y el miércoles tengo clase de coreano a las seis. El jueves por la tarde me va bien."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "시간",
+      "es": "hora / tiempo"
+    },
+    {
+      "kr": "언제",
+      "es": "cuándo"
+    },
+    {
+      "kr": "몇 시",
+      "es": "qué hora"
+    },
+    {
+      "kr": "시험",
+      "es": "examen"
+    },
+    {
+      "kr": "수업",
+      "es": "clase"
+    },
+    {
+      "kr": "약속",
+      "es": "cita / plan"
+    },
+    {
+      "kr": "월요일",
+      "es": "lunes"
+    },
+    {
+      "kr": "수요일",
+      "es": "miércoles"
+    },
+    {
+      "kr": "목요일",
+      "es": "jueves"
+    },
+    {
+      "kr": "저녁",
+      "es": "tarde-noche / cena"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—한국어 시험이 언제예요? —___ (El 25 de julio.)",
+      "answer": "7월 25일이에요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U8: ¿a qué hora queda 로라 con 타완?",
+      "answer": "저녁 일곱 시",
+      "options": [
+        "저녁 일곱 시",
+        "저녁 여섯 시",
+        "아침 일곱 시",
+        "오후 세 시"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «목요일 저녁은 괜찮아요»?",
+      "answer": "El jueves por la tarde me va bien.",
+      "options": [
+        "El jueves por la tarde me va bien.",
+        "El jueves estoy ocupado.",
+        "El jueves tengo examen.",
+        "¿Qué tal el jueves por la mañana?"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pregunta a qué hora quedan.",
+      "answer": "몇 시에 만나요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es el orden correcto: ‘a las siete de la tarde’?",
+      "answer": "저녁 일곱 시에",
+      "options": [
+        "저녁 일곱 시에",
+        "일곱 시 저녁에",
+        "시에 저녁 일곱",
+        "저녁에 시 일곱"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-004",
+      "note": "Fechas y días"
+    },
+    {
+      "ref": "g-005",
+      "note": "La hora"
+    },
+    {
+      "ref": "g-021",
+      "note": "에 — tiempo"
+    }
+  ]
+}

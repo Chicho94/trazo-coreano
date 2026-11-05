@@ -1,0 +1,151 @@
+{
+  "id": "g-078",
+  "type": "grammar",
+  "title": "V–(으)려고 하다",
+  "titleKr": "여름휴가 때 여행을 하려고 해요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-077"
+  ],
+  "source": "Grammar in Use · Beginner U15-03",
+  "bookPage": 243,
+  "audioTrack": 157,
+  "difficulty": "core",
+  "explanation": "–(으)려고 하다 expresa la intención o plan del sujeto que aún no se ha llevado a cabo («pensar / tener intención de / estar a punto de»). Raíz en vocal o ㄹ → –려고 하다; raíz en consonante → –으려고 하다. El pasado –(으)려고 했다 se usa cuando la acción planificada no llegó a realizarse (방학 동안 운전을 배우려고 했어요. 그런데 팔을 다쳐서 못 배웠어요).",
+  "structure": [
+    {
+      "kr": "가다 + 려고 하다",
+      "es": "ir",
+      "glue": "+",
+      "result": "가려고 하다"
+    },
+    {
+      "kr": "먹다 + 으려고 하다",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹으려고 하다"
+    },
+    {
+      "kr": "취직하다 + 하려고 했다",
+      "es": "conseguir empleo",
+      "glue": "+",
+      "result": "취직하려고 했다"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "여름휴가 때 여행을 하려고 해요.",
+      "es": "Pienso viajar durante las vacaciones de verano."
+    },
+    {
+      "kr": "결혼하면 아이를 두 명 낳으려고 해요.",
+      "es": "Cuando me case, pienso tener dos hijos."
+    },
+    {
+      "kr": "방학 동안 운전을 배우려고 했어요. 그런데 팔을 다쳐서 못 배웠어요.",
+      "es": "Pensaba aprender a conducir durante las vacaciones. Pero me lesioné el brazo y no pude."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "보너스를 받으면 뭐 할 거예요?",
+        "es": "¿Qué harás cuando recibas la prima?"
+      },
+      {
+        "speaker": "B",
+        "kr": "새 차를 사려고 해요.",
+        "es": "Pienso comprar un coche nuevo."
+      },
+      {
+        "speaker": "A",
+        "kr": "대학교를 졸업하면 무엇을 할 거예요?",
+        "es": "¿Qué piensas hacer después de graduarte?"
+      },
+      {
+        "speaker": "B",
+        "kr": "대학원에서 공부를 더 하려고 해요.",
+        "es": "Tengo intención de seguir estudiando en el posgrado."
+      },
+      {
+        "speaker": "A",
+        "kr": "저는 회사에 취직하려고 해요.",
+        "es": "Yo pienso conseguir trabajo en una empresa."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "보너스",
+      "es": "prima (extra)",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "대학원",
+      "es": "posgrado",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "취직하다",
+      "es": "conseguir empleo",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)려고 하다 se usa para planes aún no iniciados; –(으)려고 sola suele usarse con la acción en curso o el propósito inmediato. El pasado –(으)려고 했다 implica que el plan no se cumplió."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-077",
+      "note": "–(으)려고: propósito o intención"
+    },
+    {
+      "ref": "g-079",
+      "note": "–기 위해(서): con el fin de"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Pienso viajar durante las vacaciones de verano.»",
+      "options": [
+        "여름휴가 때 여행을 하려고 해요.",
+        "여름휴가 때 여행을 하려고 했어요.",
+        "여름휴가 때 여행을 하고 싶어요.",
+        "여름휴가 때 여행을 했어요."
+      ],
+      "answer": "여름휴가 때 여행을 하려고 해요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Pensaba aprender a conducir, pero me lesioné el brazo y no pude.»",
+      "options": [
+        "방학 동안 운전을 배우려고 했어요. 그런데 팔을 다쳐서 못 배웠어요.",
+        "방학 동안 운전을 배우려고 해요. 그런데 팔을 다쳐서 못 배워요.",
+        "방학 동안 운전을 배우려고 합니다. 팔을 다쳤어요.",
+        "방학 동안 운전을 배워서 팔을 다쳤어요."
+      ],
+      "answer": "방학 동안 운전을 배우려고 했어요. 그런데 팔을 다쳐서 못 배웠어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 보너스를 받으면 새 차를 사___ ___ .",
+      "answer": "려고 해요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "결혼하면 아이를 두 명 낳으려고 해요.",
+      "es": "Cuando me case, pienso tener dos hijos.",
+      "id": "ex-4",
+      "prompt": "결혼하면 아이를 두 명 낳으려고 해요.",
+      "answer": "Cuando me case, pienso tener dos hijos."
+    }
+  ]
+}

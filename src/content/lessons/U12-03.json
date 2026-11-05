@@ -1,0 +1,152 @@
+{
+  "id": "g-068",
+  "type": "grammar",
+  "title": "V–(으)ㅂ시다",
+  "titleKr": "한식을 먹읍시다",
+  "level": "beginner",
+  "prerequisites": [
+    "g-067"
+  ],
+  "source": "Grammar in Use · Beginner U12-03",
+  "bookPage": 214,
+  "audioTrack": 137,
+  "difficulty": "basic",
+  "explanation": "–(으)ㅂ시다 se usa para proponer hacer algo junto con el oyente («hagamos… / vamos a…»), equivalente a 'Let's'. El mismo sentido puede expresarse con –아/어요. Para proponer NO hacer algo se usa –지 맙시다 o –지 마요. Raíz en vocal → –ㅂ시다; raíz en consonante → –읍시다.",
+  "structure": [
+    {
+      "kr": "가다 + ㅂ시다",
+      "es": "ir",
+      "glue": "+",
+      "result": "갑시다"
+    },
+    {
+      "kr": "먹다 + 읍시다",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹읍시다"
+    },
+    {
+      "kr": "걷다 + 읍시다",
+      "es": "andar",
+      "glue": "+",
+      "result": "걸읍시다"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "한식을 먹읍시다.",
+      "es": "Comamos comida coreana."
+    },
+    {
+      "kr": "버스를 타지 마요. 지하철을 탑시다.",
+      "es": "No tomemos el bus. Tomemos el metro."
+    },
+    {
+      "kr": "영화를 보지 맙시다.",
+      "es": "No veamos la película."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "언제 출발합니까?",
+        "es": "¿Cuándo salimos?"
+      },
+      {
+        "speaker": "B",
+        "kr": "10분 후에 출발합시다.",
+        "es": "Salgamos en diez minutos."
+      },
+      {
+        "speaker": "A",
+        "kr": "주말에 클럽에 갈까요?",
+        "es": "¿Vamos a un club el fin de semana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "월요일에 시험이 있으니까 클럽에 가지 맙시다. 같이 공부합시다.",
+        "es": "Como hay examen el lunes, no vamos al club. Estudiemos juntos."
+      },
+      {
+        "speaker": "A",
+        "kr": "오늘 등산 갈까요?",
+        "es": "¿Vamos de excursión hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "어제 비가 와서 미끄러워요. 다음 주에 가요.",
+        "es": "Ayer llovió y está resbaladizo. Vamos la semana que viene."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "한식",
+      "es": "comida coreana",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "지하철",
+      "es": "metro",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "걷다",
+      "es": "andar",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)ㅂ시다 y –아/어요 comparten el sentido de propuesta; –(으)ㅂ시다 suena más formal. La negación es –지 맙시다/–지 마요. Se usa en situaciones formales, al invitar a un grupo (여러분, 우리 모두 공부 열심히 합시다) o cuando el oyente es menor o de igual estatus; con personas mayores o de mayor estatus se usa 같이 –(으)세요: ✗선생님, 노래방에 같이 갑시다 → ✓선생님, 노래방에 같이 가세요."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-066",
+      "note": "–(으)ㄹ까요? ①: propuesta en forma de pregunta"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Comamos comida coreana.»",
+      "options": [
+        "한식을 먹읍시다.",
+        "한식을 먹습니다.",
+        "한식을 먹으세요.",
+        "한식을 먹어 보세요."
+      ],
+      "answer": "한식을 먹읍시다.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«No tomemos el bus. Tomemos el metro.»",
+      "options": [
+        "버스를 타지 마요. 지하철을 탑시다.",
+        "버스를 타지 맙시다. 지하철을 탑니다.",
+        "버스를 타지 마세요. 지하철을 타세요.",
+        "버스를 탑시다. 지하철을 탑시다."
+      ],
+      "answer": "버스를 타지 마요. 지하철을 탑시다.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 영화를 보지 ___. (no veamos la película)",
+      "answer": "맙시다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "한식을 먹읍시다.",
+      "es": "Comamos comida coreana.",
+      "id": "ex-4",
+      "prompt": "한식을 먹읍시다.",
+      "answer": "Comamos comida coreana."
+    }
+  ]
+}

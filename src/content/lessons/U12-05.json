@@ -1,0 +1,156 @@
+{
+  "id": "g-070",
+  "type": "grammar",
+  "title": "V–(으)ㄹ래요? ① (preferencia del oyente)",
+  "titleKr": "등산 같이 갈래요?",
+  "level": "beginner",
+  "prerequisites": [
+    "g-069"
+  ],
+  "source": "Grammar in Use · Beginner U12-05",
+  "bookPage": 219,
+  "audioTrack": 141,
+  "difficulty": "core",
+  "explanation": "–(으)ㄹ래요? ① pregunta por la preferencia o intención del oyente o hace una petición suave («¿quieres…? / ¿qué tal si…?»). Se usa sobre todo entre amigos cercanos en lengua hablada, por lo que no es tan cortés como –으시겠어요?. La respuesta puede darse con –(으)ㄹ래요 o –(으)ㄹ게요. –(으)ㄹ래요? equivale a –지 않을래요? (안 –(으)ㄹ래요?), aunque sea forma negativa. Si la relación es cercana pero se quiere mostrar respeto, se usa –(으)실래요?. Raíz en vocal o ㄹ → –ㄹ래요?; raíz en consonante → –을래요?.",
+  "structure": [
+    {
+      "kr": "가다 + ㄹ래요",
+      "es": "ir",
+      "glue": "+",
+      "result": "갈래요?"
+    },
+    {
+      "kr": "받다 + 을래요",
+      "es": "recibir",
+      "glue": "+",
+      "result": "받을래요?"
+    },
+    {
+      "kr": "앉다 + 을래요",
+      "es": "sentarse",
+      "glue": "+",
+      "result": "앉을래요?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "등산 같이 갈래요?",
+      "es": "¿Quieres ir de excursión conmigo?"
+    },
+    {
+      "kr": "커피 한 잔 하실래요?",
+      "es": "¿Quiere tomar un café?"
+    },
+    {
+      "kr": "한강에서 배를 타지 않을래요?",
+      "es": "¿Qué tal si paseamos en barco por el río Han?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "저는 된장찌개를 먹을래요. 하미 씨는 뭐 드실래요?",
+        "es": "Yo quiero doenjang-jjigae. ¿Y tú, Hami?"
+      },
+      {
+        "speaker": "B",
+        "kr": "저는 갈비탕을 먹을래요.",
+        "es": "Yo quiero sopa de costilla."
+      },
+      {
+        "speaker": "A",
+        "kr": "유키 씨, 우리 시험 끝나고 뭐 할래요?",
+        "es": "Yuki, ¿qué quieres hacer después del examen?"
+      },
+      {
+        "speaker": "B",
+        "kr": "영화 볼까요?",
+        "es": "¿Vemos una película?"
+      },
+      {
+        "speaker": "A",
+        "kr": "서울의 야경이 보고 싶어요.",
+        "es": "Quiero ver las vistas nocturnas de Seúl."
+      },
+      {
+        "speaker": "B",
+        "kr": "그럼 저녁에 서울타워에 같이 갈래요?",
+        "es": "Entonces, ¿vamos juntos a la Torre de Seúl por la tarde?"
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "된장찌개",
+      "es": "doenjang-jjigae (estofado de miso)",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "갈비탕",
+      "es": "sopa de costilla",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "야경",
+      "es": "vistas nocturnas",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)ㄹ래요? ② (U13-03) expresa la intención del propio hablante («voy a…»); no confundir. Compare también con –(으)실래요? (cortés) y –으시겠어요? (más formal)."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-069",
+      "note": "–(으)시겠어요?: sugerencia muy cortés"
+    },
+    {
+      "ref": "g-073",
+      "note": "–(으)ㄹ래요? ②: intención del hablante"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Quieres ir de excursión conmigo?»",
+      "options": [
+        "등산 같이 갈래요?",
+        "등산 같이 가시겠어요?",
+        "등산 같이 갑시다.",
+        "등산 같이 가요?"
+      ],
+      "answer": "등산 같이 갈래요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Quiere tomar un café?» (oyente cercano, con respeto)",
+      "options": [
+        "커피 한 잔 하실래요?",
+        "커피 한 잔 할래요?",
+        "커피 한 잔 하시겠어요?",
+        "커피 한 잔 합시다."
+      ],
+      "answer": "커피 한 잔 하실래요?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —시험 끝나고 뭐 ___? —영화 볼까요?",
+      "answer": "할래요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "한강에서 배를 타지 않을래요?",
+      "es": "¿Qué tal si paseamos en barco por el río Han?",
+      "id": "ex-4",
+      "prompt": "한강에서 배를 타지 않을래요?",
+      "answer": "¿Qué tal si paseamos en barco por el río Han?"
+    }
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "id": "g-090",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Adverbio A–게",
+  "titleKr": "A–게",
+  "bookPage": 278,
+  "audioTrack": 181,
+  "source": "Grammar in Use · Beginner U18-03",
+  "prerequisites": [
+    "g-089"
+  ],
+  "explanation": "–게 funciona como adverbio en la oración y expresa el propósito, la base, el grado, el método o un pensamiento sobre la acción que sigue. Equivale a 'de manera…' o '-mente' en español. Se añade –게 a la raíz de los adjetivos. Solo se usa con adjetivos, no con verbos.",
+  "structure": [
+    {
+      "kr": "머리를 짧게 잘랐어요",
+      "glue": "짧다 + –게 → 짧게",
+      "result": "Me corté el pelo corto",
+      "es": "Me corté el pelo corto"
+    },
+    {
+      "kr": "오늘 아침에 늦게 일어났어요",
+      "glue": "늦다 + –게 → 늦게",
+      "result": "Hoy me levanté tarde",
+      "es": "Hoy me levanté tarde"
+    },
+    {
+      "kr": "크게 읽으세요",
+      "glue": "크다 + –게 → 크게",
+      "result": "Lee en voz alta (fuerte)",
+      "es": "Lee en voz alta (fuerte)"
+    },
+    {
+      "kr": "예쁘게",
+      "glue": "예쁘다 + –게 → 예쁘게",
+      "result": "bonitamente, de forma bonita",
+      "es": "bonitamente, de forma bonita"
+    },
+    {
+      "kr": "깨끗하게",
+      "glue": "깨끗하다 + –게 → 깨끗하게",
+      "result": "limpia (de forma limpia)",
+      "es": "limpia (de forma limpia)"
+    },
+    {
+      "kr": "편하게",
+      "glue": "편하다 + –게 → 편하게",
+      "result": "cómodamente",
+      "es": "cómodamente"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "좀 더 크게 말해 주세요",
+      "es": "Por favor habla un poco más fuerte"
+    },
+    {
+      "kr": "방을 깨끗하게 청소했어요",
+      "es": "Limpié la habitación bien (de forma limpia)"
+    },
+    {
+      "kr": "편하게 앉으세요",
+      "es": "Siéntate cómodamente"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "여보, 이제 무엇을 할까요?",
+        "es": "Cariño, ¿qué hago ahora?"
+      },
+      {
+        "speaker": "B",
+        "kr": "화장실 청소를 해 주세요. 깨끗하게 해 주세요.",
+        "es": "Por favor ordena el baño. Déjalo limpio."
+      },
+      {
+        "speaker": "A",
+        "kr": "넥타이가 아주 멋있어요.",
+        "es": "Tu corbata queda muy bien."
+      },
+      {
+        "speaker": "B",
+        "kr": "고마워요. 세일해서 싸게 샀어요.",
+        "es": "Gracias. La compré barata en rebajas."
+      },
+      {
+        "speaker": "A",
+        "kr": "엄마, 오늘 날씨가 추워요?",
+        "es": "Mamá, ¿hace frío hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "응, 추우니까 따뜻하게 입어.",
+        "es": "Sí, va a hacer frío, así que abrígate bien."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "짧다",
+      "es": "ser corto",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "자르다",
+      "es": "cortar",
+      "pos": "verbo",
+      "fromExample": true
+    },
+    {
+      "kr": "깨끗하다",
+      "es": "ser limpio",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "편하다",
+      "es": "ser cómodo",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "크다",
+      "es": "ser grande/alto",
+      "pos": "adj",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Se forma solo a partir de adjetivos (예쁘다 → 예쁘게, 길다 → 길게). Para acciones en –게 suele combinarse con verbos como 하다/앉다/읽다/말하다 que describen la manera: 크게 읽으세요 'lee en voz alta'. Irregulares: 많다 → 많이 (no 많게), 이르다 → 일찍 (no 이르게). Pares con dos formas: 빠르게/빨리, 적게/조금, 느리게/천천히."
+  ],
+  "items": [
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe la forma adverbial de 빠르다",
+      "answer": "빠르게",
+      "hint": "raíz + –게",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? 'Lee en voz alta' (크다)",
+      "options": [
+        "크게 읽으세요",
+        "큰 읽으세요",
+        "크 읽으세요"
+      ],
+      "answer": "크게 읽으세요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Con qué tipo de palabra se forma –게?",
+      "options": [
+        "solo adjetivos",
+        "solo verbos",
+        "adjetivos y verbos"
+      ],
+      "answer": "solo adjetivos",
+      "id": "ex-3"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 머리를 ___ 잘랐어요 (corto)",
+      "answer": "짧게",
+      "hint": "짧다 + –게",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "오늘 아침에 늦게 일어났어요",
+      "es": "Hoy me levanté tarde",
+      "id": "ex-5",
+      "prompt": "오늘 아침에 늦게 일어났어요",
+      "answer": "Hoy me levanté tarde"
+    }
+  ]
+}

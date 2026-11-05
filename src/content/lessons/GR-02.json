@@ -1,0 +1,269 @@
+{
+  "id": "g-002",
+  "type": "grammar",
+  "title": "있다 (to exist / to have) — «hay / está / tiene»",
+  "level": "beginner",
+  "prerequisites": [
+    "g-001"
+  ],
+  "source": "Grammar in Use · Beginner GR-02",
+  "titleKr": "N이/가 있다",
+  "explanation": "있다 sirve para dos cosas: decir dónde está algo («hay / está en») y decir que alguien posee algo («tener»). Para la ubicación usa la partícula 에 después del lugar: 책상 위에 있어요, «está encima del escritorio». El orden N이/가 lugar에 있다 y lugar에 N이/가 있다 son equivalentes. Su opuesto es 없다 (no hay / no tener). Junto a 있다 se usan sustantivos de lugar como 위 (encima), 아래/밑 (debajo), 앞 (delante), 뒤 (detrás), 옆 (al lado), 안 (dentro) y 밖 (fuera).",
+  "examples": [
+    {
+      "kr": "개가 의자 위에 있어요.",
+      "es": "Hay un perro encima de la silla."
+    },
+    {
+      "kr": "우리 집이 신촌에 있어요.",
+      "es": "Mi casa está en Sinchon."
+    },
+    {
+      "kr": "남자 친구가 있어요.",
+      "es": "Tengo novio."
+    },
+    {
+      "kr": "나는 언니가 있어요. 동생이 없어요.",
+      "es": "Tengo una hermana mayor. No tengo hermanos menores."
+    },
+    {
+      "kr": "자전거가 있어요. 차가 없어요.",
+      "es": "Tengo bicicleta. No tengo coche."
+    },
+    {
+      "kr": "책상 뒤에 책장이 있어요.",
+      "es": "Detrás del escritorio hay una estantería."
+    }
+  ],
+  "structure": [
+    {
+      "kr": "책상 위",
+      "es": "lugar + 위 (encima)",
+      "glue": "N이/가 + lugar에 있다",
+      "result": "컴퓨터가 책상 위에 있어요 (el ordenador está encima del escritorio)"
+    },
+    {
+      "kr": "가방 안",
+      "es": "lugar + 안 (dentro)",
+      "glue": "N이/가 + lugar에 있다",
+      "result": "책이 가방 안에 있어요 (el libro está dentro de la mochila)"
+    },
+    {
+      "kr": "남자 친구",
+      "es": "posesión",
+      "glue": "N이/가 있다",
+      "result": "남자 친구가 있어요 (tengo novio)"
+    },
+    {
+      "kr": "동생",
+      "es": "negación (없다)",
+      "glue": "N이/가 없다",
+      "result": "동생이 없어요 (no tengo hermanos menores)"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "책이 어디에 있어요?",
+        "es": "¿Dónde está el libro?"
+      },
+      {
+        "speaker": "B",
+        "kr": "가방 안에 있어요.",
+        "es": "Está dentro de la mochila."
+      },
+      {
+        "speaker": "A",
+        "kr": "은행이 어디에 있어요?",
+        "es": "¿Dónde está el banco?"
+      },
+      {
+        "speaker": "B",
+        "kr": "학교 옆에 있어요.",
+        "es": "Está al lado de la escuela."
+      },
+      {
+        "speaker": "A",
+        "kr": "한국 친구가 있어요?",
+        "es": "¿Tienes amigos coreanos?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 한국 친구가 있어요.",
+        "es": "Sí, tengo amigos coreanos."
+      },
+      {
+        "speaker": "A",
+        "kr": "컴퓨터가 있어요?",
+        "es": "¿Tienes ordenador?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 있어요.",
+        "es": "Sí, tengo."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "개",
+      "es": "perro",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "의자",
+      "es": "silla",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "집",
+      "es": "casa",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "친구",
+      "es": "amigo/a",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "가방",
+      "es": "mochila / bolso",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "은행",
+      "es": "banco",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "학교",
+      "es": "escuela",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "컴퓨터",
+      "es": "ordenador",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "위",
+      "es": "encima",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "아래",
+      "es": "debajo",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "앞",
+      "es": "delante",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "뒤",
+      "es": "detrás",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "옆",
+      "es": "al lado",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "안",
+      "es": "dentro",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "밖",
+      "es": "fuera",
+      "pos": "sustantivo",
+      "fromExample": true
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U3-06",
+      "note": "La partícula 에 ( lugar) se ve a fondo en la Unidad 3 de partículas."
+    },
+    {
+      "ref": "U2-01",
+      "note": "없다 funciona como negación de existencia (Word Negation)."
+    }
+  ],
+  "difficulty": "basic",
+  "bookPage": 28,
+  "audioTrack": 3,
+  "items": [
+    {
+      "id": "g002-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué partícula va con el lugar en «el libro está en la mochila»? 책이 가방 _____ 있어요.",
+      "answer": "안에",
+      "options": [
+        "안에",
+        "위는",
+        "에가",
+        "에서만"
+      ],
+      "hint": "El lugar va seguido de 에 (aquí 안에 = «dentro de»)."
+    },
+    {
+      "id": "g002-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Completa con la palabra de lugar correcta: 책상 ______에 책장이 있어요. (detrás)",
+      "answer": "뒤"
+    },
+    {
+      "id": "g002-ex3",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «한국 친구가 있어요?» en afirmativo: B: ______",
+      "answer": "네, 한국 친구가 있어요."
+    },
+    {
+      "id": "g002-ex4",
+      "kind": "hangul-writing",
+      "prompt": "Niega la oración: 동생이 있어요.",
+      "answer": "동생이 없어요.",
+      "hint": "El opuesto de 있다 es 없다."
+    },
+    {
+      "id": "g002-ex5",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «Hay un perro dentro de la casa» (집 = casa).",
+      "answer": "집 안에 개가 있어요."
+    },
+    {
+      "id": "g002-ex6",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál oración significa «Tengo novio»?",
+      "answer": "남자 친구가 있어요.",
+      "options": [
+        "남자 친구가 있어요.",
+        "남자 친구가 없어요.",
+        "남자 친구를 만나요.",
+        "남자 친구예요."
+      ]
+    }
+  ],
+  "usageNotes": [
+    "N(place)에 있다 expresa «estar en un lugar»; el orden sujeto–lugar puede invertirse sin cambiar el significado.",
+    "Para posesión, N이/가 있다 significa «tener N»; su opuesto es 없다."
+  ]
+}

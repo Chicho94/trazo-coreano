@@ -1,0 +1,96 @@
+{
+  "id": "g-011",
+  "type": "grammar",
+  "title": "Pasado remoto –았/었었어요",
+  "level": "beginner",
+  "prerequisites": ["g-008"],
+  "source": "Grammar in Use · Beginner U1-06",
+  "titleKr": "A/V–았/었었어요",
+  "explanation": "El «pasado del pasado»: expresa algo que ocurrió en el pasado REMOTO y ya NO continúa en el presente («había / hice en el pasado / solía»). Se forma añadiendo -었어요 sobre el pretérito: 살다→살았었어요 (viví en otro tiempo, ya no), 먹다→먹었었어요, 공부하다→공부했었어요, 가다→갔었어요, 배우다→배웠었어요. Con adjetivos: 길다→길었었어요, 많다→많았었어요, 친절하다→친절했었어요. Contraste clave: 미국에 갔어요 = fui a EE. UU. (puede seguir allí); 미국에 갔었어요 = estuve en EE. UU. y ya volví.",
+  "examples": [
+    { "kr": "미국에 갔었어요.", "es": "He estado en EE. UU. (y ya volví)." },
+    { "kr": "중국에서 살았었어요.", "es": "Viví en China (antes, ya no)." },
+    { "kr": "아버지가 뚱뚱했었어요.", "es": "Mi padre era gordo (antes, ya no lo es)." }
+  ],
+  "structure": [
+    { "kr": "갔었어요", "es": "pretérito + -었어요", "glue": "갔 + 었어요", "result": "가다 → 갔었어요" },
+    { "kr": "살았었어요", "es": "mismo patrón", "glue": "살았 + 었어요", "result": "살다 → 살았었어요" },
+    { "kr": "공부했었어요", "es": "verbos 하다", "glue": "공부했 + 었어요", "result": "공부하다 → 공부했었어요" },
+    { "kr": "많았었어요", "es": "adjetivos", "glue": "많았 + 었어요", "result": "많다 → 많았었어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "담배를 안 피워요?", "es": "¿No fumas?" },
+      { "speaker": "B", "kr": "작년에는 담배를 피웠었어요. 그렇지만 지금은 안 피워요.", "es": "El año pasado fumaba. Pero ahora no fumo." },
+      { "speaker": "A", "kr": "요즘 바다에 사람이 없어요.", "es": "Últimamente no hay gente en la playa." },
+      { "speaker": "B", "kr": "여름에는 사람이 많았었어요.", "es": "En verano había mucha gente." },
+      { "speaker": "A", "kr": "주말에 뭐 했어요?", "es": "¿Qué hiciste el fin de semana?" },
+      { "speaker": "B", "kr": "롯데월드에 갔었어요. 아주 재미있었어요.", "es": "Estuve en Lotte World. Fue muy divertido." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "담배", "es": "tabaco / cigarrillo", "pos": "sustantivo", "fromExample": true },
+    { "kr": "작년", "es": "el año pasado", "pos": "sustantivo", "fromExample": true },
+    { "kr": "그렇지만", "es": "pero / sin embargo", "pos": "conjunción", "fromExample": true },
+    { "kr": "요즘", "es": "últimamente / estos días", "pos": "adverbio", "fromExample": true },
+    { "kr": "바다", "es": "mar / playa", "pos": "sustantivo", "fromExample": true },
+    { "kr": "피우다", "es": "fumar (encender)", "pos": "verbo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U1-03", "note": "-았/었어요 = pasado simple (puede seguir vigente); -았/었었어요 = ya no es así." },
+    { "ref": "U1-05", "note": "-고 있었어요 para una acción en curso en el pasado, frente a este pasado remoto concluido." }
+  ],
+  "difficulty": "core",
+  "bookPage": 56,
+  "audioTrack": 24,
+  "items": [
+    {
+      "id": "g011-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «중국에서 살았었어요»?",
+      "answer": "Viví en China, pero ya no.",
+      "options": [
+        "Viví en China, pero ya no.",
+        "Vivo en China ahora.",
+        "Voy a vivir en China.",
+        "Estaba viviendo en China en ese momento."
+      ]
+    },
+    {
+      "id": "g011-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «fumaba el año pasado, pero ahora no» (담배를 피우다).",
+      "answer": "작년에는 담배를 피웠었어요."
+    },
+    {
+      "id": "g011-ex3",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma pasado remoto de 많다 («mucho»)?",
+      "answer": "많았었어요",
+      "options": ["많았었어요", "많었었어요", "많았어요요", "많았었어요요"]
+    },
+    {
+      "id": "g011-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "A dice «요즘 바다에 사람이 없어요». B recuerda que en verano sí había mucha gente.",
+      "answer": "여름에는 사람이 많았었어요."
+    },
+    {
+      "id": "g011-ex5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué diferencia hay entre 갔어요 y 갔었어요?",
+      "answer": "갔었어요 implica que la persona ya volvió; 갔어요 no lo indica.",
+      "options": [
+        "갔었어요 implica que la persona ya volvió; 갔어요 no lo indica.",
+        "갔어요 es más cortés que 갔었어요.",
+        "갔었어요 se usa para futuro.",
+        "No hay ninguna diferencia."
+      ]
+    }
+  ],
+  "differenceNote": "-았/었어요: acción pasada sin implicar si sigue vigente (훌륭한 의사였어요 «fue un gran médico», respeto actual). -았/었었어요: el estado pasado ya NO continúa (아버지가 뚱뚱했었어요 «mi padre era gordo», ahora no lo es).",
+  "usageNotes": [
+    "Muy útil para hablar de experiencias de vida: 배웠었어요 «aprendí (en su momento)».",
+    "Con verbos de estado (살다, 알다) la diferencia de matiz es especialmente clara."
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "id": "c-036",
+  "type": "conversation",
+  "title": "Hablar de planes futuros",
+  "titleKr": "미래",
+  "level": "beginner",
+  "prerequisites": [
+    "c-035"
+  ],
+  "source": "King Sejong 2 · U14",
+  "bookPage": 150,
+  "explanation": "Para hablar del futuro: «-ㄹ/을 거예요» (voy a...), «-고 싶어요» (quiero...), «-려고 하다» (tener la intención de). Los sueños y metas: «꿈» (sueño), «사업» (negocio), «성공하다» (tener éxito), 「취직하다」 (conseguir trabajo), 「졸업하다」 (graduarse).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "로라 씨는 한국 친구가 많지요?",
+        "es": "Lora, ¿tú tienes muchos amigos coreanos, cierto?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "네. 저는 한국어를 공부하려고 한국 친구를 많이 사귀었어요.",
+        "es": "Sí, he hecho muchos amigos coreanos para que me ayuden a aprender coreano."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "그런데 로라 씨는 왜 한국어 공부를 해요?",
+        "es": "¿Por qué estás aprendiendo coreano?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "저는 한국 드라마를 아주 좋아해요. 한국 드라마를 더 많이 볼려고 한국어를 공부해요.",
+        "es": "Me gustan mucho las series de televisión coreanas. Estoy aprendiendo coreano para ver muchas más series."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "유키 씨는 꿈이 뭐예요?",
+        "es": "¿Cuál es tu sueño, Yuki?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "저는 나중에 사업을 해서 성공하고 싶어요.",
+        "es": "Quiero dirigir mi propio negocio y hacer que sea exitoso."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "그러면 유키 씨는 졸업하면 사업을 할 거예요?",
+        "es": "Entonces, ¿planeas dirigir tu propio negocio después de la graduación?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "아니요. 회사에 취직할 거예요. 회사에서 더 많이 배운 후에 사업을 할 거예요.",
+        "es": "No, conseguiré un trabajo en una compañía. Aprenderé habilidades prácticas antes de dirigir mi propio negocio."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "미래",
+      "es": "futuro"
+    },
+    {
+      "kr": "꿈",
+      "es": "sueño"
+    },
+    {
+      "kr": "사업",
+      "es": "negocio / empresa"
+    },
+    {
+      "kr": "성공하다",
+      "es": "tener éxito"
+    },
+    {
+      "kr": "졸업하다",
+      "es": "graduarse"
+    },
+    {
+      "kr": "취직하다",
+      "es": "conseguir empleo"
+    },
+    {
+      "kr": "사귀다",
+      "es": "hacerse amigo de"
+    },
+    {
+      "kr": "나중에",
+      "es": "más tarde / en el futuro"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "저는 나중에 사업을 해서 ___하고 싶어요. (Quiero tener éxito con mi negocio.)",
+      "answer": "성공"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U14: ¿por qué estudia coreano 로라?",
+      "answer": "한국 드라마를 더 많이 볼려고",
+      "options": [
+        "한국 드라마를 더 많이 볼려고",
+        "한국 회사에 취직할려고",
+        "한국에 살으려고",
+        "한국 친구를 사귈려고"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «회사에서 더 많이 배운 후에 사업을 할 거예요»?",
+      "answer": "Montaré mi negocio después de aprender más en una empresa.",
+      "options": [
+        "Montaré mi negocio después de aprender más en una empresa.",
+        "Trabajaré en una empresa toda la vida.",
+        "Dejaré la empresa para estudiar.",
+        "Aprenderé en casa y no trabajaré."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di cuál es tu sueño.",
+      "answer": "제 꿈은 의사입니다."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma correcta: «voy a conseguir un trabajo en una empresa»?",
+      "answer": "회사에 취직할 거예요.",
+      "options": [
+        "회사에 취직할 거예요.",
+        "회사에 취직할 거요.",
+        "회사에서 취직할 거예요.",
+        "회사에 취직했어요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-035",
+      "note": "기분과 감정 — sentimientos"
+    },
+    {
+      "ref": "c-020",
+      "note": "취미 활동 — aficiones"
+    }
+  ]
+}

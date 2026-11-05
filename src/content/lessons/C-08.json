@@ -1,0 +1,144 @@
+{
+  "id": "c-008",
+  "type": "conversation",
+  "title": "Ayer: ¿qué hiciste?",
+  "titleKr": "어제 일과",
+  "level": "beginner",
+  "prerequisites": [
+    "g-008"
+  ],
+  "source": "King Sejong 1 · U6",
+  "bookPage": 88,
+  "explanation": "El pretérito –았/었어요 convierte la rutina en memoria: 먹다 → 먹었어요 (comí), 만나다 → 만났어요 (quedé). 어제 (ayer) abre la pregunta «어제 뭐 했어요?». 같이 significa ‘juntos’.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "어제 수진 씨 만났어요?",
+        "es": "¿Quedaste con Sujin ayer?"
+      },
+      {
+        "speaker": "투이",
+        "kr": "네. 같이 밥을 먹었어요.",
+        "es": "Sí. Comimos juntos."
+      },
+      {
+        "speaker": "투이",
+        "kr": "타완 씨, 어제 회사에서 일했어요?",
+        "es": "Tawan, ¿trabajaste ayer en la empresa?"
+      },
+      {
+        "speaker": "타완",
+        "kr": "아니요. 집에서 공부했어요.",
+        "es": "No. Estudié en casa."
+      },
+      {
+        "speaker": "투이",
+        "kr": "우리는 같이 영화관에 갔어요. 영화를 봤어요. 그리고 카페에서 이야기했어요.",
+        "es": "Fuimos juntos al cine. Vimos una película. Y hablamos en un café."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "어제",
+      "es": "ayer"
+    },
+    {
+      "kr": "같이",
+      "es": "juntos"
+    },
+    {
+      "kr": "밥",
+      "es": "comida / arroz"
+    },
+    {
+      "kr": "먹다",
+      "es": "comer"
+    },
+    {
+      "kr": "일하다",
+      "es": "trabajar"
+    },
+    {
+      "kr": "공부하다",
+      "es": "estudiar"
+    },
+    {
+      "kr": "만나다",
+      "es": "quedar / encontrarse"
+    },
+    {
+      "kr": "보다",
+      "es": "ver"
+    },
+    {
+      "kr": "이야기하다",
+      "es": "conversar"
+    },
+    {
+      "kr": "영화관",
+      "es": "cine"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—어제 뭐 했어요? —___ (Estudié en casa.)",
+      "answer": "집에서 공부했어요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U6: ¿qué hicieron juntos 투이 y 수진?",
+      "answer": "밥을 먹었어요",
+      "options": [
+        "밥을 먹었어요",
+        "영화를 봤어요",
+        "공부했어요",
+        "일했어요"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué forma es correcta para ‘comí’?",
+      "answer": "먹었어요",
+      "options": [
+        "먹었어요",
+        "먹어요",
+        "먹을 거예요",
+        "먹고 있어요"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di ‘Ayer quedé con un amigo’ en coreano.",
+      "answer": "어제 친구를 만났어요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «집에서 공부했어요»?",
+      "answer": "Estudié en casa.",
+      "options": [
+        "Estudié en casa.",
+        "Estudio en casa.",
+        "Voy a estudiar a casa.",
+        "Estoy estudiando en casa."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-008",
+      "note": "Pretérito –았/었어요"
+    },
+    {
+      "ref": "g-022",
+      "note": "에서 — lugar de la acción"
+    }
+  ]
+}

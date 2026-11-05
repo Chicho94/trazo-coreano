@@ -1,0 +1,146 @@
+{
+  "id": "g-065",
+  "type": "grammar",
+  "title": "V–(으)ㄴ 적이 있다/없다",
+  "titleKr": "이탈리아에 가 본 적이 있어요?",
+  "level": "beginner",
+  "prerequisites": [
+    "g-064"
+  ],
+  "source": "Grammar in Use · Beginner U11-02",
+  "bookPage": 207,
+  "audioTrack": 131,
+  "difficulty": "core",
+  "explanation": "–(으)ㄴ 적이 있다/없다 expresa tener o no tener una experiencia en el pasado («he hecho / nunca he hecho»). Raíz en vocal → –ㄴ 적이 있다 (본 적이 있다); raíz en consonante → –은 적이 있다 (만든 적이 있다). También existe –(으)ㄴ 일이 있다/없다 con el mismo sentido, pero –(으)ㄴ 적이 있다/없다 es más frecuente.",
+  "structure": [
+    {
+      "kr": "보다 + ㄴ 적이 있다",
+      "es": "ver",
+      "glue": "+",
+      "result": "본 적이 있다"
+    },
+    {
+      "kr": "입다 + 은 적이 없다",
+      "es": "ponerse",
+      "glue": "+",
+      "result": "입은 적이 없다"
+    },
+    {
+      "kr": "타다 + ㄴ 적이 있다",
+      "es": "montar",
+      "glue": "+",
+      "result": "탄 적이 있다"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "인도 영화를 본 적이 있어요.",
+      "es": "He visto una película india."
+    },
+    {
+      "kr": "회사에 지각한 적이 없어요.",
+      "es": "Nunca he llegado tarde al trabajo."
+    },
+    {
+      "kr": "이탈리아에 가 본 적이 있어요?",
+      "es": "¿Has estado (probado a ir) en Italia?"
+    },
+    {
+      "kr": "한국 음식을 먹어 본 적이 없어요.",
+      "es": "Nunca he probado la comida coreana."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "어제 명동에서 연예인을 만났어요.",
+        "es": "Ayer me encontré con una celebridad en Myeongdong."
+      },
+      {
+        "speaker": "B",
+        "kr": "와, 난 지금까지 한 번도 연예인을 만난 적이 없어요.",
+        "es": "Vaya, yo hasta ahora nunca me he encontrado con una celebridad."
+      },
+      {
+        "speaker": "A",
+        "kr": "시장에서 물건 값을 잘 깎아요?",
+        "es": "¿Regateas bien en el mercado?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아니요, 깎아 본 적이 없어요.",
+        "es": "No, nunca he regateado."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "지각하다",
+      "es": "llegar tarde",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "연예인",
+      "es": "celebridad",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "깎다",
+      "es": "regatear, rebajar (precio)",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Se combina a menudo con –아/어 보다: –아/어 본 적이 있다 = «haber probado a hacer algo» (지는 미국에 가 본 적이 있어요). No se usa para hechos repetidos o cotidianos: ✗오늘 물을 마신 적이 있어요, ✗화장실에 간 적이 있어요."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-064",
+      "note": "–아/어 보다: probar / experimentar"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Nunca he llegado tarde al trabajo.»",
+      "options": [
+        "회사에 지각한 적이 없어요.",
+        "회사에 지각는 적이 없어요.",
+        "회사에 지각을 적이 없어요.",
+        "회사에 지각 적이 없어요."
+      ],
+      "answer": "회사에 지각한 적이 없어요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta? («He visto una película india.»)",
+      "options": [
+        "인도 영화를 본 적이 있어요.",
+        "인도 영화를 보는 적이 있어요.",
+        "인도 영화를 볼 적이 있어요.",
+        "인도 영화를 봤는 적이 있어요."
+      ],
+      "answer": "인도 영화를 본 적이 있어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —막걸리를 마셔 ___ 적이 있어요? —아니요, 한 번도 없어요.",
+      "answer": "본",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "이탈리아에 가 본 적이 있어요?",
+      "es": "¿Has estado alguna vez en Italia?",
+      "id": "ex-4",
+      "prompt": "이탈리아에 가 본 적이 있어요?",
+      "answer": "¿Has estado alguna vez en Italia?"
+    }
+  ]
+}

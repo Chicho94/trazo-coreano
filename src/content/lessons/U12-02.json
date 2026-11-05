@@ -1,0 +1,156 @@
+{
+  "id": "g-067",
+  "type": "grammar",
+  "title": "V–(으)ㄹ까요? ② (¿puedo…? / ofrecimiento)",
+  "titleKr": "창문을 열까요?",
+  "level": "beginner",
+  "prerequisites": [
+    "g-066"
+  ],
+  "source": "Grammar in Use · Beginner U12-02",
+  "bookPage": 212,
+  "audioTrack": 135,
+  "difficulty": "core",
+  "explanation": "–(으)ㄹ까요? ② se usa cuando el hablante se ofrece a hacer algo o pide permiso/opinión al oyente sobre su propia acción («¿abro…? / ¿quieres que yo…?»). El sujeto es normalmente 제가/내가 y puede omitirse. Para responder se usa el imperativo –(으)세요 o –(으)지 마세요. Raíz en vocal o ㄹ → –ㄹ까요?; raíz en consonante → –을까요?.",
+  "structure": [
+    {
+      "kr": "열다 + ㄹ까요",
+      "es": "abrir",
+      "glue": "+",
+      "result": "열까요?"
+    },
+    {
+      "kr": "읽다 + 을까요",
+      "es": "leer",
+      "glue": "+",
+      "result": "읽을까요?"
+    },
+    {
+      "kr": "놓다 + 을까요",
+      "es": "colocar",
+      "glue": "+",
+      "result": "놓을까요?"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "창문을 열까요?",
+      "es": "¿Abro la ventana?"
+    },
+    {
+      "kr": "내일 무엇을 입을까요?",
+      "es": "¿Qué me pongo mañana?"
+    },
+    {
+      "kr": "커피를 드릴까요, 주스를 드릴까요?",
+      "es": "¿Le pongo café o zumo?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "내일 언제 전화할까요?",
+        "es": "¿Cuándo te llamo mañana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "저녁에 전화하세요.",
+        "es": "Llámame por la tarde."
+      },
+      {
+        "speaker": "A",
+        "kr": "여자 친구 생일이에요. 무슨 선물을 살까요?",
+        "es": "Es el cumpleaños de mi novia. ¿Qué regalo le compro?"
+      },
+      {
+        "speaker": "B",
+        "kr": "향수를 사세요. 여자들은 향수를 좋아해요.",
+        "es": "Cómprale perfume. A las chicas les gusta el perfume."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 컴퓨터를 어디에 놓을까요?",
+        "es": "¿Dónde pongo este ordenador?"
+      },
+      {
+        "speaker": "B",
+        "kr": "책상 위에 놓으세요.",
+        "es": "Ponlo encima del escritorio."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "창문",
+      "es": "ventana",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "입다",
+      "es": "ponerse (ropa)",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "주스",
+      "es": "zumo",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)ㄹ까요? ① pregunta por una acción conjunta (suje 우리); ② se ofrece o pide opinión sobre la acción del propio hablante (suje 제가). La conjetura de U17 usa la misma forma con otro sentido."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-066",
+      "note": "–(으)ㄹ까요? ①: propuesta conjunta"
+    },
+    {
+      "ref": "g-052",
+      "note": "–지 마세요: respuesta negativa al ofrecimiento"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Abro la ventana?» (el hablante se ofrece)",
+      "options": [
+        "창문을 열까요?",
+        "창문을 열어요?",
+        "창문을 엽시다?",
+        "창문을 열까 해요?"
+      ],
+      "answer": "창문을 열까요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Le pongo café o zumo?»",
+      "options": [
+        "커피를 드릴까요, 주스를 드릴까요?",
+        "커피를 주세요, 주스를 주세요.",
+        "커피와 주스를 드릴까요?",
+        "커피나 주스를 주세요."
+      ],
+      "answer": "커피를 드릴까요, 주스를 드릴까요?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 내일 무엇을 ___? (¿qué me pongo mañana?)",
+      "answer": "입을까요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "창문을 열까요?",
+      "es": "¿Abro la ventana?",
+      "id": "ex-4",
+      "prompt": "창문을 열까요?",
+      "answer": "¿Abro la ventana?"
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "id": "g-004",
+  "type": "grammar",
+  "title": "Fechas y días de la semana",
+  "level": "beginner",
+  "prerequisites": [
+    "g-003"
+  ],
+  "source": "Grammar in Use · Beginner GR-04",
+  "titleKr": "년 / 월 / 일 / 요일",
+  "explanation": "Las fechas coreanas van de grande a pequeño: AÑO년 MES월 DÍA일 DÍA-DE-LA-SEMANA요일. Años, meses y días se leen con números sinocoreanos: 2010년 5월 7일 = «2010년 오월 칠일». Los días de la semana terminan en 요일: 월요일 (lunes), 화요일 (martes), 수요일 (miércoles), 목요일 (jueves), 금요일 (viernes), 토요일 (sábado), 일요일 (domingo). Ojo a dos meses irregulares: junio se escribe 유월 (no 육월) y octubre 시월 (no 십월). Para preguntar: 몇 년 (¿qué año?), 몇 월 (¿qué mes?), y 며칠 (¿qué día? del mes), que NO es 몇 일.",
+  "examples": [
+    {
+      "kr": "오늘이 며칠이에요?",
+      "es": "¿A cuántos estamos hoy?"
+    },
+    {
+      "kr": "5월 5일(오일 오일)이에요.",
+      "es": "Estamos a 5 de mayo."
+    },
+    {
+      "kr": "오늘이 무슨 요일이에요?",
+      "es": "¿Qué día de la semana es hoy?"
+    },
+    {
+      "kr": "화요일이에요.",
+      "es": "Es martes."
+    },
+    {
+      "kr": "언제 결혼했어요?",
+      "es": "¿Cuándo os casasteis?"
+    },
+    {
+      "kr": "2001년(이천일 년)에 결혼했어요.",
+      "es": "Nos casamos en 2001."
+    }
+  ],
+  "structure": [
+    {
+      "kr": "2010년",
+      "es": "año",
+      "glue": "número + 년",
+      "result": "이천십 년"
+    },
+    {
+      "kr": "5월",
+      "es": "mes",
+      "glue": "número + 월",
+      "result": "오월"
+    },
+    {
+      "kr": "7일",
+      "es": "día del mes",
+      "glue": "número + 일",
+      "result": "칠일"
+    },
+    {
+      "kr": "목요일",
+      "es": "día de la semana",
+      "glue": " 월 화 수 목 금 토 일 + 요일",
+      "result": "목요일 (jueves)"
+    },
+    {
+      "kr": "1994.3.25 (금)",
+      "es": "fecha completa",
+      "glue": "년 월 일 + 요일",
+      "result": "천구백구십사 년 삼월 이십오 일 금요일"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "오늘이 며칠이에요?",
+        "es": "¿A cuántos estamos hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "5월 5일(오일 오일)이에요.",
+        "es": "Estamos a 5 de mayo."
+      },
+      {
+        "speaker": "A",
+        "kr": "오늘이 무슨 요일이에요?",
+        "es": "¿Qué día de la semana es hoy?"
+      },
+      {
+        "speaker": "B",
+        "kr": "화요일이에요.",
+        "es": "Es martes."
+      },
+      {
+        "speaker": "A",
+        "kr": "언제 결혼했어요?",
+        "es": "¿Cuándo os casasteis?"
+      },
+      {
+        "speaker": "B",
+        "kr": "2001년(이천일 년)에 결혼했어요.",
+        "es": "Nos casamos en 2001."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "오늘",
+      "es": "hoy",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "년",
+      "es": "año",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "월",
+      "es": "mes",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "일",
+      "es": "día",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "요일",
+      "es": "día de la semana",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "월요일",
+      "es": "lunes",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "화요일",
+      "es": "martes",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "수요일",
+      "es": "miércoles",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "목요일",
+      "es": "jueves",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "금요일",
+      "es": "viernes",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "토요일",
+      "es": "sábado",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "일요일",
+      "es": "domingo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "결혼하다",
+      "es": "casarse",
+      "pos": "verbo",
+      "fromExample": true
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "GR-03",
+      "note": "Años, meses y días usan los números sinocoreanos."
+    },
+    {
+      "ref": "U5-05",
+      "note": "N 때 / V-(으)ㄹ 때: expresar «cuando» con fechas y momentos."
+    }
+  ],
+  "difficulty": "basic",
+  "bookPage": 37,
+  "audioTrack": 9,
+  "items": [
+    {
+      "id": "g004-ex1",
+      "kind": "hangul-writing",
+      "prompt": "Escribe la fecha 2009.6.6 토 (sábado) en coreano completo.",
+      "answer": "이천구 년 유월 육 일 토요일",
+      "hint": "Junio es irregular: 유월."
+    },
+    {
+      "id": "g004-ex2",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la pregunta correcta para «¿a cuántos estamos hoy?»?",
+      "answer": "오늘이 며칠이에요?",
+      "options": [
+        "오늘이 며칠이에요?",
+        "오늘이 몇 일이에요?",
+        "오늘이 무엇일이에요?",
+        "오늘이 몇 월이에요?"
+      ]
+    },
+    {
+      "id": "g004-ex3",
+      "kind": "hangul-writing",
+      "prompt": "Completa el día de la semana: 목______ (jueves)",
+      "answer": "요일"
+    },
+    {
+      "id": "g004-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «오늘이 무슨 요일이에요?»: B: ______ (martes)",
+      "answer": "화요일이에요."
+    },
+    {
+      "id": "g004-ex5",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «nos casamos en 2001» usando 에: 2001년 ______ 결혼했어요.",
+      "answer": "에",
+      "hint": "El momento en el tiempo también lleva 에."
+    }
+  ],
+  "differenceNote": "몇 일 (número + day) no se usa para preguntar la fecha: la pregunta correcta es 며칠이에요? — 오늘이 몇일이에요? (×) → 오늘이 며칠이에요? (○). Además, junio = 유월 y octubre = 시월, no 육월/십월.",
+  "usageNotes": [
+    "Junio se lee y escribe 유월; octubre 시월 (formas irregulares).",
+    "16일 se pronunc 심뉴일 (일 → 으 combina)."
+  ]
+}

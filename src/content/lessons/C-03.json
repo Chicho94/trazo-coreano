@@ -1,0 +1,127 @@
+{
+  "id": "c-003",
+  "type": "conversation",
+  "title": "Presentaciones: ¿quién eres?",
+  "titleKr": "자기소개",
+  "level": "beginner",
+  "prerequisites": [
+    "g-001"
+  ],
+  "source": "King Sejong 1 · U1",
+  "bookPage": 36,
+  "explanation": "Diálogo de presentación: nombre + nacionalidad + profesión, encadenados con 이에요/예요. Para preguntar la profesión se usa 무엇을 하세요? y para preguntar por una tercera persona, «N 씨는 …?».",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "타완",
+        "kr": "안녕하세요? 저는 타완이에요. 태국 사람이에요. 회사원이에요.",
+        "es": "Hola. Soy Tawan. Soy tailandés. Soy oficinista."
+      },
+      {
+        "speaker": "투이",
+        "kr": "저는 투이예요. 베트남 사람이에요. 학생이에요.",
+        "es": "Yo soy Tui. Soy vietnamita. Soy estudiante."
+      },
+      {
+        "speaker": "투이",
+        "kr": "유키 씨는 일본 사람이에요?",
+        "es": "¿Yuki es japonesa?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "네… 저는 의사예요.",
+        "es": "Sí… soy médica."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "이름",
+      "es": "nombre"
+    },
+    {
+      "kr": "선생님",
+      "es": "profesor/a"
+    },
+    {
+      "kr": "학생",
+      "es": "estudiante"
+    },
+    {
+      "kr": "의사",
+      "es": "médico/a"
+    },
+    {
+      "kr": "회사원",
+      "es": "oficinista"
+    },
+    {
+      "kr": "사람",
+      "es": "persona"
+    },
+    {
+      "kr": "무엇을 하세요?",
+      "es": "¿a qué te dedicas?"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—저는 투이예요. —무엇을 하세요? —___ (Soy estudiante.)",
+      "answer": "저는 학생이에요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U1: ¿de dónde es 타완?",
+      "answer": "태국",
+      "options": [
+        "태국",
+        "베트남",
+        "일본",
+        "한국"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «저는 의사예요»?",
+      "answer": "Soy médico/a.",
+      "options": [
+        "Soy médico/a.",
+        "Soy estudiante.",
+        "Soy profesor.",
+        "Soy tailandés."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pregunta a Yuki si es japonesa.",
+      "answer": "유키 씨는 일본 사람이에요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "Escoge la respuesta correcta a «무엇을 하세요?» para ‘oficinista’.",
+      "answer": "회사원이에요.",
+      "options": [
+        "회사원이에요.",
+        "학생이에요.",
+        "의사예요.",
+        "선생님이에요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-001",
+      "note": "이다 — es / soy"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

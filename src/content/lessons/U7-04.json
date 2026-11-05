@@ -1,0 +1,171 @@
+{
+  "id": "g-054",
+  "type": "grammar",
+  "title": "Permiso: A/V–아/어도 되다",
+  "titleKr": "–아/어도 되다",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-053"
+  ],
+  "source": "Grammar in Use · Beginner U7-04",
+  "bookPage": 174,
+  "audioTrack": 109,
+  "explanation": "–아/어도 되다 expresa permiso o aprobación para realizar una acción: equivale a «puedo / se puede / ¿puedo…?». Formación: raíz en ㅏ/ㅎ → –아도 되다 (사다 → 사도 돼요); otras vocales → –어도 되다 (마시다 → 마셔도 돼요); verbos en 하다 → 해도 되다 (구경하다 → 구경해도 돼요). También se pueden usar –아/어도 굼찬다 y –아/어도 좋다 en su lugar.",
+  "structure": [
+    {
+      "kr": "A/V(ㅏㅗ)–아도 되다",
+      "es": "raíz en ㅏ/ㅗ",
+      "glue": "–아도 되다",
+      "result": "사다 → 사도 돼요"
+    },
+    {
+      "kr": "A/V(otra)–어도 되다",
+      "es": "otras vocales",
+      "glue": "–어도 되다",
+      "result": "마시다 → 마셔도 돼요"
+    },
+    {
+      "kr": "하다 → 해도 되다",
+      "es": "verbos 하다",
+      "glue": "–해도 되다",
+      "result": "구경하다 → 구경해도 돼요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "사진을 찍어도 돼요?",
+      "es": "¿Puedo tomar una foto?"
+    },
+    {
+      "kr": "여기 앉아도 돼요?",
+      "es": "¿Puedo sentarme aquí?"
+    },
+    {
+      "kr": "펜을 써도 돼요?",
+      "es": "¿Puedo usar ese bolígrafo?"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "밤에 전화해도 돼요?",
+        "es": "¿Puedo llamarte por la noche?"
+      },
+      {
+        "speaker": "B",
+        "kr": "물론이에요. 전화하세요.",
+        "es": "Por supuesto. Llámame cuando quieras."
+      },
+      {
+        "speaker": "A",
+        "kr": "창문을 열어도 돼요?",
+        "es": "¿Te importa si abro la ventana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "그럼요. 열어도 돼요.",
+        "es": "En absoluto. Puedes abrirla."
+      },
+      {
+        "speaker": "A",
+        "kr": "라디오를 켜도 돼요?",
+        "es": "¿Puedo encender la radio?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아이가 자고 있어요. 켜지 마세요.",
+        "es": "El niño está durmiendo. No la enciendas."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "물론",
+      "es": "por supuesto",
+      "pos": "adverbio",
+      "fromExample": false
+    },
+    {
+      "kr": "창문",
+      "es": "ventana",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "라디오",
+      "es": "radio",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "켜다",
+      "es": "encender",
+      "pos": "verbo",
+      "fromExample": false
+    },
+    {
+      "kr": "찍다",
+      "es": "sacar (foto) / tomar",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U7-05",
+      "note": "–(으)면 안 되다 es la prohibición, lo contrario del permiso"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«¿Puedo sentarme aquí?»…",
+      "options": [
+        "여기 앉아도 돼요?",
+        "여기 앉으면 돼요?",
+        "여기 앉아도 되다?",
+        "여기 앉아도 됩니까?"
+      ],
+      "answer": "여기 앉아도 돼요?",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué expresa –아/어도 되다?",
+      "options": [
+        "permiso o aprobación («puedo / se puede»)",
+        "obligación («tengo que»)",
+        "prohibición («no se puede»)",
+        "habilidad («sé hacer»)"
+      ],
+      "answer": "permiso o aprobación («puedo / se puede»)",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 밤에 전화해___ 돼요? — 물론이에요. 전화하세요.",
+      "answer": "밤에 전화해도 돼요?",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «¿Puedo tomar una foto?»",
+      "answer": "사진을 찍어도 돼요?",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál puede reemplazar a –아/어도 되다?",
+      "options": [
+        "–아/어도 괜찮다 y –아/어도 좋다",
+        "–아/어야 되다",
+        "–(으)면 안 되다",
+        "–지 마세요"
+      ],
+      "answer": "–아/어도 괜찮다 y –아/어도 좋다",
+      "id": "ex-5"
+    }
+  ]
+}

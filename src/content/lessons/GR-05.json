@@ -1,0 +1,205 @@
+{
+  "id": "g-005",
+  "type": "grammar",
+  "title": "La hora",
+  "level": "beginner",
+  "prerequisites": [
+    "g-003",
+    "g-004"
+  ],
+  "source": "Grammar in Use · Beginner GR-05",
+  "titleKr": "시 / 분",
+  "explanation": "Para decir la hora se mezclan los dos sistemas de números: las HORAS van con números NATIVOS (한 시, 두 시, 세 시…) y los MINUTOS con SINOCOREANOS (십 분, 이십오 분…). Las horas llevan 시 y los minutos 분. Para decir «a las X» (momento de una acción) se añade la partícula 에: 아침 일곱 시에 일어나요, «me levanto a las siete de la mañana». El día se divide en 오전 (mañana / a. m.), 오후 (tarde / p. m.), 새벽 (madrugada), 아침 (mañana), 점심 (mediodía) y 저녁 (noche). 1:50 se dice más natural 두 시 십 분 전이에요 («diez para las dos»).",
+  "examples": [
+    {
+      "kr": "오전 아홉 시 십 분이에요. (9:10 A.M.)",
+      "es": "Son las nueve y diez de la mañana."
+    },
+    {
+      "kr": "두 시 십 분 전이에요. (= 한 시 오십 분이에요.) (1:50)",
+      "es": "Faltan diez para las dos."
+    },
+    {
+      "kr": "아침 일곱 시에 일어나요.",
+      "es": "Me levanto a las siete de la mañana."
+    }
+  ],
+  "structure": [
+    {
+      "kr": "한 시",
+      "es": "hora (nativo)",
+      "glue": "número nativo + 시",
+      "result": "한 시 (la una)"
+    },
+    {
+      "kr": "십 분",
+      "es": "minutos (sinocoreano)",
+      "glue": "número + 분",
+      "result": "오십 분 (cincuenta minutos)"
+    },
+    {
+      "kr": "일곱 시",
+      "es": "momento de acción",
+      "glue": "hora + 에",
+      "result": "아침 일곱 시에 일어나요"
+    },
+    {
+      "kr": "두 시 십 분 전",
+      "es": "«faltan diez para las dos»",
+      "glue": "(hora+1) 시 + (60-n) 분 전",
+      "result": "1:50 = 두 시 십 분 전"
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "지금 몇 시예요?",
+        "es": "¿Qué hora es ahora?"
+      },
+      {
+        "speaker": "B",
+        "kr": "오전 아홉 시 십 분이에요. (9:10 A.M.)",
+        "es": "Son las nueve y diez de la mañana."
+      },
+      {
+        "speaker": "A",
+        "kr": "지금 몇 시예요?",
+        "es": "¿Qué hora es ahora?"
+      },
+      {
+        "speaker": "B",
+        "kr": "두 시 십 분 전이에요. (= 한 시 오십 분이에요.)",
+        "es": "Faltan diez para las dos."
+      },
+      {
+        "speaker": "A",
+        "kr": "몇 시에 일어나요?",
+        "es": "¿A qué hora te levantas?"
+      },
+      {
+        "speaker": "B",
+        "kr": "아침 일곱 시에 일어나요.",
+        "es": "Me levanto a las siete de la mañana."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "시",
+      "es": "hora",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "분",
+      "es": "minuto",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "오전",
+      "es": "mañana (a. m.)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "오후",
+      "es": "tarde (p. m.)",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "새벽",
+      "es": "madrugada",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "아침",
+      "es": "mañana",
+      "pos": "sustantivo",
+      "fromExample": true
+    },
+    {
+      "kr": "점심",
+      "es": "mediodía",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "저녁",
+      "es": "noche / tarde-noche",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "밤",
+      "es": "noche",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "일어나다",
+      "es": "levantarse",
+      "pos": "verbo",
+      "fromExample": true
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "GR-03",
+      "note": "Horas = números nativos; minutos = sinocoreanos."
+    },
+    {
+      "ref": "U3-06",
+      "note": "La partícula 에 marca el momento en que ocurre la acción."
+    }
+  ],
+  "difficulty": "basic",
+  "bookPage": 39,
+  "audioTrack": 11,
+  "items": [
+    {
+      "id": "g005-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué sistema numérico usa coreano para las HORAS?",
+      "answer": "Nativo",
+      "options": [
+        "Nativo",
+        "Sinocoreano",
+        "Cualquiera",
+        "Árabe"
+      ]
+    },
+    {
+      "id": "g005-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «son las siete y media de la mañana» (7:30 A.M.).",
+      "answer": "오전 일곱 시 삼십 분이에요."
+    },
+    {
+      "id": "g005-ex3",
+      "kind": "hangul-writing",
+      "prompt": "Completa con la partícula del momento: 아침 여덟 시______ 밥을 먹어요.",
+      "answer": "에"
+    },
+    {
+      "id": "g005-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «몇 시에 일어나요?»: B: ______ (a las siete de la mañana)",
+      "answer": "아침 일곱 시에 일어나요."
+    },
+    {
+      "id": "g005-ex5",
+      "kind": "hangul-writing",
+      "prompt": "Di «1:50» de la forma natural con 전: ______ 전이에요.",
+      "answer": "두 시 십 분",
+      "hint": "«Faltan diez para las dos»: (2)시 + (10)분 전."
+    }
+  ],
+  "usageNotes": [
+    "오전/오후 literalmente son «antes/después del mediodía», pero 오전 cubre las horas de mañana y 오후 las de tarde.",
+    "La hora «y media» se puede decir 30분 o 삼십 분; «y cuarto» = 십오 분."
+  ]
+}

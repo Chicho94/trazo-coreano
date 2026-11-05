@@ -1,0 +1,169 @@
+{
+  "id": "g-036",
+  "type": "grammar",
+  "title": "Alternativa con verbos: V–거나",
+  "titleKr": "–거나",
+  "level": "beginner",
+  "difficulty": "basic",
+  "prerequisites": [
+    "g-035"
+  ],
+  "source": "Grammar in Use · Beginner U4-02",
+  "bookPage": 123,
+  "audioTrack": 73,
+  "explanation": "–거나 se añade a la raíz de un verbo o adjetivo para expresar una elección entre esa acción y la siguiente; equivale a «o». Normalmente se usa una sola vez para conectar dos verbos o adjetivos, aunque puede conectar tres o más. Con sustantivos se usa (이)나 (ver U3-15), no –거나. Se conjuga el verbo completo al final: 주말에 음악을 듣거나 영화를 볼 거예요 (el futuro va en la última cláusula).",
+  "structure": [
+    {
+      "kr": "V–거나 V",
+      "es": "«V o V»",
+      "glue": "–거나",
+      "result": "보거나 듣다 → 보거나 들어요 (veo o escucho)"
+    },
+    {
+      "kr": "V–거나 V–(으)ㄹ 거예요",
+      "es": "«haré X o Y»",
+      "glue": "–거나 + final conjugada",
+      "result": "테니스를 치거나 수영을 할 거예요 (jugaré al tenis o nadaré)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "아침에 빵을 먹거나 우유를 마셔요.",
+      "es": "Por la mañana como pan o bebo leche."
+    },
+    {
+      "kr": "주말에 음악을 듣거나 영화를 볼 거예요.",
+      "es": "El fin de semana escucharé música o veré una película."
+    },
+    {
+      "kr": "바쁘거나 가방이 무거울 때 택시를 타요.",
+      "es": "Cojo un taxi cuando estoy ocupado o la bolsa es muy pesada."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "이번 주말에 뭐 할 거예요?",
+        "es": "¿Qué harás este fin de semana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "운동을 할 거예요. 테니스를 치거나 수영을 할 거예요.",
+        "es": "Voy a hacer deporte. Jugaré al tenis o nadaré."
+      },
+      {
+        "speaker": "A",
+        "kr": "목이 아파요.",
+        "es": "Me duele la garganta."
+      },
+      {
+        "speaker": "B",
+        "kr": "그럼 생강차를 마시거나 사탕을 드세요.",
+        "es": "Entonces toma té de jengibre o come un caramelo."
+      },
+      {
+        "speaker": "A",
+        "kr": "결혼기념일에 뭐 할 거예요?",
+        "es": "¿Qué harán en vuestro aniversario de boda?"
+      },
+      {
+        "speaker": "B",
+        "kr": "여행을 가거나 외식을 할 거예요.",
+        "es": "Haremos un viaje o cenaremos fuera."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "택시",
+      "es": "taxi",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "생강차",
+      "es": "té de jengibre",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "사탕",
+      "es": "caramelo",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "외식",
+      "es": "comer fuera",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "결혼기념일",
+      "es": "aniversario de boda",
+      "pos": "sustantivo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U3-15",
+      "note": "(이)나 conecta sustantivos con «o»; –거나 conecta verbos y adjetivos"
+    },
+    {
+      "ref": "U4-01",
+      "note": "–고 conecta con «y»; –거나 con «o»"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–거나 se usa para…",
+      "options": [
+        "elegir entre dos verbos/adjetivos («o»)",
+        "conectar sustantivos («o»)",
+        "enumerar acciones («y»)",
+        "dar una razón («porque»)"
+      ],
+      "answer": "elegir entre dos verbos/adjetivos («o»)",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cómo se dice «o» entre dos SUSTANTIVOS?",
+      "options": [
+        "(이)나",
+        "–거나",
+        "–고",
+        "–지만"
+      ],
+      "answer": "(이)나",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 목이 아파요. — 그럼 생강차를 마시___ 사탕을 드세요.",
+      "answer": "그럼 생강차를 마시거나 사탕을 드세요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «El fin de semana escucharé música o veré una película.»",
+      "answer": "주말에 음악을 듣거나 영화를 볼 거예요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Cojo un taxi cuando estoy ocupado o la bolsa es muy pesada»…",
+      "options": [
+        "바쁘거나 가방이 무거울 때 택시를 타요.",
+        "바쁘고 가방이 무거울 때 택시를 타요.",
+        "바쁘지만 가방이 무거울 때 택시를 타요.",
+        "바쁘니까 가방이 무거울 때 택시를 타요."
+      ],
+      "answer": "바쁘거나 가방이 무거울 때 택시를 타요.",
+      "id": "ex-5"
+    }
+  ]
+}

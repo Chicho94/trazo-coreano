@@ -1,0 +1,330 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&family=IBM+Plex+Mono:wght@400;500&family=Noto+Serif+KR:wght@400;600;700&family=Caveat:wght@500;600;700&family=Nanum+Pen+Script&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Papel y tinta — sistema semántico */
+    --paper: #f5f2ef;
+    --paper-warm: #fdfaf6;
+    --ink: #232323;
+    --ink-2: #4a4744;
+    --ink-3: #8c8c8c;
+    --line: #d8d2c9;
+    --line-strong: #232323;
+    --butter: #f2e297;
+    --butter-soft: #f8f0c4;
+    --crimson: #db3356;
+    --crimson-soft: #fdf0f3;
+    --sage: #b0c6b3;
+    --sage-deep: #4f7261;
+    --selection: #b5b3ae;
+    /* Resaltadores de apuntes */
+    --marker-yellow: #f5e07a;
+    --marker-mint: #8fdcc8;
+    --marker-green: #b3e29d;
+    --marker-blue: #a5d3ec;
+    --marker-pink: #f6c8d4;
+    --tape: rgba(143, 220, 200, 0.55);
+
+    --background: 30 14% 95%;
+    --foreground: 0 0% 14%;
+    --card: 36 33% 97%;
+    --card-foreground: 0 0% 14%;
+    --popover: 36 33% 97%;
+    --popover-foreground: 0 0% 14%;
+    --primary: 0 0% 14%;
+    --primary-foreground: 36 33% 97%;
+    --secondary: 51 73% 77%;
+    --secondary-foreground: 0 0% 14%;
+    --muted: 30 10% 90%;
+    --muted-foreground: 30 4% 55%;
+    --accent: 51 73% 77%;
+    --accent-foreground: 0 0% 14%;
+    --destructive: 348 69% 53%;
+    --destructive-foreground: 36 33% 97%;
+    --border: 33 14% 83%;
+    --input: 33 14% 83%;
+    --ring: 0 0% 14%;
+    --radius: 0.375rem;
+  }
+
+  :root[data-theme='jugueton'] {
+    --paper: #f6f2fc;
+    --paper-warm: #fffdfd;
+    --ink: #302448;
+    --ink-2: #514566;
+    --ink-3: #685c7d;
+    --line: #ded6ea;
+    --line-strong: #62458f;
+    --butter: #ffe28a;
+    --butter-soft: #f0e9fc;
+    --crimson: #b73556;
+    --crimson-soft: #fff0f2;
+    --sage: #cfefdd;
+    --sage-deep: #286548;
+    --selection: #e5d9fa;
+    --marker-yellow: #ffe28a;
+    --marker-mint: #b8ead8;
+    --marker-green: #cfefdd;
+    --marker-blue: #c1dcff;
+    --marker-pink: #f6cadd;
+    --tape: rgba(217, 199, 255, 0.72);
+    --background: 270 43% 97%;
+    --foreground: 264 34% 21%;
+    --card: 0 100% 99%;
+    --card-foreground: 264 34% 21%;
+    --popover: 0 100% 99%;
+    --popover-foreground: 264 34% 21%;
+    --primary: 263 34% 21%;
+    --primary-foreground: 0 100% 99%;
+    --secondary: 45 100% 77%;
+    --secondary-foreground: 264 34% 21%;
+    --muted: 270 34% 92%;
+    --muted-foreground: 264 16% 39%;
+    --accent: 270 34% 92%;
+    --accent-foreground: 264 34% 21%;
+    --destructive: 346 53% 46%;
+    --destructive-foreground: 0 100% 99%;
+    --border: 267 29% 87%;
+    --input: 267 29% 87%;
+    --ring: 263 34% 40%;
+    --radius: 1rem;
+  }
+
+  :root[data-theme='noche'] {
+    color-scheme: dark;
+    --paper: #171a29; --paper-warm: #22263a; --ink: #f6f2ff; --ink-2: #ddd6ed; --ink-3: #b7abc9;
+    --line: #49435f; --line-strong: #b8a6da; --butter: #5b4b32; --butter-soft: #353044;
+    --crimson: #ff91a2; --crimson-soft: #462a38; --sage: #294636; --sage-deep: #91ddb3; --selection: #514568;
+    --marker-yellow: #62542e; --marker-mint: #31594b; --marker-green: #3e6042; --marker-blue: #344d67; --marker-pink: #62404e;
+    --tape: rgba(115, 94, 151, 0.42);
+    --background: 231 27% 13%; --foreground: 264 100% 97%; --card: 231 26% 18%; --card-foreground: 264 100% 97%;
+    --popover: 231 26% 18%; --popover-foreground: 264 100% 97%; --primary: 264 100% 97%; --primary-foreground: 231 27% 13%;
+    --secondary: 42 31% 28%; --secondary-foreground: 264 100% 97%; --muted: 232 22% 23%; --muted-foreground: 264 24% 78%;
+    --accent: 258 21% 27%; --accent-foreground: 264 100% 97%; --destructive: 348 100% 78%; --destructive-foreground: 231 27% 13%;
+    --border: 251 17% 32%; --input: 251 17% 32%; --ring: 264 42% 76%; --radius: 0.75rem;
+  }
+
+  :root[data-theme='jardin'] {
+    --paper: #f1f5eb; --paper-warm: #fcfff7; --ink: #263a2e; --ink-2: #465b4d; --ink-3: #637668;
+    --line: #ccd8ca; --line-strong: #456550; --butter: #f0d986; --butter-soft: #e7f0df;
+    --crimson: #ad4253; --crimson-soft: #f8e8ea; --sage: #d4ead6; --sage-deep: #326247; --selection: #d2e1cd;
+    --marker-yellow: #f1df91; --marker-mint: #c1e3d0; --marker-green: #c9e2bb; --marker-blue: #c4dce2; --marker-pink: #efd0d1;
+    --tape: rgba(170, 204, 165, 0.55);
+    --background: 86 29% 94%; --foreground: 141 20% 19%; --card: 80 100% 98%; --card-foreground: 141 20% 19%;
+    --popover: 80 100% 98%; --popover-foreground: 141 20% 19%; --primary: 141 20% 19%; --primary-foreground: 80 100% 98%;
+    --secondary: 47 76% 71%; --secondary-foreground: 141 20% 19%; --muted: 96 25% 88%; --muted-foreground: 138 10% 38%;
+    --accent: 96 25% 88%; --accent-foreground: 141 20% 19%; --destructive: 350 45% 47%; --destructive-foreground: 80 100% 98%;
+    --border: 120 15% 83%; --input: 120 15% 83%; --ring: 141 20% 30%; --radius: 0.75rem;
+  }
+
+  :root[data-theme='oceano'] {
+    --paper: #eef5f8; --paper-warm: #fbfeff; --ink: #19334a; --ink-2: #35556d; --ink-3: #557087;
+    --line: #cedee8; --line-strong: #315e78; --butter: #f3d879; --butter-soft: #dfeef4;
+    --crimson: #b33c58; --crimson-soft: #fae9ed; --sage: #c8eadb; --sage-deep: #21634f; --selection: #c7e2ec;
+    --marker-yellow: #f3e08c; --marker-mint: #a9dfcf; --marker-green: #c5e3bb; --marker-blue: #add6ed; --marker-pink: #efcbd5;
+    --tape: rgba(151, 203, 220, 0.55);
+    --background: 198 39% 95%; --foreground: 206 49% 19%; --card: 192 100% 99%; --card-foreground: 206 49% 19%;
+    --popover: 192 100% 99%; --popover-foreground: 206 49% 19%; --primary: 206 49% 19%; --primary-foreground: 192 100% 99%;
+    --secondary: 47 83% 71%; --secondary-foreground: 206 49% 19%; --muted: 198 38% 89%; --muted-foreground: 205 25% 38%;
+    --accent: 198 38% 89%; --accent-foreground: 206 49% 19%; --destructive: 347 50% 47%; --destructive-foreground: 192 100% 99%;
+    --border: 202 33% 84%; --input: 202 33% 84%; --ring: 202 42% 34%; --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--line);
+  }
+  html {
+    background: var(--paper);
+  }
+  body {
+    background: var(--paper);
+    color: var(--ink);
+    font-family: 'Fraunces', 'Noto Serif KR', serif;
+    font-size: 16px;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  ::selection {
+    background: var(--selection);
+    color: var(--ink);
+  }
+  .kr {
+    font-family: 'Noto Serif KR', 'Fraunces', serif;
+  }
+  .mono {
+    font-family: 'IBM Plex Mono', monospace;
+  }
+  /* Manuscritos de apuntes */
+  .hand {
+    font-family: 'Caveat', cursive;
+    font-weight: 600;
+  }
+  .kr-hand {
+    font-family: 'Nanum Pen Script', 'Noto Serif KR', cursive;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ink);
+    outline-offset: 2px;
+  }
+  /* Scrollbar de papel y tinta */
+  ::-webkit-scrollbar {
+    width: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: var(--ink-3);
+    border-radius: 10px;
+  }
+}
+
+@layer components {
+  /* Botón mono con prefijo "> " al hover (patrón editorial) */
+  .btn-ink {
+    @apply mono inline-flex items-center gap-2 px-4 py-2 text-sm transition-colors duration-200 cursor-pointer;
+    background: var(--ink);
+    color: var(--paper-warm);
+  }
+  .btn-ink:hover {
+    background: var(--ink-2);
+  }
+  .btn-ghost {
+    @apply mono inline-flex items-center gap-2 px-4 py-2 text-sm transition-colors duration-200 cursor-pointer;
+    color: var(--ink);
+    background: transparent;
+    border: 1px solid var(--line-strong);
+  }
+  .btn-ghost:hover {
+    background: var(--butter);
+  }
+  .link-prefix {
+    @apply mono text-sm cursor-pointer transition-colors duration-200;
+    color: var(--ink);
+  }
+  .link-prefix:hover::before {
+    content: '> ';
+  }
+  /* Tarjeta de papel con borde de tinta 1px */
+  .paper-card {
+    background: var(--paper-warm);
+    border: 1px solid var(--line-strong);
+  }
+  .eyebrow {
+    @apply mono uppercase;
+    font-size: 11px;
+    letter-spacing: 0.14em;
+    color: var(--ink-3);
+  }
+
+  :root[data-theme='jugueton'] .paper-card {
+    border-radius: 1rem;
+    border-color: var(--line);
+  }
+  :root[data-theme='jugueton'] .btn-ink,
+  :root[data-theme='jugueton'] .btn-ghost {
+    border-radius: 999px;
+  }
+  :root[data-theme='jugueton'] .btn-ink {
+    box-shadow: 0 3px 10px rgba(48, 36, 72, 0.16);
+  }
+  :root[data-theme='jugueton'] .taped::before {
+    border: 0;
+  }
+  :root[data-theme='noche'] .paper-card,
+  :root[data-theme='jardin'] .paper-card,
+  :root[data-theme='oceano'] .paper-card {
+    border-color: var(--line);
+    border-radius: var(--radius);
+  }
+  :root[data-theme='noche'] .btn-ink { box-shadow: 0 3px 14px rgba(0, 0, 0, 0.28); }
+  .theme-picker > summary { user-select: none; }
+  .theme-picker[open] > summary { border-color: var(--line-strong); }
+  .theme-picker-menu { box-shadow: 0 12px 30px rgba(25, 35, 45, 0.18); }
+}
+
+@layer utilities {
+  .fade-in-up {
+    animation: fadeInUp 0.35s cubic-bezier(0, 0.25, 0.25, 1) both;
+  }
+  .stagger-1 { animation-delay: 60ms; }
+  .stagger-2 { animation-delay: 120ms; }
+  .stagger-3 { animation-delay: 180ms; }
+  .stagger-4 { animation-delay: 240ms; }
+
+  /* Subrayado de resaltador (resalta la mitad inferior del texto) */
+  .hl {
+    background: linear-gradient(transparent 52%, var(--marker-yellow) 52% 94%, transparent 94%);
+    padding: 0 0.1em;
+  }
+  .hl-mint {
+    background: linear-gradient(transparent 52%, var(--marker-mint) 52% 94%, transparent 94%);
+    padding: 0 0.1em;
+  }
+  .hl-green {
+    background: linear-gradient(transparent 52%, var(--marker-green) 52% 94%, transparent 94%);
+    padding: 0 0.1em;
+  }
+  .hl-blue {
+    background: linear-gradient(transparent 52%, var(--marker-blue) 52% 94%, transparent 94%);
+    padding: 0 0.1em;
+  }
+  .hl-pink {
+    background: linear-gradient(transparent 52%, var(--marker-pink) 52% 94%, transparent 94%);
+    padding: 0 0.1em;
+  }
+
+  /* Cinta adhesiva sobre tarjetas de apuntes */
+  .taped {
+    position: relative;
+  }
+  .taped::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    width: 88px;
+    height: 22px;
+    transform: translateX(-50%) rotate(-2deg);
+    background: var(--tape);
+    border-left: 1px dashed rgba(35, 35, 35, 0.25);
+    border-right: 1px dashed rgba(35, 35, 35, 0.25);
+    pointer-events: none;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fade-in-up {
+    animation: none;
+  }
+  * {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+html[data-theme='jugueton'] input::placeholder,
+html[data-theme='jugueton'] textarea::placeholder {
+  color: var(--ink-3);
+  opacity: 1;
+}
+
+html[data-theme='noche'] input::placeholder,
+html[data-theme='noche'] textarea::placeholder { color: var(--ink-3); opacity: 1; }

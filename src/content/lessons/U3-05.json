@@ -1,0 +1,55 @@
+{
+  "id": "g-019",
+  "type": "grammar",
+  "title": "Posesivo: 의",
+  "level": "beginner",
+  "prerequisites": ["g-018"],
+  "source": "Grammar in Use · Beginner U3-05",
+  "titleKr": "N의",
+  "explanation": "Partícula posesiva «de»: une poseedor y posesión, 리처드의 어머니 «la madre de Richard». Suena [의] o [에]; en habla coloquial suele omitirse: 우리 선생님 = 우리의 선생님. Con pronombres se funde: 나의→내, 저의→제, 너의→네: 제 이름은 요코입니다. Con grupos propios (familia, empresa, país) se prefiere 우리/저희 en vez de 나/저: 우리 집, 우리 회사; el país siempre es 우리나라, nunca 저희 나라.",
+  "examples": [
+    { "kr": "이것은 웨슬리의 책이에요.", "es": "Esto es el libro de Wesley." },
+    { "kr": "제 이름은 요코입니다.", "es": "Mi nombre es Yoko." },
+    { "kr": "우리 어머니는 선생님이에요.", "es": "Mi madre es profesora." }
+  ],
+  "structure": [
+    { "kr": "리처드의 어머니", "es": "el poseedor + 의", "glue": "리처드 + 의", "result": "리처드의 어머니" },
+    { "kr": "제 이름", "es": "pronombre fusionado", "glue": "나의→내 / 저의→제 / 너의→네", "result": "제 이름은 요코입니다" },
+    { "kr": "우리 집", "es": "grupo propio: 우리", "glue": "우리 + (의) + sustantivo", "result": "우리 회사, 우리나라" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "이것은 누구의 우산이입니까?", "es": "¿De quién es este paraguas?" },
+      { "speaker": "B", "kr": "재준 씨의 우산입니다.", "es": "Es el paraguas de Jaejun." },
+      { "speaker": "A", "kr": "이분은 누구예요?", "es": "¿Quién es esta persona?" },
+      { "speaker": "B", "kr": "제이슨 씨의 어머니예요.", "es": "Es la madre de Jason." },
+      { "speaker": "A", "kr": "이름이 뭐예요?", "es": "¿Cómo te llamas?" },
+      { "speaker": "B", "kr": "제 이름은 이민우예요.", "es": "Me llamo Lee Minu." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "우산", "es": "paraguas", "pos": "sustantivo", "fromExample": true },
+    { "kr": "이름", "es": "nombre", "pos": "sustantivo", "fromExample": true },
+    { "kr": "가족", "es": "familia", "pos": "sustantivo", "fromExample": false },
+    { "kr": "우리", "es": "nuestro (grupo propio)", "pos": "pronombre", "fromExample": true },
+    { "kr": "나라", "es": "país", "pos": "sustantivo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "GR-01", "note": "이다/아니다 para decir de quién es algo: 재준 씨 우산이에요." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 78,
+  "audioTrack": 40,
+  "items": [
+    { "id": "g019-ex1", "kind": "multiple-choice", "prompt": "¿Cómo se dice «la madre de Richard»?", "answer": "리처드의 어머니", "options": ["리처드의 어머니", "리처드에 어머니", "리처드가 어머니", "리처드는 어머니"] },
+    { "id": "g019-ex2", "kind": "hangul-writing", "prompt": "Escribe «mi nombre es Yoko» (forma humilde).", "answer": "제 이름은 요코입니다." },
+    { "id": "g019-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es la forma correcta de «mi (país)»?", "answer": "우리나라", "options": ["우리나라", "저희 나라", "내 나라의", "제의 나라"] },
+    { "id": "g019-ex4", "kind": "dialogue-completion", "prompt": "A: «이것은 누구의 우산이입니까?». B: es el paraguas de 재준.", "answer": "재준 씨의 우산입니다." },
+    { "id": "g019-ex5", "kind": "multiple-choice", "prompt": "En habla coloquial, «우리의 선생님» suele decirse…", "answer": "우리 선생님", "options": ["우리 선생님", "우리의의 선생님", "우리에 선생님", "우리가 선생님"] }
+  ],
+  "usageNotes": [
+    "내/제/네 se escriben sin 의: 내 책, 제 친구.",
+    "우리 집/우리 회사/우리 학교/우리나라: se habla de «lo nuestro» aunque el oyente no sea del grupo.",
+    "Para mostrar respeto al oyente se usa 저희: 저희 어머니… pero nunca para el país."
+  ]
+}

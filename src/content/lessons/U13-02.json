@@ -1,0 +1,147 @@
+{
+  "id": "g-072",
+  "type": "grammar",
+  "title": "V–(으)ㄹ게요",
+  "titleKr": "제가 전화 받을게요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-071"
+  ],
+  "source": "Grammar in Use · Beginner U13-02",
+  "bookPage": 225,
+  "audioTrack": 145,
+  "difficulty": "core",
+  "explanation": "–(으)ㄹ게요 expresa una decisión o intención del hablante dirigida a otra persona, casi como una promesa («lo haré / te lo prometo»), y también se usa al prometer algo conjunto. Es de uso coloquial, sobre todo entre personas cercanas. Solo se usa con verbos que expresan la voluntad del sujeto (✗오늘 오후에는 바람이 불게요), solo con sujeto en primera persona (✗부디 씨가 저녁에 전화할게요 → 할 거예요) y nunca en preguntas (✗이제 늦지 않을게요? → 않을 거예요?). Tampoco se usa con adjetivos (✗저는 이제부터 날씬할게요).",
+  "structure": [
+    {
+      "kr": "가다 + ㄹ게요",
+      "es": "ir",
+      "glue": "+",
+      "result": "갈게요"
+    },
+    {
+      "kr": "찾다 + 을게요",
+      "es": "buscar",
+      "glue": "+",
+      "result": "찾을게요"
+    },
+    {
+      "kr": "끊다 + 을게요",
+      "es": "cortar",
+      "glue": "+",
+      "result": "끊을게요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "제가 전화 받을게요.",
+      "es": "Yo contesto el teléfono."
+    },
+    {
+      "kr": "죄송합니다. 일이 있어서 먼저 갈게요.",
+      "es": "Lo siento. Tengo trabajo, así que me voy ahora."
+    },
+    {
+      "kr": "저녁에 전화할게요.",
+      "es": "Te llamaré por la tarde."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "제 책 가지고 왔어요?",
+        "es": "¿Trajiste mi libro?"
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 잊어버렸어요. 내일은 꼭 가지고 올게요.",
+        "es": "Lo siento, lo olvidé. Mañana lo traigo sin falta."
+      },
+      {
+        "speaker": "A",
+        "kr": "에릭 씨, 카일리 씨의 이메일 주소 아세요?",
+        "es": "Eric, ¿conoces la dirección de correo de Kylie?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 알아요. 제가 종이에 써 드릴게요.",
+        "es": "Sí, la sé. Te la escribo en un papel."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "전화 받다",
+      "es": "contestar el teléfono",
+      "pos": "verb phrase",
+      "fromExample": true
+    },
+    {
+      "kr": "잊어버리다",
+      "es": "olvidar",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "주소",
+      "es": "dirección",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Diferencia con –겠어요 ①: ambos expresan intención en primera persona; –(으)ㄹ게요 se dirige al oyente como compromiso («te prometo que…»), mientras –겠어요 es una declaración de voluntad más general."
+  ],
+  "differenceNote": "–(으)ㄹ게요 vs –(으)ㄹ 거예요: con –ㄹ게요 existe relación con el oyente y la intención se expresa teniéndolo en cuenta (A: 몸에 안 좋으니까 담을 피우지 마세요. → B: 네, 담을 안 피울게요); con –ㄹ 거예요 la intención se expresa de forma unidireccional, sin relación con el oyente (A: 이제부터 담을 안 피울 거예요).",
+  "seeAlso": [
+    {
+      "ref": "g-071",
+      "note": "–겠어요 ①: intención o voluntad del hablante"
+    },
+    {
+      "ref": "g-073",
+      "note": "–(으)ㄹ래요? ②: intención con énfasis en el plan"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Yo contesto el teléfono.»",
+      "options": [
+        "제가 전화 받을게요.",
+        "제가 전화 받겠어요.",
+        "제가 전화 받아요.",
+        "전화를 받으세요."
+      ],
+      "answer": "제가 전화 받을게요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es incorrecta?",
+      "options": [
+        "부디 씨가 저녁에 전화할게요.",
+        "저는 저녁에 전화할게요.",
+        "부디 씨가 저녁에 전화할 거예요.",
+        "저는 저녁에 전화할 거예요."
+      ],
+      "answer": "부디 씨가 저녁에 전화할게요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —책을 안 가져왔어요? —미안해요. 내일은 꼭 가지고 ___ .",
+      "answer": "올게요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "죄송합니다. 일이 있어서 먼저 갈게요.",
+      "es": "Lo siento. Tengo trabajo, así que me voy ahora.",
+      "id": "ex-4",
+      "prompt": "죄송합니다. 일이 있어서 먼저 갈게요.",
+      "answer": "Lo siento. Tengo trabajo, así que me voy ahora."
+    }
+  ]
+}

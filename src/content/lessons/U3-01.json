@@ -1,0 +1,54 @@
+{
+  "id": "g-015",
+  "type": "grammar",
+  "title": "Sujeto: 이/가",
+  "level": "beginner",
+  "prerequisites": ["g-014"],
+  "source": "Grammar in Use · Beginner U3-01",
+  "titleKr": "N이/가",
+  "explanation": "Marcador del SUJETO: se añade al sustantivo que realiza la acción o del que se dice algo. Tras vocal va 가, tras consonante 이: 날씨가 좋아요 «hace buen tiempo», 선생님이 키가 커요. También enfatiza el sujeto que responde a 누가 «quién»: 준호 씨가 음식을 준비할 거예요 «la que lo prepara es Junho». Ojo: 나+가→내가, 저+가→제가, 누구+가→누가.",
+  "examples": [
+    { "kr": "날씨가 좋아요.", "es": "Hace buen tiempo." },
+    { "kr": "누가 왔어요? / 요코 씨가 왔어요.", "es": "¿Quién ha llegado? / Ha llegado Yoko." },
+    { "kr": "엿날에 공주가 있었어요.", "es": "Había una vez una princesa." }
+  ],
+  "structure": [
+    { "kr": "날씨가", "es": "sujeto termina en vocal", "glue": "날씨 + 가", "result": "날씨가 좋아요" },
+    { "kr": "선생님이", "es": "sujeto termina en consonante", "glue": "선생님 + 이", "result": "선생님이 키가 커요" },
+    { "kr": "내가 / 제가 / 누가", "es": "combinaciones especiales", "glue": "나+가, 저+가, 누구+가", "result": "내가 할게요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "누가 제이슨 씨예요?", "es": "¿Cuál es Jason?" },
+      { "speaker": "B", "kr": "저 사람이 제이슨 씨예요.", "es": "Ese de ahí es Jason." },
+      { "speaker": "A", "kr": "어디가 아파요?", "es": "¿Qué te duele?" },
+      { "speaker": "B", "kr": "배가 아파요.", "es": "Me duele la barriga." },
+      { "speaker": "A", "kr": "넥타이가 멋있어요.", "es": "Tu corbata es bonita." },
+      { "speaker": "B", "kr": "고맙습니다.", "es": "Gracias." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "날씨", "es": "tiempo (meteorológico)", "pos": "sustantivo", "fromExample": true },
+    { "kr": "누가", "es": "quién (sujeto)", "pos": "pronombre", "fromExample": true },
+    { "kr": "배", "es": "barriga", "pos": "sustantivo", "fromExample": true },
+    { "kr": "넥타이", "es": "corbata", "pos": "sustantivo", "fromExample": true },
+    { "kr": "준비하다", "es": "preparar", "pos": "verbo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "U3-02", "note": "은/는 marca el TEMA de la oración; 이/가 marca el sujeto gramatical." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 68,
+  "audioTrack": 32,
+  "items": [
+    { "id": "g015-ex1", "kind": "multiple-choice", "prompt": "¿Qué partícula va tras una palabra que termina en vocal para marcar el sujeto?", "answer": "가", "options": ["가", "이", "를", "는"] },
+    { "id": "g015-ex2", "kind": "hangul-writing", "prompt": "Escribe «hace buen tiempo».", "answer": "날씨가 좋아요." },
+    { "id": "g015-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es la forma correcta de «yo» como sujeto enfatizado?", "answer": "내가", "options": ["내가", "나를", "내는", "나의"] },
+    { "id": "g015-ex4", "kind": "dialogue-completion", "prompt": "A pregunta «누가 왔어요?». B: ha llegado Yoko (요코).", "answer": "요코 씨가 왔어요." },
+    { "id": "g015-ex5", "kind": "multiple-choice", "prompt": "Completa el sujeto: 선생님______ 키가 커요.", "answer": "이", "options": ["이", "가", "을", "와"] }
+  ],
+  "usageNotes": [
+    "En respuestas a 누가, 이/가 es obligatorio porque se destaca el sujeto.",
+    "내가/제가/누가 se aprenden como bloques fijos."
+  ]
+}

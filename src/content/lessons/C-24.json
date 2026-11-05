@@ -1,0 +1,141 @@
+{
+  "id": "c-024",
+  "type": "conversation",
+  "title": "Pedir y dar direcciones",
+  "titleKr": "길 찾기",
+  "level": "beginner",
+  "prerequisites": [
+    "c-023"
+  ],
+  "source": "King Sejong 2 · U5",
+  "bookPage": 54,
+  "explanation": "Para pedir direcciones: «어디에 있어요?» (¿dónde está?), «어떻게 가요?» (¿cómo llego?). Las indicaciones usan «-으로 가세요» (gire hacia), «-을/를 걸너서» (cruza), «똑바로 가세요» (sigue recto) y «-쯤» (aproximadamente).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "타완",
+        "kr": "우리 집은 세종아파트 5동 301호예요.",
+        "es": "Mi dirección es Apartamento Sejong 5, departamento 301."
+      },
+      {
+        "speaker": "로라",
+        "kr": "세종아파트요?",
+        "es": "¿Apartamento Sejong?"
+      },
+      {
+        "speaker": "타완",
+        "kr": "네. 세종아파트는 학교 근처에 있어요. 학교 앞에서 길을 걸너서 왼쪽으로 쭉 오세요.",
+        "es": "Sí. Está cerca de la escuela. Cruza la calle frente a la escuela y gira a la izquierda."
+      },
+      {
+        "speaker": "로라",
+        "kr": "길을 걸러요?",
+        "es": "¿Que cruce la calle?"
+      },
+      {
+        "speaker": "타완",
+        "kr": "네. 길을 걸너서 왼쪽으로 오세요. 한국아파트를 지나서 200미터쯤 오세요. 그러면 세종아파트 5동이 있어요.",
+        "es": "Sí, cruza la calle y gira a la izquierda. Sigue caminando unos 200 metros pasando el Apartamento Hanguk. Entonces verás el edificio 5 del Apartamento Sejong."
+      },
+      {
+        "speaker": "로라",
+        "kr": "네. 근처에 가서 전화할게요.",
+        "es": "Entendido. Te llamaré cuando esté cerca de tu casa."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "길",
+      "es": "calle / camino"
+    },
+    {
+      "kr": "길을 찾다",
+      "es": "buscar el camino / orientarse"
+    },
+    {
+      "kr": "왼쪽",
+      "es": "izquierda"
+    },
+    {
+      "kr": "오른쪽",
+      "es": "derecha"
+    },
+    {
+      "kr": "걸너다",
+      "es": "cruzar"
+    },
+    {
+      "kr": "지나다",
+      "es": "pasar (por)"
+    },
+    {
+      "kr": "근처",
+      "es": "cerca / alrededores"
+    },
+    {
+      "kr": "똑바로",
+      "es": "recto / directamente"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "학교 앞에서 길을 ___ 왼쪽으로 가세요. (Cruza la calle frente a la escuela y gira a la izquierda.)",
+      "answer": "걸너서"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U5: ¿qué debe hacer 로라 después de cruzar la calle?",
+      "answer": "왼쪽으로 가세요",
+      "options": [
+        "왼쪽으로 가세요",
+        "오른쪽으로 가세요",
+        "똑바로 가세요",
+        "돌아가세요"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «한국아파트를 지나서 200미터쯤 오세요»?",
+      "answer": "Camina unos 200 metros pasando el Apartamento Hanguk.",
+      "options": [
+        "Camina unos 200 metros pasando el Apartamento Hanguk.",
+        "Camina 200 metros hasta el Apartamento Hanguk.",
+        "El Apartamento Hanguk está a 200 metros.",
+        "Pasa por el Apartamento Hanguk y vuelve."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Pregunta cómo llegar a la estación de metro.",
+      "answer": "지하철역이 어디에 있어요?"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la dirección correcta: «sigue recto y gira a la derecha»?",
+      "answer": "똑바로 가세요. 그리고 오른쪽으로 가세요.",
+      "options": [
+        "똑바로 가세요. 그리고 오른쪽으로 가세요.",
+        "오른쪽으로 가세요. 그리고 똑바로 가세요.",
+        "왼쪽으로 가세요. 오른쪽으로 가세요.",
+        "똑바로 가지 마세요."
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-023",
+      "note": "교통 — medios de transporte"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

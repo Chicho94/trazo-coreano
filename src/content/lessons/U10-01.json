@@ -1,0 +1,146 @@
+{
+  "id": "g-062",
+  "type": "grammar",
+  "title": "V–아/어 주세요, V–아/어 주시겠어요?",
+  "titleKr": "문 좀 닫아 주세요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-061"
+  ],
+  "source": "Grammar in Use · Beginner U10-01",
+  "bookPage": 198,
+  "audioTrack": 125,
+  "difficulty": "basic",
+  "explanation": "–아/어 주세요 expresa una petición («hazme el favor de…») y corresponde al 'please' inglés. –아/어 주시겠어요? es aún más cortés («¿me haría el favor de…?»). Si la persona que recibe la acción es de mayor estatus, se usa –아/어 드리세요. Raíz en ㅏ o ㅗ → –아 주세요; otras vocales → –어 주세요; verbos en 하다 → –해 주세요/주시겠어요?.",
+  "structure": [
+    {
+      "kr": "앉다 + 아 주세요",
+      "es": "sentarse",
+      "glue": "+",
+      "result": "앉아 주세요"
+    },
+    {
+      "kr": "찍다 + 어 주시겠어요",
+      "es": "sacar (foto)",
+      "glue": "+",
+      "result": "찍어 주시겠어요?"
+    },
+    {
+      "kr": "청소하다 + 해 드리세요",
+      "es": "limpiar",
+      "glue": "+",
+      "result": "청소해 드리세요"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "문 좀 닫아 주세요.",
+      "es": "Cierra la puerta, por favor."
+    },
+    {
+      "kr": "사진 좀 찍어 주시겠어요?",
+      "es": "¿Nos sacaría una foto, por favor?"
+    },
+    {
+      "kr": "자리를 안내해 드리세요.",
+      "es": "Acompáñela a su asiento, por favor."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "저 좀 도와주시겠어요?",
+        "es": "Disculpe, ¿me ayudaría un momento?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 뭘 도와 드릴까요?",
+        "es": "Claro, ¿en qué le ayudo?"
+      },
+      {
+        "speaker": "A",
+        "kr": "왕단 씨, 이 문법 좀 가르쳐 주세요.",
+        "es": "Wang Dan, enséñame esta gramática, por favor."
+      },
+      {
+        "speaker": "B",
+        "kr": "미안해요. 저도 잘 몰라요.",
+        "es": "Lo siento. Yo tampoco la entiendo bien."
+      },
+      {
+        "speaker": "A",
+        "kr": "미국 회사에 이메일을 보내야 해요. 이것 좀 영어로 번역해 주시겠어요?",
+        "es": "Tengo que mandar un correo a una empresa de EE. UU. ¿Me traduciría esto al inglés?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 그럴게요.",
+        "es": "Sí, claro que sí."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "안내하다",
+      "es": "acompañar, guiar",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "수리하다",
+      "es": "reparar",
+      "pos": "verb",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Para ofrecer una acción a alguien de mayor estatus se usa –아/어 드리겠습니다 en lugar de –아/어 주겠습니다."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-063",
+      "note": "–아/어 줄게요 / 줄까요?: ofrecer ayuda al hablante"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Cierra la puerta, por favor.»",
+      "options": [
+        "문 좀 닫아 주세요.",
+        "문 좀 닫어 주세요.",
+        "문 좀 닫아 주시겠어요.",
+        "문 좀 닫게 주세요."
+      ],
+      "answer": "문 좀 닫아 주세요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la forma más cortés de pedir una foto?",
+      "options": [
+        "사진 좀 찍어 주시겠어요?",
+        "사진 좀 찍어 주세요.",
+        "사진 좀 찍어.",
+        "사진을 찍읍시다."
+      ],
+      "answer": "사진 좀 찍어 주시겠어요?",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa con 주세요/드리세요: 자리를 안내해 ___ . (el receptor es de mayor estatus)",
+      "answer": "드리세요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "사진 좀 찍어 주시겠어요?",
+      "es": "¿Nos sacaría una foto, por favor?",
+      "id": "ex-4",
+      "prompt": "사진 좀 찍어 주시겠어요?",
+      "answer": "¿Nos sacaría una foto, por favor?"
+    }
+  ]
+}

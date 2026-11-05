@@ -1,0 +1,165 @@
+{
+  "id": "g-052",
+  "type": "grammar",
+  "title": "Prohibición cortés: V–지 마세요",
+  "titleKr": "–지 마세요",
+  "level": "beginner",
+  "difficulty": "core",
+  "prerequisites": [
+    "g-051"
+  ],
+  "source": "Grammar in Use · Beginner U7-02",
+  "bookPage": 169,
+  "audioTrack": 105,
+  "explanation": "–지 마세요 es la forma negativa de –(으)세요: se usa para pedir, persuadir u ordenar al oyente que NO haga algo; equivale a «por favor, no hagas…». Se añade –지 마세요 a la raíz del verbo (가다 → 가지 마세요). La forma formal es –지 마십시오. Solo se usa con verbos: ✗변호사이지 마세요 ✓슬퍼하지 마세요 (los adjetivos pasan a forma verbal).",
+  "structure": [
+    {
+      "kr": "V–지 마세요",
+      "es": "«no hagas V»",
+      "glue": "–지 마세요",
+      "result": "먹다 → 먹지 마세요 (no comas)"
+    },
+    {
+      "kr": "V–지 마십시오",
+      "es": "forma formal",
+      "glue": "–지 마십시오",
+      "result": "운동하지 마십시오"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "술을 마시지 마세요.",
+      "es": "No beba alcohol, por favor."
+    },
+    {
+      "kr": "전화하지 마세요.",
+      "es": "No use el teléfono, por favor."
+    },
+    {
+      "kr": "수업 시간에 자지 마세요.",
+      "es": "No duerma durante la clase."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "버스를 탈까요?",
+        "es": "¿Cojo el autobús?"
+      },
+      {
+        "speaker": "B",
+        "kr": "길이 막히니까 버스를 타지 마세요. 지하철을 타세요.",
+        "es": "Hay mucho tráfico, así que no coja el autobús. Coja el metro."
+      },
+      {
+        "speaker": "A",
+        "kr": "이 영화 어때요? 재미있어요?",
+        "es": "¿Qué tal esta película? ¿Es divertida?"
+      },
+      {
+        "speaker": "B",
+        "kr": "이 영화를 보지 마세요. 재미없어요.",
+        "es": "No vea esta película. Es aburrida."
+      },
+      {
+        "speaker": "A",
+        "kr": "음악을 너무 크게 듣지 마세요. 귀에 안 좋아요.",
+        "es": "No escuche la música tan alta. Es malo para los oídos."
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 알겠어요.",
+        "es": "Vale, entendido."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "술",
+      "es": "alcohol",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "재미없다",
+      "es": "ser aburrido",
+      "pos": "adjetivo",
+      "fromExample": false
+    },
+    {
+      "kr": "크게",
+      "es": "en voz alta / fuerte",
+      "pos": "adverbio",
+      "fromExample": false
+    },
+    {
+      "kr": "귀",
+      "es": "oído",
+      "pos": "sustantivo",
+      "fromExample": false
+    },
+    {
+      "kr": "막히다",
+      "es": "atascarse / estar congestionado",
+      "pos": "verbo",
+      "fromExample": false
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "U7-01",
+      "note": "–(으)세요 es la petición afirmativa; –지 마세요 la negativa"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "–지 마세요 equivale a…",
+      "options": [
+        "«por favor, no hagas…»",
+        "«por favor, haz…»",
+        "«debes…»",
+        "«puedes…»"
+      ],
+      "answer": "«por favor, no hagas…»",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta?",
+      "options": [
+        "슬퍼하지 마세요.",
+        "슬프지 마세요.",
+        "슬픈지 마세요.",
+        "슬픔이지 마세요."
+      ],
+      "answer": "슬퍼하지 마세요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "— 이 영화 어때요? — 이 영화를 보___ . 재미없어요.",
+      "answer": "이 영화를 보지 마세요.",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "prompt": "Traduce: «No duerma durante la clase.»",
+      "answer": "수업 시간에 자지 마세요.",
+      "id": "ex-4"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Qué forma es más formal que –지 마세요?",
+      "options": [
+        "–지 마십시오",
+        "–지 마",
+        "–지 말아요",
+        "–지 않아요"
+      ],
+      "answer": "–지 마십시오",
+      "id": "ex-5"
+    }
+  ]
+}

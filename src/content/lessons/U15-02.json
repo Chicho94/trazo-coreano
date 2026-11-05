@@ -1,0 +1,157 @@
+{
+  "id": "g-077",
+  "type": "grammar",
+  "title": "V–(으)려고",
+  "titleKr": "살을 빼려고 매일 세 시간씩 운동을 해요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-076"
+  ],
+  "source": "Grammar in Use · Beginner U15-02",
+  "bookPage": 240,
+  "audioTrack": 155,
+  "difficulty": "core",
+  "explanation": "–(으)려고 expresa la intención o plan del hablante: indica que hará lo dicho en la segunda cláusula para lograr lo dicho en la primera («(para) a / con la intención de»). Raíz en vocal o ㄹ → –려고; raíz en consonante → –으려고. Es la forma que sustituye a –(으)러 cuando el segundo verbo no es 가다/오다/다니다.",
+  "structure": [
+    {
+      "kr": "보다 + 려고",
+      "es": "ver",
+      "glue": "+",
+      "result": "볼려고"
+    },
+    {
+      "kr": "먹다 + 으려고",
+      "es": "comer",
+      "glue": "+",
+      "result": "먹으려고"
+    },
+    {
+      "kr": "찾다 + 으려고",
+      "es": "buscar",
+      "glue": "+",
+      "result": "찾으려고"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "살을 빼려고 매일 세 시간씩 운동을 해요.",
+      "es": "Hago tres horas de ejercicio al día para adelgazar."
+    },
+    {
+      "kr": "아내에게 주려고 선물을 샀어요.",
+      "es": "Compré un regalo para dárselo a mi mujer."
+    },
+    {
+      "kr": "잠을 자지 않으려고 커피를 5잔이나 마셨어요.",
+      "es": "Me tomé hasta cinco cafés para no quedarme dormido."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "정아 씨, 요즘 학원에 다녀요?",
+        "es": "Jeonga, ¿acudes a una academia estos días?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 컴퓨터를 배우려고 학원에 다니고 있어요.",
+        "es": "Sí, voy a una academia para aprender informática."
+      },
+      {
+        "speaker": "A",
+        "kr": "아까 만났는데 왜 또 전화했어요?",
+        "es": "Nos vimos hace un rato, ¿por qué llamas otra vez?"
+      },
+      {
+        "speaker": "B",
+        "kr": "당신 목소리를 들으려고 전화했어요.",
+        "es": "Llamé para oír tu voz."
+      },
+      {
+        "speaker": "A",
+        "kr": "자려고 누웠는데 잠이 안 와요.",
+        "es": "Me acosté para dormir, pero no me llega el sueño."
+      },
+      {
+        "speaker": "B",
+        "kr": "그러면 따뜻한 우유를 한 잔 마셔 보세요.",
+        "es": "Entonces prueba a tomarte un vaso de leche caliente."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "빼다",
+      "es": "quitar, perder (peso)",
+      "pos": "verb",
+      "fromExample": true
+    },
+    {
+      "kr": "선물",
+      "es": "regalo",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "이유",
+      "es": "razón, motivo",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–(으)려고 se enfoca en la intención del hablante; si la acción ya se está realizando en el momento de hablar, suena menos natural que –려는 중이다/–고 있다. Compare con –기 위해(서), más formal."
+  ],
+  "differenceNote": "–(으)러 vs –(으)려고: (1) –(으)러 solo va con verbos de movimiento (가다, 오다, 다니다, 올라가다, 나가다): 친구를 만나러 커피숍에 가요 ✓, ✗친구를 만나러 커피숍에서 친구를 기다려요; –(으)려고 va con todos los verbos. (2) Tras –(으)러 pueden usarse presente, pasado y futuro (갈 거예요); tras –(으)려고 el futuro suena extraño (✗갈 거예요). (3) –(으)ㅂ시다/–(으)세요 combinan con –(으)러 (밥을 먹으러 식당에 갑시다 ✓) pero suenan raros con –(으)려고.",
+  "seeAlso": [
+    {
+      "ref": "g-076",
+      "note": "–(으)러 가다/오다: ir/venir a hacer algo"
+    },
+    {
+      "ref": "g-078",
+      "note": "–(으)려고 하다: pensar / estar a punto de"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Hago tres horas de ejercicio al día para adelgazar.»",
+      "options": [
+        "살을 빼려고 매일 세 시간씩 운동을 해요.",
+        "살을 빼러 매일 세 시간씩 운동을 해요.",
+        "살을 빼고 매일 세 시간씩 운동을 해요.",
+        "살을 빼서 매일 세 시간씩 운동을 해요."
+      ],
+      "answer": "살을 빼려고 매일 세 시간씩 운동을 해요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Compré un regalo para dárselo a mi mujer.»",
+      "options": [
+        "아내에게 주려고 선물을 샀어요.",
+        "아내에게 주러 선물을 샀어요.",
+        "아내에게 주고 선물을 샀어요.",
+        "아내에게 주어 선물을 샀어요."
+      ],
+      "answer": "아내에게 주려고 선물을 샀어요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 잠을 자지 않으___ 커피를 마셨어요.",
+      "answer": "으려고",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "아내에게 주려고 선물을 샀어요.",
+      "es": "Compré un regalo para dárselo a mi mujer.",
+      "id": "ex-4",
+      "prompt": "아내에게 주려고 선물을 샀어요.",
+      "answer": "Compré un regalo para dárselo a mi mujer."
+    }
+  ]
+}

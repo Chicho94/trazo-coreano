@@ -1,0 +1,193 @@
+{
+  "id": "g-088",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Modificador de sustantivo –(으)ㄴ/–는/–(으)ㄹ N",
+  "titleKr": "관형형",
+  "bookPage": 272,
+  "audioTrack": 177,
+  "source": "Grammar in Use · Beginner U18-01",
+  "prerequisites": [
+    "g-087"
+  ],
+  "explanation": "Patrón añadido a adjetivos y verbos para que funcionen como modificadores de sustantivos; equivale al 'que/que es que' en español. Para adjetivos en presente y verbos en pasado se añade –(으)ㄴ a la raíz; para verbos en presente, –는; para verbos en futuro, –(으)ㄹ. Formas negativas: adjetivos –지 않은, verbos –지 않는.",
+  "structure": [
+    {
+      "kr": "예쁜 가방을 사고 싶어요",
+      "glue": "예쁘다 + –(으)ㄴ → 예쁜",
+      "result": "Quiero comprar un bolso bonito",
+      "es": "Quiero comprar un bolso bonito"
+    },
+    {
+      "kr": "소파에서 자는 사람이 누구예요?",
+      "glue": "자다 + –는 → 자는",
+      "result": "¿Quién es la persona que duerme en el sofá?",
+      "es": "¿Quién es la persona que duerme en el sofá?"
+    },
+    {
+      "kr": "먹을 음식이 뭐예요?",
+      "glue": "먹다 + –(으)ㄹ → 먹을",
+      "result": "¿Cuál es la comida que vamos a comer?",
+      "es": "¿Cuál es la comida que vamos a comer?"
+    },
+    {
+      "kr": "읽은 책",
+      "glue": "읽다 + –(으)ㄴ (pasado)",
+      "result": "el libro que leí",
+      "es": "el libro que leí"
+    },
+    {
+      "kr": "만든 요리",
+      "glue": "만들다 → 만든 (irregular ㄹ)",
+      "result": "la comida que hizo",
+      "es": "la comida que hizo"
+    },
+    {
+      "kr": "공부하는 사람",
+      "glue": "공부하다 + –는",
+      "result": "la persona que estudia",
+      "es": "la persona que estudia"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "지금 커피를 마시는 사람이 누구예요?",
+      "es": "¿Quién es la persona que está tomando café ahora?"
+    },
+    {
+      "kr": "어제 간 식당이 어땠어요?",
+      "es": "¿Cómo estaba el restaurante al que fuiste ayer?"
+    },
+    {
+      "kr": "재미있는 영화를 좋아해요",
+      "es": "Me gustan las películas que son divertidas"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "어떤 영화를 좋아해요?",
+        "es": "¿Qué tipo de películas te gustan?"
+      },
+      {
+        "speaker": "B",
+        "kr": "재미있는 영화를 좋아해요.",
+        "es": "Me gustan las películas divertidas."
+      },
+      {
+        "speaker": "A",
+        "kr": "지금 커피를 마시는 사람이 누구예요?",
+        "es": "¿Quién es la persona que está tomando café ahora?"
+      },
+      {
+        "speaker": "B",
+        "kr": "제 친구예요.",
+        "es": "Es mi amigo."
+      },
+      {
+        "speaker": "A",
+        "kr": "어제 간 식당이 어땠어요?",
+        "es": "¿Qué tal estuvo el restaurante al que fuiste ayer?"
+      },
+      {
+        "speaker": "B",
+        "kr": "친절한 서비스 때문에 기분이 좋았어요.",
+        "es": "Me sentí bien gracias al servicio amable."
+      },
+      {
+        "speaker": "A",
+        "kr": "주말에 왜 못 만나요?",
+        "es": "¿Por qué no podemos vernos el fin de semana?"
+      },
+      {
+        "speaker": "B",
+        "kr": "할 일이 너무 많아서 못 만나요.",
+        "es": "Tengo tantas cosas que hacer que no puedo verme."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "재미있는",
+      "es": "divertido/a",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "친절하다",
+      "es": "ser amable",
+      "pos": "adj",
+      "fromExample": true
+    },
+    {
+      "kr": "커피",
+      "es": "café",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "서비스",
+      "es": "servicio",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "할 일",
+      "es": "cosas que hacer",
+      "pos": "frase",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Con dos o más adjetivos seguidos, solo el último se conjuga como modificador: 착하고 예쁜 여자를 좋아해요 (X 착한 예쁜 여자 → no; solo el final lleva la forma de modificador). Irregular: 들다 (escuchar) → 들은, 듣는, 들을 (la ㄹ desaparece)."
+  ],
+  "items": [
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe la forma modificadora (presente, verbo) de 먹다: ___ 빵",
+      "answer": "먹는",
+      "hint": "Presente de verbo → –는",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es correcta: 'el libro que leí'?",
+      "options": [
+        "읽은 책",
+        "읽는 책",
+        "읽을 책"
+      ],
+      "answer": "읽은 책",
+      "id": "ex-2"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cómo se dice 'una persona amable'?",
+      "options": [
+        "친절한 사람",
+        "친절는 사람",
+        "친절은 사람"
+      ],
+      "answer": "친절한 사람",
+      "id": "ex-3"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 지금 커피를 ___ 사람이 누구예요?",
+      "answer": "마시는",
+      "hint": "Presente → –는",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "할 일이 너무 많아서 못 만나요",
+      "es": "Tengo tantas cosas que hacer que no puedo verme",
+      "id": "ex-5",
+      "prompt": "할 일이 너무 많아서 못 만나요",
+      "answer": "Tengo tantas cosas que hacer que no puedo verme"
+    }
+  ]
+}

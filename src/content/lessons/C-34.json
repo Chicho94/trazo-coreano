@@ -1,0 +1,131 @@
+{
+  "id": "c-034",
+  "type": "conversation",
+  "title": "Cultura: reuniones sociales y familiares en Corea",
+  "titleKr": "한국 사람들의 모임",
+  "level": "beginner",
+  "prerequisites": [
+    "c-033"
+  ],
+  "source": "King Sejong 2 · 문화 4",
+  "bookPage": 138,
+  "explanation": "Los coreanos organizan grandes reuniones para cumpleaños especiales: el primer cumpleaños del bebé (돌잔치, donde se suele regalar un anillo de oro), el sexagésimo (회갑) y el septuagésimo (칠순). Cuando alguien se muda a casa nueva celebran la 집들이 (fiesta de estreno) y se regalan artículos útiles como detergente o papel higiénico. También son comunes las 동창회 (reuniones de exalumnos) y las 동호회 (clubs de aficiones).",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "Libro",
+        "kr": "한국에서는 돌이나 회갑, 칠순과 같은 특별한 생일을 축하하기 위해 큰 모임을 합니다.",
+        "es": "Los coreanos organizan grandes reuniones para celebrar cumpleaños especiales, como el primer, el sexagésimo y el septuagésimo cumpleaños."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "돌잔치 때 많이 선물하는 금반지.",
+        "es": "En la fiesta del primer cumpleaños de un bebé suele regalarse un anillo de oro."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "그리고 새집으로 이사를 했을 때 사람들을 집에 초대해서 즐거운 시간을 갖습니다. 집들이 때 많이 선물하는 세제, 휴지.",
+        "es": "Además, cuando una familia se muda a una nueva casa suelen invitar a los amigos a la nueva vivienda para celebrarlo. En una fiesta de estreno de casa suele regalarse detergente y papel higiénico."
+      },
+      {
+        "speaker": "Libro",
+        "kr": "한국 사람들은 동창회나 동호회 같은 모임도 자주 합니다.",
+        "es": "Los coreanos suelen organizar reuniones sociales para eventos como reuniones escolares o las reuniones de un club."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "돌잔치",
+      "es": "fiesta del primer cumpleaños"
+    },
+    {
+      "kr": "회갑",
+      "es": "sexagésimo cumpleaños"
+    },
+    {
+      "kr": "칠순",
+      "es": "septuagésimo cumpleaños"
+    },
+    {
+      "kr": "집들이",
+      "es": "fiesta de estreno de casa"
+    },
+    {
+      "kr": "선물",
+      "es": "regalo"
+    },
+    {
+      "kr": "이사하다",
+      "es": "mudarse"
+    },
+    {
+      "kr": "동창회",
+      "es": "reunión de antiguos alumnos"
+    },
+    {
+      "kr": "동호회",
+      "es": "club / asociación de aficiones"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "multiple-choice",
+      "prompt": "Según la 문화 4, ¿qué se suele regalar en un 돌잔치?",
+      "answer": "금반지",
+      "options": [
+        "금반지",
+        "세제",
+        "휴지",
+        "책"
+      ]
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué regalos son típicos en una 집들이 (fiesta de estreno)?",
+      "answer": "세제와 휴지",
+      "options": [
+        "세제와 휴지",
+        "꽃과 케이크",
+        "돈과 금반지",
+        "옷과 신발"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "phrase-card",
+      "prompt": "Di: «Los coreanos suelen organizar reuniones de antiguos alumnos o clubs».",
+      "answer": "한국 사람들은 동창회나 동호회 같은 모임도 자주 합니다."
+    },
+    {
+      "id": "ex-4",
+      "kind": "dialogue-completion",
+      "prompt": "한국에서는 돌이나 회갑, ___ 같은 특별한 생일을 축하하기 위해 큰 모임을 합니다.",
+      "answer": "칠순"
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «동호회»?",
+      "answer": "club / asociación de aficiones",
+      "options": [
+        "club / asociación de aficiones",
+        "reunión de familia",
+        "fiesta de cumpleaños",
+        "reunión de antiguos alumnos"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-032",
+      "note": "모임 — quedar con amigos"
+    },
+    {
+      "ref": "c-018",
+      "note": "King Sejong 1 문화 4 — bodas en Corea"
+    }
+  ]
+}

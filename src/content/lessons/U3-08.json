@@ -1,0 +1,55 @@
+{
+  "id": "g-022",
+  "type": "grammar",
+  "title": "Lugar de la acción: 에서",
+  "level": "beginner",
+  "prerequisites": ["g-021"],
+  "source": "Grammar in Use · Beginner U3-08",
+  "titleKr": "N에서",
+  "explanation": "에서 marca el LUGAR DONDE OCURRE UNA ACCIÓN («en»): 학교에 가요 «voy al cole» (dirección), pero 학교에서 공부해요 «estudio en el cole» (acción). Con verbos de movimiento/existencia va 에 (시청은 서울에 있어요); con verbos de actividad va 에서 (학교에서 한국어를 배웠어요). Antes de 살다 «vivir» ambas valen casi igual: 저는 서울에 살아요 (estado) / 서울에서 살아요 (actividad).",
+  "examples": [
+    { "kr": "학교에서 공부해요.", "es": "Estudio en la escuela." },
+    { "kr": "극장에서 영화를 봤어요.", "es": "Vi una película en el cine." },
+    { "kr": "식당에서 밥을 먹을 거예요.", "es": "Comeré en el restaurante." }
+  ],
+  "structure": [
+    { "kr": "학교에서 공부해요", "es": "acción en un lugar", "glue": "lugar + 에서 + verbo de acción", "result": "도서관에서 공부해요" },
+    { "kr": "학교에 가요", "es": "dirección (contraste)", "glue": "lugar + 에 + 가다/있다", "result": "시청은 서울에 있어요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "어디에서 살아요?", "es": "¿Dónde vives?" },
+      { "speaker": "B", "kr": "서울에서 살아요.", "es": "Vivo en Seúl." },
+      { "speaker": "A", "kr": "어제 뭐 했어요?", "es": "¿Qué hiciste ayer?" },
+      { "speaker": "B", "kr": "명동에서 친구를 만났어요.", "es": "Me encontré con un amigo en Myeongdong." },
+      { "speaker": "A", "kr": "내일 뭐 할 거예요?", "es": "¿Qué harás mañana?" },
+      { "speaker": "B", "kr": "도서관에서 공부할 거예요.", "es": "Estudiaré en la biblioteca." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "극장", "es": "cine / teatro", "pos": "sustantivo", "fromExample": true },
+    { "kr": "식당", "es": "restaurante", "pos": "sustantivo", "fromExample": true },
+    { "kr": "도서관", "es": "biblioteca", "pos": "sustantivo", "fromExample": true },
+    { "kr": "명동", "es": "Myeongdong (barrio)", "pos": "sustantivo", "fromExample": true },
+    { "kr": "에어컨", "es": "aire acondicionado", "pos": "sustantivo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "U3-06", "note": "에 ①: dirección y ubicación con 있다/없다. 에서: lugar de la acción." },
+    { "ref": "U3-09", "note": "에서~까지 para rangos desde un lugar: 학교에서 집까지." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 86,
+  "audioTrack": 46,
+  "items": [
+    { "id": "g022-ex1", "kind": "multiple-choice", "prompt": "«Estudio en la escuela»: ¿qué partícula lleva 학교?", "answer": "에서", "options": ["에서", "에", "으로", "까지"] },
+    { "id": "g022-ex2", "kind": "hangul-writing", "prompt": "Escribe «comí en el restaurante» (식당, 밥을 먹다).", "answer": "식당에서 밥을 먹었어요." },
+    { "id": "g022-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "시청은 서울에 있어요.", "options": ["시청은 서울에 있어요.", "시청은 서울에서 있어요.", "시청은 서울까지 있어요.", "시청은 서울으로 있어요."] },
+    { "id": "g022-ex4", "kind": "dialogue-completion", "prompt": "B responde a «어디에서 살아요?»: vive en Seúl.", "answer": "서울에서 살아요." },
+    { "id": "g022-ex5", "kind": "multiple-choice", "prompt": "¿Cuál es INCORRECTA?", "answer": "학교에 한국어를 배웠어요.", "options": ["학교에 한국어를 배웠어요.", "학교에서 한국어를 배웠어요.", "식당에서 밥을 먹어요.", "도서관에서 공부해요."] }
+  ],
+  "differenceNote": "에: lugar donde algo/s alguien ESTÁ o ADONDE va (existencia, movimiento). 에서: lugar donde se HACE algo (acción).",
+  "usageNotes": [
+    "Regla rápida: ¿puedes responder «¿adónde/está dónde?»? → 에. ¿«dónde lo hace»? → 에서.",
+    "Con 살다 ambas se oyen; 서울에 살아요 describe el estado, 서울에서 살아요 la actividad."
+  ]
+}

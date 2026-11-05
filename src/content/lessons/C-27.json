@@ -1,0 +1,141 @@
+{
+  "id": "c-027",
+  "type": "conversation",
+  "title": "Describir la apariencia",
+  "titleKr": "외모",
+  "level": "beginner",
+  "prerequisites": [
+    "c-026"
+  ],
+  "source": "King Sejong 2 · U7",
+  "bookPage": 76,
+  "explanation": "Para describir a alguien se usa «-가/이 + adjetivo»: 키가 커요 (es alto), 키가 작아요 (es bajo). La ropa va con «입다» (llevar puesto, ropa) y «쓰다» (llevar puesto, gafas/sombrero). Para confirmar: «네, 맞아요».",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "로라",
+        "kr": "누가 유키 씨예요?",
+        "es": "¿Quién es Yuki?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "유키 씨는 머리가 길고 짧은 치마를 입고 있어요.",
+        "es": "Yuki tiene el pelo largo y lleva una falda corta."
+      },
+      {
+        "speaker": "로라",
+        "kr": "아, 네. 저기 안경을 쓰고 운동화를 신고 있는 사람이 유키 씨예요?",
+        "es": "Ah, ¿Yuki es la de las gafas y las deportivas?"
+      },
+      {
+        "speaker": "수진",
+        "kr": "네, 맞아요.",
+        "es": "Sí, así es."
+      },
+      {
+        "speaker": "로라",
+        "kr": "그럼 저기 키가 큰 사람은 누구예요? 모자를 쓰고 있는 사람 말이에요.",
+        "es": "Entonces, ¿quién es esa persona alta de ahí? Me refiero a la que lleva sombrero."
+      },
+      {
+        "speaker": "수진",
+        "kr": "아, 저 사람은 치엔 씨예요. 키가 크고 모자를 쓰고 있어요.",
+        "es": "Ah, esa persona es Chien. Es alto y lleva sombrero puesto."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "외모",
+      "es": "apariencia"
+    },
+    {
+      "kr": "키가 크다",
+      "es": "ser alto"
+    },
+    {
+      "kr": "키가 작다",
+      "es": "ser bajo"
+    },
+    {
+      "kr": "머리",
+      "es": "pelo / cabeza"
+    },
+    {
+      "kr": "치마",
+      "es": "falda"
+    },
+    {
+      "kr": "안경",
+      "es": "gafas"
+    },
+    {
+      "kr": "모자",
+      "es": "sombrero / gorra"
+    },
+    {
+      "kr": "운동화",
+      "es": "zapatillas de deporte"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "유키 씨는 머리가 길고 짧은 치마를 ___ 있어요. (lleva una falda corta)",
+      "answer": "입고"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U7: ¿cómo reconoce 로라 a 치엔?",
+      "answer": "키가 크고 모자를 쓰고 있어요",
+      "options": [
+        "키가 크고 모자를 쓰고 있어요",
+        "키가 작고 안경을 써요",
+        "머리가 길어요",
+        "치마를 입고 있어요"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué verbo se usa con 안경 (gafas)?",
+      "answer": "쓰다",
+      "options": [
+        "쓰다",
+        "입다",
+        "신다",
+        "하다"
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Describe a alguien alto que lleva sombrero.",
+      "answer": "키가 크고 모자를 쓰고 있어요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «짧은 치마»?",
+      "answer": "falda corta",
+      "options": [
+        "falda corta",
+        "falda larga",
+        "pantalón corto",
+        "vestido largo"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-028",
+      "note": "가족 — la familia"
+    },
+    {
+      "ref": "g-016",
+      "note": "은/는 — tema"
+    }
+  ]
+}

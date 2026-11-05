@@ -1,0 +1,150 @@
+{
+  "id": "c-029",
+  "type": "conversation",
+  "title": "Hablar de viajes",
+  "titleKr": "여행",
+  "level": "beginner",
+  "prerequisites": [
+    "c-028"
+  ],
+  "source": "King Sejong 2 · U9",
+  "bookPage": 96,
+  "explanation": "Para hablar de viajes: «여행을 가다» (ir de viaje), «-에 가 봤지요?» (has estado en..., ¿verdad?), «경치가 좋다 / 공기가 맑다» (el paisaje es bonito / el aire es fresco). Para expresar deseo de hacer algo: «-고 싶어요». «못 가봤어요» = no pude ir.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "타완",
+        "kr": "지난주에 뭐 했어요?",
+        "es": "Tawan, ¿qué hiciste la semana pasada?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "가까운 섬에 갔다 왔어요.",
+        "es": "Fui a una isla cercana."
+      },
+      {
+        "speaker": "타완",
+        "kr": "섬요?",
+        "es": "¿A una isla?"
+      },
+      {
+        "speaker": "유키",
+        "kr": "네. 경치도 좋고 공기도 맑었어요.",
+        "es": "Sí. Tenía buenas vistas y aire fresco."
+      },
+      {
+        "speaker": "타완",
+        "kr": "저도 가 보고 싶어요.",
+        "es": "También me gustaría ir."
+      },
+      {
+        "speaker": "타완",
+        "kr": "로라 씨는 서울에 가 봤지요? 서울에서 뭘 했어요?",
+        "es": "Lora, ¿tú has estado en Seúl, cierto? ¿Qué hiciste en Seúl?"
+      },
+      {
+        "speaker": "로라",
+        "kr": "쇼핑도 하고 고궁도 구경했어요. 그리고 민속촌에도 가 봤어요.",
+        "es": "Fui de compras y vi un palacio antiguo. También visité una aldea folclórica."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "여행",
+      "es": "viaje"
+    },
+    {
+      "kr": "섬",
+      "es": "isla"
+    },
+    {
+      "kr": "경치",
+      "es": "paisaje"
+    },
+    {
+      "kr": "공기",
+      "es": "aire"
+    },
+    {
+      "kr": "맑다",
+      "es": "ser fresco / puro / despejado"
+    },
+    {
+      "kr": "쇼핑하다",
+      "es": "ir de compras"
+    },
+    {
+      "kr": "고궁",
+      "es": "palacio antiguo"
+    },
+    {
+      "kr": "민속촌",
+      "es": "aldea folclórica"
+    },
+    {
+      "kr": "놀이공원",
+      "es": "parque de atracciones"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "네. 경치도 좋고 공기도 ___어요. (El paisaje era bonito y el aire fresco.)",
+      "answer": "맑았"
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U9: ¿adónde fue 유키 la semana pasada?",
+      "answer": "가까운 섬",
+      "options": [
+        "가까운 섬",
+        "서울",
+        "부산",
+        "강원도"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «저도 가 보고 싶어요»?",
+      "answer": "También me gustaría ir.",
+      "options": [
+        "También me gustaría ir.",
+        "También fui.",
+        "No quiero ir.",
+        "Ya he ido muchas veces."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di que has estado en Seúl y fuiste de compras.",
+      "answer": "서울에 가 봤어요. 쇼핑도 했어요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué visitó 로라 además del palacio?",
+      "answer": "민속촌",
+      "options": [
+        "민속촌",
+        "놀이공원",
+        "바다",
+        "시장"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "c-033",
+      "note": "고향 — ciudades natales"
+    },
+    {
+      "ref": "c-030",
+      "note": "문화 3 — atracciones en Corea"
+    }
+  ]
+}

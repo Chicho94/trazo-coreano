@@ -1,0 +1,156 @@
+{
+  "id": "g-087",
+  "type": "grammar",
+  "title": "A/V–(으)ㄴ/는/(으)ㄹ 것 같다",
+  "titleKr": "어제 비가 온 것 같아요",
+  "level": "beginner",
+  "prerequisites": [
+    "g-086"
+  ],
+  "source": "Grammar in Use · Beginner U17-04",
+  "bookPage": 267,
+  "audioTrack": 175,
+  "difficulty": "advanced",
+  "explanation": "–(으)ㄴ/는/(으)ㄹ 것 같다 se usa al suponer que algo ocurrió en el pasado o que ocurrirá una acción o situación aún no realizada («parece que / suena a que / da la impresión de que»), y también para expresar la opinión del hablante de modo indirecto, cortés y poco asertivo. Con adjetivos en presente y verbos en pasado → –(으)ㄴ 것 같다 (어제 비가 온 것 같아요); con verbos en presente → –는 것 같다 (지금 비가 오는 것 같아요); con verbos en futuro → –(으)ㄹ 것 같다 (비가 올 것 같아요). 이다 se combina como 인 것 같다. (Los adjetivos en pasado se ven en el nivel avanzado.)",
+  "structure": [
+    {
+      "kr": "오다 + ㄴ 것 같다",
+      "es": "venir/llover (pasado)",
+      "glue": "+",
+      "result": "온 것 같다"
+    },
+    {
+      "kr": "오다 + 는 것 같다",
+      "es": "llover (presente)",
+      "glue": "+",
+      "result": "오는 것 같다"
+    },
+    {
+      "kr": "오다 + ㄹ 것 같다",
+      "es": "llover (futuro)",
+      "glue": "+",
+      "result": "올 것 같다"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "어제 비가 온 것 같아요.",
+      "es": "Parece que llovió ayer."
+    },
+    {
+      "kr": "지금 비가 오는 것 같아요.",
+      "es": "Parece que está lloviendo ahora."
+    },
+    {
+      "kr": "비가 올 것 같아요.",
+      "es": "Parece que va a llover."
+    }
+  ],
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "일주일이 빨리 가는 것 같아요.",
+        "es": "Parece que la semana vuela."
+      },
+      {
+        "speaker": "B",
+        "kr": "정말 그래요. 벌써 금요일이에요.",
+        "es": "Muy cierto. Ya es viernes."
+      },
+      {
+        "speaker": "A",
+        "kr": "그 식당 주인이 친절한 것 같아요.",
+        "es": "El dueño de ese restaurante parece amable."
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 항상 밥도 많이 주고 서비스도 좋아요.",
+        "es": "Sí, siempre nos da mucho arroz y el servicio es bueno."
+      },
+      {
+        "speaker": "A",
+        "kr": "더 드세요.",
+        "es": "Coma un poco más."
+      },
+      {
+        "speaker": "B",
+        "kr": "죄송해요. 배가 불러서 더 못 먹을 것 같아요.",
+        "es": "Lo siento. Estoy lleno y creo que no podré comer más."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "주인",
+      "es": "dueño/a",
+      "pos": "noun",
+      "fromExample": true
+    },
+    {
+      "kr": "친절하다",
+      "es": "amable",
+      "pos": "adjective",
+      "fromExample": true
+    },
+    {
+      "kr": "서비스",
+      "es": "servicio",
+      "pos": "noun",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "–겠어요 ② se apoya en la impresión sensorial inmediata (tiene pinta); –(으)ㄴ/는/(으)ㄹ 것 같다 razona sobre hechos (parece que…). También suaviza opiniones Nota: –(으)ㄴ 것 같다 expresa una suposición más directa (razones definidas), mientras que –(으)ㄹ 것 같다 es más indirecta y vaga. Comparación –겠어요 (intuición instantánea al hablar) / –(으)ㄹ 거예요 (basada en información que solo habla el hablante) / –(으)ㄴ/는/(으)ㄹ 것 같다 (razones intuitivas y subjetivas, válida en todos los casos, incluida la opinión indirecta).: 음식 맛이 어때요? → 좀 짠 것 같아요 «parece un poco salado»."
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-084",
+      "note": "A/V–겠어요 ②: suposición por impresión"
+    },
+    {
+      "ref": "g-085",
+      "note": "A/V–(으)ㄹ 거예요 ②: suposición por experiencia"
+    }
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Parece que llovió ayer.»",
+      "options": [
+        "어제 비가 온 것 같아요.",
+        "어제 비가 오는 것 같아요.",
+        "어제 비가 올 것 같아요.",
+        "어제 비가 였 것 같아요."
+      ],
+      "answer": "어제 비가 온 것 같아요.",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "«Parece que está lloviendo ahora.»",
+      "options": [
+        "지금 비가 오는 것 같아요.",
+        "지금 비가 온 것 같아요.",
+        "지금 비가 올 것 같아요.",
+        "지금 비가 왔을 것 같아요."
+      ],
+      "answer": "지금 비가 오는 것 같아요.",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: —더 드세요. —죄송해요. 배가 불러서 더 못 먹을 것 ___ .",
+      "answer": "같아요",
+      "id": "ex-3"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "그 식당 주인이 친절한 것 같아요.",
+      "es": "El dueño de ese restaurante parece amable.",
+      "id": "ex-4",
+      "prompt": "그 식당 주인이 친절한 것 같아요.",
+      "answer": "El dueño de ese restaurante parece amable."
+    }
+  ]
+}

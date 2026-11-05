@@ -1,0 +1,149 @@
+{
+  "id": "c-014",
+  "type": "conversation",
+  "title": "Planes de futuro: ¿qué vas a hacer?",
+  "titleKr": "계획",
+  "level": "beginner",
+  "prerequisites": [
+    "g-009"
+  ],
+  "source": "King Sejong 1 · U12",
+  "bookPage": 152,
+  "explanation": "Las vacaciones y los planes se cuentan con –(으)ㄹ 거예요: 아르바이트를 할 거예요 (voy a trabajar de medio tiempo), 놀러 갈 거예요 (iré de paseo). 그리고 encadena planes y –에서 만날까요? propone el punto de encuentro.",
+  "dialogue": {
+    "lines": [
+      {
+        "speaker": "치엔",
+        "kr": "마크 씨, 방학에 뭐 할 거예요?",
+        "es": "Mark, ¿qué vas a hacer en las vacaciones?"
+      },
+      {
+        "speaker": "마크",
+        "kr": "저는 카페에서 아르바이트를 할 거예요. 그리고 학교 친구들하고 한국에 놀러 갈 거예요.",
+        "es": "Voy a trabajar de medio tiempo en un café. E iré de paseo a Corea con amigos de la escuela."
+      },
+      {
+        "speaker": "치엔",
+        "kr": "선생님은요?",
+        "es": "¿Y usted, profesora?"
+      },
+      {
+        "speaker": "선생님",
+        "kr": "저도 한국에 갈 거예요. 집에 일이 좀 있어요.",
+        "es": "Yo también iré a Corea. Tengo algunos asuntos en casa."
+      },
+      {
+        "speaker": "마크",
+        "kr": "그러면 한국에서 한번 만날까요?",
+        "es": "Entonces, ¿quedamos una vez en Corea?"
+      },
+      {
+        "speaker": "치엔",
+        "kr": "좋아요. 한국에서 만나요.",
+        "es": "Vale. Quedamos en Corea."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "계획",
+      "es": "plan"
+    },
+    {
+      "kr": "방학",
+      "es": "vacaciones (escolares)"
+    },
+    {
+      "kr": "아르바이트",
+      "es": "trabajo a tiempo parcial"
+    },
+    {
+      "kr": "놀러 가다",
+      "es": "ir de paseo / excursión"
+    },
+    {
+      "kr": "그리고",
+      "es": "y / además"
+    },
+    {
+      "kr": "한번",
+      "es": "una vez"
+    },
+    {
+      "kr": "만나다",
+      "es": "quedar / verse"
+    },
+    {
+      "kr": "친구들",
+      "es": "amigos"
+    },
+    {
+      "kr": "좀",
+      "es": "un poco / unos cuantos"
+    }
+  ],
+  "items": [
+    {
+      "id": "ex-1",
+      "kind": "dialogue-completion",
+      "prompt": "—방학에 뭐 할 거예요? —___ (Voy a trabajar de medio tiempo en un café.)",
+      "answer": "카페에서 아르바이트를 할 거예요."
+    },
+    {
+      "id": "ex-2",
+      "kind": "multiple-choice",
+      "prompt": "Escucha el diálogo U12: ¿qué más va a hacer 마크?",
+      "answer": "한국에 놀러 갈 거예요",
+      "options": [
+        "한국에 놀러 갈 거예요",
+        "결혼을 할 거예요",
+        "집에서 쉴 거예요",
+        "시험을 볼 거예요"
+      ]
+    },
+    {
+      "id": "ex-3",
+      "kind": "multiple-choice",
+      "prompt": "¿Qué significa «그러면 한국에서 한번 만날까요?»?",
+      "answer": "Entonces, ¿quedamos una vez en Corea?",
+      "options": [
+        "Entonces, ¿quedamos una vez en Corea?",
+        "Entonces, me voy de Corea.",
+        "¿Quieres vivir en Corea?",
+        "Te vi una vez en Corea."
+      ]
+    },
+    {
+      "id": "ex-4",
+      "kind": "phrase-card",
+      "prompt": "Di ‘Voy a ir de paseo con amigos’ en coreano.",
+      "answer": "친구들하고 놀러 갈 거예요."
+    },
+    {
+      "id": "ex-5",
+      "kind": "multiple-choice",
+      "prompt": "Escoge la forma correcta del futuro: ‘voy a estudiar’.",
+      "answer": "공부할 거예요",
+      "options": [
+        "공부할 거예요",
+        "공부해요",
+        "공부했어요",
+        "공부하고 있어요"
+      ]
+    }
+  ],
+  "seeAlso": [
+    {
+      "ref": "g-009",
+      "note": "Futuro –(으)ㄹ 거예요"
+    },
+    {
+      "ref": "g-076",
+      "note": "–(으)러 가다 — ir a"
+    },
+    {
+      "ref": "g-039",
+      "note": "전에 — antes de"
+    }
+  ]
+}

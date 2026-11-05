@@ -1,0 +1,189 @@
+{
+  "id": "g-092",
+  "type": "grammar",
+  "level": "beginner",
+  "difficulty": "core",
+  "title": "Estado resultante V–고 있다 ② (llevar puesto)",
+  "titleKr": "V–고 있다 ②",
+  "bookPage": 284,
+  "audioTrack": 185,
+  "source": "Grammar in Use · Beginner U19-01",
+  "prerequisites": [
+    "g-091"
+  ],
+  "explanation": "Con verbos de ponerse o quitarse algo (입다 llevar ropa, 신다 calzado/calcetines, 쓰다 sombrero/gafas, 끼다 anillo/guantes, 벗다 quitar), –고 있다 significa que el resultado de la acción ha continuado en ese estado hasta el presente. Equivale al '-ndo' en español. El mismo significado puede expresarse con el pasado –았/었어요 para indicar un estado de acción completada: 치마를 입고 있어요 = 치마를 입었어요.",
+  "structure": [
+    {
+      "kr": "목걸이와 귀걸이를 하고 있어요",
+      "glue": "하다 + –고 있어요",
+      "result": "Llevo puesto collar y pendientes",
+      "es": "Llevo puesto collar y pendientes"
+    },
+    {
+      "kr": "블라우스를 입고 있어요",
+      "glue": "입다 + –고 있어요",
+      "result": "Llevo puesta una blusa",
+      "es": "Llevo puesta una blusa"
+    },
+    {
+      "kr": "안경을 쓰고 있어요 = 안경을 썼어요",
+      "glue": "pasado con valor de estado",
+      "result": "Llevo gafas",
+      "es": "Llevo gafas"
+    },
+    {
+      "kr": "장갑을 끼고 있어요",
+      "glue": "끼다 + –고 있어요",
+      "result": "Llevo puestos los guantes",
+      "es": "Llevo puestos los guantes"
+    },
+    {
+      "kr": "시계를 차고 있어요",
+      "glue": "차다 + –고 있어요",
+      "result": "Llevo un reloj",
+      "es": "Llevo un reloj"
+    },
+    {
+      "kr": "가방을 들고 있어요",
+      "glue": "들다 + –고 있어요",
+      "result": "Llevo un bolso (en la mano)",
+      "es": "Llevo un bolso (en la mano)"
+    }
+  ],
+  "examples": [
+    {
+      "kr": "치마를 입고 있어요",
+      "es": "Llevo puesta una falda"
+    },
+    {
+      "kr": "모자를 쓰고 있어요",
+      "es": "Llevo puesto un gorro"
+    },
+    {
+      "kr": "결혼반지를 끼고 있어요",
+      "es": "Lleva puesto el anillo de boda"
+    }
+  ],
+  "dialogue": {
+    "title": "En conversación",
+    "lines": [
+      {
+        "speaker": "A",
+        "kr": "하영 씨가 누구예요?",
+        "es": "¿Quién es Hayeong?"
+      },
+      {
+        "speaker": "B",
+        "kr": "저 사람이 하영 씨예요. 빨간색 원피스를 입고 있어요.",
+        "es": "Esa persona de allí es Hayeong. Lleva puesto un vestido rojo."
+      },
+      {
+        "speaker": "A",
+        "kr": "왜 집에서 양말을 신고 있어요?",
+        "es": "¿Por qué llevas calcetines dentro de casa?"
+      },
+      {
+        "speaker": "B",
+        "kr": "우리 집은 추워요. 그래서 양말을 신고 있어요.",
+        "es": "Nuestra casa es fría. Por eso llevo calcetines."
+      },
+      {
+        "speaker": "A",
+        "kr": "이민우 씨가 결혼했어요?",
+        "es": "¿Está casado Lee Minu?"
+      },
+      {
+        "speaker": "B",
+        "kr": "네, 결혼반지를 끼고 있어요.",
+        "es": "Sí, lleva puesto el anillo de boda."
+      }
+    ]
+  },
+  "vocabulary": [
+    {
+      "kr": "원피스",
+      "es": "vestido",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "양말",
+      "es": "calcetines",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "결혼반지",
+      "es": "anillo de boda",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "목걸이",
+      "es": "collar",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "안경",
+      "es": "gafas",
+      "pos": "sust",
+      "fromExample": true
+    },
+    {
+      "kr": "장갑",
+      "es": "guantes",
+      "pos": "sust",
+      "fromExample": true
+    }
+  ],
+  "usageNotes": [
+    "Pares verbo–objeto típicos: 입고 있다 (코트, 블라우스, 바지, 치마, 원피스, 양복), 쓰고 있다 (모자, 안경), 매고 있다/하고 있다 (넥타이), 끼고 있다 (안경, 장갑, 반지), 하고 있다 (목걸이, 귀걸이, 목도리, 벨트, 팔찌, 머리띠), 차고 있다 (시계), 들고 있다/메고 있다 (가방, 배낭), 신고 있다 (구두, 부츠, 샌들, 슬리퍼, 양말, 스타킹)."
+  ],
+  "items": [
+    {
+      "kind": "multiple-choice",
+      "prompt": "¿Cómo se dice 'llevo calcetines'?",
+      "options": [
+        "양말을 신고 있어요",
+        "양말을 입고 있어요",
+        "양말을 쓰고 있어요"
+      ],
+      "answer": "양말을 신고 있어요",
+      "id": "ex-1"
+    },
+    {
+      "kind": "multiple-choice",
+      "prompt": "'안경을 쓰고 있어요' también puede expresarse como…",
+      "options": [
+        "안경을 썼어요",
+        "안경을 쓰었어요 있어요",
+        "안경을 씁니다 있어요"
+      ],
+      "answer": "안경을 썼어요",
+      "id": "ex-2"
+    },
+    {
+      "kind": "dialogue-completion",
+      "prompt": "Completa: 결혼반지를 ___ 있어요 (llevar puesto anillo)",
+      "answer": "끼고",
+      "hint": "끼다 + –고 있다",
+      "id": "ex-3"
+    },
+    {
+      "kind": "hangul-writing",
+      "prompt": "Escribe: 'Llevo puesto un reloj' (시계를 ___ 있어요)",
+      "answer": "차고",
+      "hint": "차다 + –고 있다",
+      "id": "ex-4"
+    },
+    {
+      "kind": "phrase-card",
+      "kr": "저 사람이 하영 씨예요. 빨간색 원피스를 입고 있어요.",
+      "es": "Esa persona de allí es Hayeong. Lleva puesto un vestido rojo.",
+      "id": "ex-5",
+      "prompt": "저 사람이 하영 씨예요. 빨간색 원피스를 입고 있어요.",
+      "answer": "Esa persona de allí es Hayeong. Lleva puesto un vestido rojo."
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "id": "g-032",
+  "type": "grammar",
+  "title": "Comparación: 처럼, 같이",
+  "level": "beginner",
+  "prerequisites": ["g-031"],
+  "source": "Grammar in Use · Beginner U3-18",
+  "titleKr": "N처럼, N같이",
+  "explanation": "처럼/같이 expresan semejanza: «como / igual que»: 가수처럼 노래를 잘 불러요 «canta tan bien como un cantante». 같이 suele colocarse tras la forma -은/는 del verbo (일하는 것처럼). Se usan mucho en comparaciones metafóricas con animales y cosas de la naturaleza: 호랑이처럼 무섭다 «aterrador como un tigre», 토끼처럼 귀엽다 «mono como un conejo», 바다처럼 마음이 넓다 «generoso como el mar».",
+  "examples": [
+    { "kr": "가수처럼 노래를 잘 불러요.", "es": "Canta tan bien como un cantante profesional." },
+    { "kr": "하영 씨는 천사같이 착해요.", "es": "Hayoung es buena como un ángel." },
+    { "kr": "영화배우같이 잘생겼어요.", "es": "Es guapo como un actor de cine." }
+  ],
+  "structure": [
+    { "kr": "가수처럼", "es": "comparación con sustantivo", "glue": "N + 처럼/같이", "result": "노래를 잘 불러요" },
+    { "kr": "엄마같이", "es": "igual que mamá", "glue": "N + 같이", "result": "엄마같이 친절해요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "민우 씨 여자 친구가 예뻐요?", "es": "¿Es guapa la novia de Minu?" },
+      { "speaker": "B", "kr": "네, 미스코리아처럼 예뻐요.", "es": "Sí, es guapa como Miss Corea." },
+      { "speaker": "A", "kr": "남자 친구가 어때요?", "es": "¿Cómo es tu novio?" },
+      { "speaker": "B", "kr": "코미디언같이 재미있어요.", "es": "Es divertido como un cómico." },
+      { "speaker": "A", "kr": "서울이 복잡해요?", "es": "¿Está abarrotado Seúl?" },
+      { "speaker": "B", "kr": "네, 일본 도쿄처럼 복잡해요.", "es": "Sí, está tan lleno como Tokio." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "천사", "es": "ángel", "pos": "sustantivo", "fromExample": true },
+    { "kr": "착하다", "es": "ser bueno (de corazón)", "pos": "adjetivo", "fromExample": true },
+    { "kr": "잘생기다", "es": "ser guapo", "pos": "verbo", "fromExample": true },
+    { "kr": "코미디언", "es": "cómico", "pos": "sustantivo", "fromExample": true },
+    { "kr": "호랑이", "es": "tigre", "pos": "sustantivo", "fromExample": false }
+  ],
+  "seeAlso": [
+    { "ref": "U3-19", "note": "보다 compara grados («más que»); 처럼/같이 comparan cualidades («como»)." },
+    { "ref": "U3-04", "note": "같이 también significa «juntos» (친구하고 같이); aquí es «igual que»." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 112,
+  "audioTrack": 66,
+  "items": [
+    { "id": "g032-ex1", "kind": "multiple-choice", "prompt": "«영화배우같이 잘생겼어요» significa…", "answer": "Es guapo como un actor de cine.", "options": ["Es guapo como un actor de cine.", "Actúa como un actor de cine.", "Es más guapo que un actor de cine.", "Es actor de cine."] },
+    { "id": "g032-ex2", "kind": "hangul-writing", "prompt": "Escribe «canta tan bien como un cantante» (가수처럼).", "answer": "가수처럼 노래를 잘 불러요." },
+    { "id": "g032-ex3", "kind": "multiple-choice", "prompt": "¿Cuál es correcta?", "answer": "하영 씨는 천사같이 착해요.", "options": ["하영 씨는 천사같이 착해요.", "하영 씨는 천사보다 착해요.", "하영 씨는 천사을 착해요.", "하영 씨는 천사를 착해요."] },
+    { "id": "g032-ex4", "kind": "dialogue-completion", "prompt": "B dice que su novio es divertido como un cómico (코미디언같이).", "answer": "코미디언같이 재미있어요." },
+    { "id": "g032-ex5", "kind": "multiple-choice", "prompt": "처럼/같이 comparan…", "answer": "la semejanza de cualidades («como»)", "options": ["la semejanza de cualidades («como»)", "el grado («más que»)", "la elección («o»)", "el rango («desde… hasta»)"] }
+  ],
+  "usageNotes": [
+    "처럼 y 같이 son intercambiables en la mayoría de los casos.",
+    "Frases fijas: 엄마같이 «como mamá», 꿈처럼 «como un sueño».",
+    "같이 como «juntos» no debe confundirse: 친구같이 살아요 (ambiguo, depende del contexto)."
+  ]
+}

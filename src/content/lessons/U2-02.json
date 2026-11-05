@@ -1,0 +1,87 @@
+{
+  "id": "g-013",
+  "type": "grammar",
+  "title": "Negación de la oración: 안 A/V–아/어요",
+  "level": "beginner",
+  "prerequisites": ["g-007", "g-012"],
+  "source": "Grammar in Use · Beginner U2-02",
+  "titleKr": "안 A/V–아/어요 (A/V–지 않아요)",
+  "explanation": "Para negar una acción o estado completa se usa 안 delante del verbo/adjetivo, o -지 않아요 detrás de la raíz: 저는 오징어를 안 먹어요 = 오징어를 먹지 않아요 «no como calamar». Con verbos 'sustantivo + 하다' el 안 va entre el sustantivo y 하다: 공부 안 해요. Ojo: 좋아하다 y 싫어하다 son verbos indivisibles → 안 좋아해요 (✓), 좋아 안 해요 (✗). Con 하다 funciona igual: 안 일해요 = 일하지 않아요. No se puede usar en imperativos ni propuestas: 가지 마십시오/가지 마세요 «no vaya», nunca 안 가십시오.",
+  "examples": [
+    { "kr": "저는 오징어를 안 먹어요. (= 먹지 않아요.)", "es": "No como calamar." },
+    { "kr": "그 구두는 안 예뻐요. (= 예쁘지 않아요.)", "es": "Esos zapatos no son bonitos." },
+    { "kr": "방이 안 넓어요. (= 넓지 않아요.)", "es": "La habitación no es espaciosa." }
+  ],
+  "structure": [
+    { "kr": "안 타요 / 타지 않아요", "es": "vocal ㅏ → 안 + 타요", "glue": "안 + V–아/어요 / V + 지 않아요", "result": "타다 → 안 타요" },
+    { "kr": "공부 안 해요", "es": "sustantivo + 하다", "glue": "공부 + 안 + 해요", "result": "공부하다 → 공부 안 해요" },
+    { "kr": "안 좋아해요", "es": "좋아하다 indivisible", "glue": "안 + 좋아해요 (✓)", "result": "좋아 안 해요 (✗)" },
+    { "kr": "덥다 → 안 더워요", "es": "irregular ㅂ → 우", "glue": "안 + 더워요", "result": "걷다 → 안 걸어요 (irregular ㄷ)" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "불고기를 좋아해요?", "es": "¿Te gusta el bulgogi?" },
+      { "speaker": "B", "kr": "아니요, 저는 고기를 안 먹어요.", "es": "No, no como carne." },
+      { "speaker": "A", "kr": "토요일에 회사에 가요?", "es": "¿Vas a la oficina los sábados?" },
+      { "speaker": "B", "kr": "아니요, 토요일에는 가지 않아요.", "es": "No, los sábados no voy al trabajo." },
+      { "speaker": "A", "kr": "집이 멀어요?", "es": "¿Tu casa está lejos?" },
+      { "speaker": "B", "kr": "아니요, 안 멀어요. 가까워요.", "es": "No, no está lejos. Está cerca." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "오징어", "es": "calamar", "pos": "sustantivo", "fromExample": true },
+    { "kr": "구두", "es": "zapatos (de vestir)", "pos": "sustantivo", "fromExample": true },
+    { "kr": "고기", "es": "carne", "pos": "sustantivo", "fromExample": true },
+    { "kr": "불고기", "es": "bulgogi", "pos": "sustantivo", "fromExample": true },
+    { "kr": "불편하다", "es": "ser incómodo", "pos": "adjetivo", "fromExample": true },
+    { "kr": "넓다", "es": "ser espacioso", "pos": "adjetivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U2-01", "note": "La negación por palabra (아니다/없다/모르다) frente a negar la oración con 안." },
+    { "ref": "U2-03", "note": "못 niega la ABILIDAD o posibilidad; 안 niega la acción como hecho." },
+    { "ref": "U3-19", "note": "Las irregularidades ㅂ (덥다→더워요) y ㄷ (걷다→걸어요) aparecen ya en la tabla." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 62,
+  "audioTrack": 28,
+  "items": [
+    {
+      "id": "g013-ex1",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál es la negación correcta de 공부하다 («estudiar»)?",
+      "answer": "공부 안 해요",
+      "options": ["공부 안 해요", "안 공부해요", "공부하 안 해요", "공부 지 않아요"]
+    },
+    {
+      "id": "g013-ex2",
+      "kind": "hangul-writing",
+      "prompt": "Escribe «no como carne» de las dos formas posibles.",
+      "answer": "고기를 안 먹어요 / 고기를 먹지 않아요"
+    },
+    {
+      "id": "g013-ex3",
+      "kind": "multiple-choice",
+      "prompt": "¿Cuál de estas frases es INCORRECTA?",
+      "answer": "좋아 안 해요",
+      "options": ["좋아 안 해요", "안 좋아해요", "좋아하지 않아요", "안 가요"]
+    },
+    {
+      "id": "g013-ex4",
+      "kind": "dialogue-completion",
+      "prompt": "B responde a «토요일에 회사에 가요?» negando con -지 않아요.",
+      "answer": "아니요, 토요일에는 가지 않아요."
+    },
+    {
+      "id": "g013-ex5",
+      "kind": "multiple-choice",
+      "prompt": "Para pedir «no vaya» (imperativo negativo), ¿qué se dice?",
+      "answer": "가지 마세요",
+      "options": ["가지 마세요", "안 가세요", "안 가십시오", "가지 않으세요"]
+    }
+  ],
+  "usageNotes": [
+    "-지 않아요 es un poco más formal/escrito; 안 es neutro y muy frecuente en habla.",
+    "안 y -지 않다 solo funcionan en declarativa e interrogativa, jamás en imperativo o propuesta.",
+    "Con irregularidades se aplican igual: 덥다 → 안 더워요; 걷다 → 안 걸어요."
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "g-028",
+  "type": "grammar",
+  "title": "Medio, dirección y material: (으)로",
+  "level": "beginner",
+  "prerequisites": ["g-027"],
+  "source": "Grammar in Use · Beginner U3-14",
+  "titleKr": "N(으)로",
+  "explanation": "(으)로 tiene tres usos: ① MEDIO/TRANSPORTE («en/por»): 비행기로 가요 «voy en avión». ② INSTRUMENTO/HERRAMIENTA («con»): 가위로 종이를 잘라요 «corto el papel con tijeras». ③ DIRECCIÓN («hacia»): 여기서 오른쪽으로 가세요 «a la derecha desde aquí». También MATERIAL («de»): 땅콩으로 잼을 만들었어요 «hice mermelada de cacahuete». Tras vocal o ㄹ va 로, tras otra consonante 으로. Transporte expresado con verbo: 걸어서, 뛰어서, 운전해서, 수영해서.",
+  "examples": [
+    { "kr": "서울에서 제주도까지 비행기로 가요.", "es": "Voy de Seúl a Jeju en avión." },
+    { "kr": "가위로 종이를 잘라요.", "es": "Corto el papel con tijeras." },
+    { "kr": "여기에서 오른쪽으로 가세요.", "es": "Gire a la derecha aquí." }
+  ],
+  "structure": [
+    { "kr": "비행기로", "es": "medio/transporte", "glue": "vocal/ㄹ + 로", "result": "비행기로 왔어요" },
+    { "kr": "왼쪽으로", "es": "consonante + 으로", "glue": "왼쪽 + 으로", "result": "왼쪽으로 가세요" },
+    { "kr": "걸어서 / 운전해서", "es": "transporte con verbo", "glue": "V + 아/어서", "result": "학교에서 집까지 걸어서 가요" }
+  ],
+  "dialogue": {
+    "lines": [
+      { "speaker": "A", "kr": "실례합니다. 은행이 어디에 있어요?", "es": "Perdone, ¿dónde está el banco?" },
+      { "speaker": "B", "kr": "저 약국 앞에서 오른쪽으로 가세요.", "es": "Desde esa farmacia, gire a la derecha." },
+      { "speaker": "A", "kr": "서울에서 부산에 어떻게 가요?", "es": "¿Cómo se va de Seúl a Busan?" },
+      { "speaker": "B", "kr": "기차로 가세요. 기차가 빨라요.", "es": "En tren; el tren es rápido." },
+      { "speaker": "A", "kr": "이 과자가 맛있어요. 뭐로 만들었어요?", "es": "Este dulce está bueno, ¿de qué está hecho?" },
+      { "speaker": "B", "kr": "이 과자는 쌀로 만들었어요.", "es": "Está hecho de arroz." },
+      { "speaker": "A", "kr": "한국 사람은 숟가락으로 밥을 먹어요.", "es": "Los coreanos comen arroz con cuchara." },
+      { "speaker": "B", "kr": "일본 사람은 젓가락으로 밥을 먹어요.", "es": "Los japoneses comen arroz con palillos." }
+    ]
+  },
+  "vocabulary": [
+    { "kr": "비행기", "es": "avión", "pos": "sustantivo", "fromExample": true },
+    { "kr": "가위", "es": "tijeras", "pos": "sustantivo", "fromExample": true },
+    { "kr": "은행", "es": "banco", "pos": "sustantivo", "fromExample": true },
+    { "kr": "약국", "es": "farmacia", "pos": "sustantivo", "fromExample": true },
+    { "kr": "숟가락", "es": "cuchara", "pos": "sustantivo", "fromExample": true },
+    { "kr": "젓가락", "es": "palillos", "pos": "sustantivo", "fromExample": true }
+  ],
+  "seeAlso": [
+    { "ref": "U3-06", "note": "에 가다 = ir a un destino; (으)로 가다 = ir HACIA una dirección: 오른쪽으로 가세요." },
+    { "ref": "U3-09", "note": "(으)로 para el medio dentro de un rango 에서~까지." }
+  ],
+  "difficulty": "basic",
+  "bookPage": 102,
+  "audioTrack": 58,
+  "items": [
+    { "id": "g028-ex1", "kind": "multiple-choice", "prompt": "«비행기로 가요» significa…", "answer": "voy en avión (medio de transporte)", "options": ["voy en avión (medio de transporte)", "voy hacia el avión", "salgo del avión", "compro un avión"] },
+    { "id": "g028-ex2", "kind": "hangul-writing", "prompt": "Escribe «corto el papel con tijeras».", "answer": "가위로 종이를 잘라요." },
+    { "id": "g028-ex3", "kind": "multiple-choice", "prompt": "Tras una palabra que termina en consonante (왼쪽), ¿qué forma va?", "answer": "왼쪽으로", "options": ["왼쪽으로", "왼쪽로", "왼쪽을로", "왼쪽에로"] },
+    { "id": "g028-ex4", "kind": "dialogue-completion", "prompt": "B indica el camino al banco: desde la farmacia, a la derecha.", "answer": "저 약국 앞에서 오른쪽으로 가세요." },
+    { "id": "g028-ex5", "kind": "multiple-choice", "prompt": "¿Qué diferencia hay entre 에릭 씨가 집으로 가요 y 에릭 씨가 집에 가요?", "answer": "으로 enfatiza la DIRECCIÓN; 에 el DESTINO.", "options": ["으로 enfatiza la DIRECCIÓN; 에 el DESTINO.", "으로 es más formal.", "에 indica dirección; 으로 destino.", "Son idénticas en todos los contextos."] }
+  ],
+  "differenceNote": "(으)로 가다 = foco en la dirección del movimiento (오른쪽으로 가세요 «a la derecha»). 에 가다 = foco en el destino (집에 가요 «a casa»); *오른쪽에 가세요 ✗.",
+  "usageNotes": [
+    "Tras ㄹ siempre 로: 지하철로, 트럭으로.",
+    "걸어서 «a pie», 운전해서 «en coche», 수영해서 «a nado»: transporte como verbo."
+  ]
+}
