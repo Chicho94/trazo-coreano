@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ArrowLeft, ArrowRight, Check, ChevronDown, Headphones, Search, RotateCcw } from 'lucide-react';
-import { vocabulary, vocabularyCategories, categoryLabel, studyUnits } from '@/content/vocabulary';
-import type { VocabularyWord } from '@/content/vocabulary';
+import { vocabulary, vocabularyCategories, categoryLabel, studyUnits, sejongVocabulary, sejongUnits } from '@/content/vocabulary';
+import type { VocabularyCollection, VocabularyWord } from '@/content/vocabulary';
 import { HangulKeyboard, composerText, emptyComposer } from '@/components/HangulKeyboard';
 import type { ComposerState } from '@/engine/hangul';
 import { checkAnswer } from '@/engine/hangul';
@@ -9,7 +9,39 @@ import { progressStore } from '@/engine/progress/store';
 import { useProgress } from '@/engine/progress/useProgress';
 
 type Feedback = 'idle' | 'correct' | 'wrong';
-const WORD_PROGRESS_ID = 'topik-vocabulary';
+const TOPIK_PROGRESS_ID = 'topik-vocabulary';
+const SEJONG_PROGRESS_ID = 'sejong-vocabulary';
+
+interface CollectionOption {
+  id: VocabularyCollection;
+  label: string;
+  family: 'topik' | 'sejong';
+  words: VocabularyWord[];
+  units: { id: string; label: string; words: number }[];
+}
+
+const collections: CollectionOption[] = [
+  ...([1, 2] as const).map((level) => ({
+    id: `topik-${level}` as VocabularyCollection,
+    label: `TOPIK ${level}`,
+    family: 'topik' as const,
+    words: vocabulary.filter((word) => word.level === level),
+    units: studyUnits.filter((item) => item.level === level)
+      .map((item) => ({ id: item.id, label: `TOPIK ${item.level} · unidad ${item.id.split('-')[2]}`, words: item.words })),
+  })),
+  ...([1, 2] as const).map((book) => ({
+    id: `sejong-${book}` as VocabularyCollection,
+    label: `King Sejong ${book}`,
+    family: 'sejong' as const,
+    words: sejongVocabulary[book],
+    units: sejongUnits.filter((item) => item.book === book)
+      .map((item) => ({ id: item.id, label: `${item.label} · ${item.title}`, words: item.words })),
+  })),
+];
+
+const sejongTotal = sejongVocabulary[1].length + sejongVocabulary[2].length;
+const unitLabel = (option: CollectionOption, unitId: string) =>
+  option.family === 'topik' ? unitId.replace('topik-', 'unidad ') : option.units.find((item) => item.id === unitId)?.label ?? '';
 
 function speak(text: string) {
   if (!('speechSynthesis' in window)) return;
@@ -24,7 +56,7 @@ function speak(text: string) {
 
 export function Palabras() {
   const progress = useProgress();
-  const [level, setLevel] = useState<1 | 2>(1);
+  const [collectionId, setCollectionId] = useState<VocabularyCollection>('topik-1');
   const [category, setCategory] = useState('all');
   const [unit, setUnit] = useState('all');
   const [query, setQuery] = useState('');
@@ -34,25 +66,30 @@ export function Palabras() {
   const [showAnswer, setShowAnswer] = useState(false);
   const [explorerOpen, setExplorerOpen] = useState(false);
 
-  const completed = progress.lessons[WORD_PROGRESS_ID]?.exercises ?? {};
-  const completeCount = vocabulary.filter((word) => (completed[word.korean]?.correct ?? 0) > 0).length;
+  const collection = collections.find((item) => item.id === collectionId) ?? collections[0];
+  const isSejong = collection.family === 'sejong';
+  const progressId = isSejong ? SEJONG_PROGRESS_ID : TOPIK_PROGRESS_ID;
+  const familyTotal = isSejong ? sejongTotal : vocabulary.length;
+  const completed = progress.lessons[progressId]?.exercises ?? {};
+  const completeCount = isSejong
+    ? [...sejongVocabulary[1], ...sejongVocabulary[2]].filter((word) => (completed[word.korean]?.correct ?? 0) > 0).length
+    : vocabulary.filter((word) => (completed[word.korean]?.correct ?? 0) > 0).length;
   const visibleWords = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase('es');
-    return vocabulary.filter((word) =>
-      word.level === level
-      && (category === 'all' || word.category === category)
+    return collection.words.filter((word) =>
+      (category === 'all' || word.category === category)
       && (unit === 'all' || word.unit === unit)
       && (!normalizedQuery || `${word.korean} ${word.spanish}`.toLocaleLowerCase('es').includes(normalizedQuery)),
     );
-  }, [level, category, unit, query]);
+  }, [collection, category, unit, query]);
 
   const current = visibleWords.find((word) => word.korean === currentId) ?? visibleWords[0];
   const composerValue = composerText(composer);
   const currentIndex = current ? visibleWords.indexOf(current) : -1;
   const categoryOptions = vocabularyCategories
-    .map(([id, label]) => ({ id, label, count: vocabulary.filter((word) => word.level === level && word.category === id).length }))
+    .map(([id, label]) => ({ id, label, count: collection.words.filter((word) => word.category === id).length }))
     .filter((item) => item.count > 0);
-  const unitOptions = studyUnits.filter((item) => item.level === level);
+  const unitOptions = collection.units;
 
   useEffect(() => {
     setComposer(emptyComposer);
@@ -68,12 +105,12 @@ export function Palabras() {
     if (closeExplorer) setExplorerOpen(false);
   };
 
-  const selectLevel = (next: 1 | 2) => {
-    setLevel(next);
+  const selectCollection = (next: VocabularyCollection) => {
+    setCollectionId(next);
     setCategory('all');
     setUnit('all');
     setQuery('');
-    const nextWord = vocabulary.find((word) => word.level === next);
+    const nextWord = collections.find((item) => item.id === next)?.words[0];
     if (nextWord) openWord(nextWord, false);
   };
 
@@ -82,7 +119,7 @@ export function Palabras() {
     const correct = checkAnswer(composerValue, current.writing);
     setFeedback(correct ? 'correct' : 'wrong');
     if (correct) setShowAnswer(true);
-    progressStore.recordResult(WORD_PROGRESS_ID, current.korean, correct);
+    progressStore.recordResult(progressId, current.korean, correct);
   };
 
   const move = (direction: -1 | 1) => {
@@ -107,26 +144,30 @@ export function Palabras() {
     <main className="mx-auto min-h-[calc(100dvh-57px)] w-full max-w-5xl px-5 py-7 sm:px-8 md:min-h-dvh md:px-10 md:py-10">
       <header className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <p className="eyebrow">Tu vocabulario TOPIK</p>
+            <p className="eyebrow">Tu vocabulario {isSejong ? 'King Sejong' : 'TOPIK'}</p>
             <h1 className="mt-2 text-3xl font-light leading-tight md:text-4xl">Aprende una palabra <span className="hand hl-mint">al escribirla</span>.</h1>
             <p className="mt-2 text-sm" style={{ color: 'var(--ink-2)' }}>Lee el significado, escucha el sonido y forma el Hangul.</p>
           </div>
           <div className="min-w-44 sm:text-right">
-            <p className="mono text-xs" style={{ color: 'var(--ink-2)' }}>{completeCount} de {vocabulary.length} practicadas</p>
+            <p className="mono text-xs" style={{ color: 'var(--ink-2)' }}>{completeCount} de {familyTotal} practicadas</p>
             <div className="mt-2 h-1 w-full sm:ml-auto sm:max-w-44" style={{ background: 'var(--line)' }}>
-              <div className="h-full transition-[width] duration-300" style={{ background: 'var(--sage-deep)', width: `${(completeCount / vocabulary.length) * 100}%` }} />
+              <div className="h-full transition-[width] duration-300" style={{ background: 'var(--sage-deep)', width: `${familyTotal ? (completeCount / familyTotal) * 100 : 0}%` }} />
             </div>
           </div>
       </header>
 
       <section className="mt-6 flex flex-wrap items-center justify-between gap-3" aria-label="Seleccionar nivel y explorar palabras">
-          <div className="inline-flex border" style={{ borderColor: 'var(--line-strong)' }} aria-label="Nivel TOPIK">
-            {([1, 2] as const).map((value) => (
-              <button key={value} type="button" onClick={() => selectLevel(value)} aria-pressed={level === value}
-                className="mono cursor-pointer px-4 py-2 text-xs transition-colors focus-visible:outline-2"
-                style={{ background: level === value ? 'var(--butter)' : 'var(--paper-warm)', borderRight: value === 1 ? '1px solid var(--line-strong)' : undefined }}>
-                TOPIK {value}<span className="ml-1 opacity-60">· {vocabulary.filter((word) => word.level === value).length}</span>
-              </button>
+          <div className="flex flex-wrap gap-2" role="group" aria-label="Agrupar palabras por nivel">
+            {(['topik', 'sejong'] as const).map((family) => (
+              <div key={family} className="inline-flex border" style={{ borderColor: 'var(--line-strong)' }} role="group" aria-label={family === 'topik' ? 'Nivel TOPIK' : 'Libro King Sejong'}>
+                {collections.filter((item) => item.family === family).map((item, index) => (
+                  <button key={item.id} type="button" onClick={() => selectCollection(item.id)} aria-pressed={collectionId === item.id}
+                    className="mono cursor-pointer px-4 py-2 text-xs transition-colors focus-visible:outline-2"
+                    style={{ background: collectionId === item.id ? 'var(--butter)' : 'var(--paper-warm)', borderRight: index === 0 ? '1px solid var(--line-strong)' : undefined }}>
+                    {item.label}<span className="ml-1 opacity-60">· {item.words.length}</span>
+                  </button>
+                ))}
+              </div>
             ))}
           </div>
           <button type="button" onClick={() => setExplorerOpen((open) => !open)} aria-expanded={explorerOpen} aria-controls="word-explorer"
@@ -153,7 +194,7 @@ export function Palabras() {
             <label className="sr-only" htmlFor="word-unit">Unidad</label>
             <select id="word-unit" className="mono min-w-0 border bg-transparent px-3 py-2 text-xs" style={{ borderColor: 'var(--line-strong)' }} value={unit} onChange={(event) => filterUnit(event.target.value)}>
               <option value="all">Todas las unidades</option>
-              {unitOptions.map((item) => <option key={item.id} value={item.id}>TOPIK {item.level} · unidad {item.id.split('-')[2]} · {item.words}</option>)}
+              {unitOptions.map((item) => <option key={item.id} value={item.id}>{item.label} · {item.words}</option>)}
             </select>
           </div>
           <div className="mt-3 flex items-baseline justify-between gap-3">
@@ -179,7 +220,7 @@ export function Palabras() {
       </section>
 
       {current ? <>
-        <p className="eyebrow mt-5">TOPIK {current.level} · {categoryLabel(current.category)} · {String(currentIndex + 1).padStart(2, '0')} / {visibleWords.length}</p>
+        <p className="eyebrow mt-5">{collection.label} · {categoryLabel(current.category)} · {String(currentIndex + 1).padStart(2, '0')} / {visibleWords.length}</p>
         <section className="paper-card mt-6 p-5 sm:p-7" aria-label="Práctica de vocabulario">
               <div className="flex flex-wrap items-start justify-between gap-3">
                 <div>
@@ -194,8 +235,8 @@ export function Palabras() {
                 <span className="kr text-4xl tracking-wide sm:text-5xl">{composerValue || <span className="text-2xl" style={{ color: 'var(--ink-3)' }}>tu respuesta</span>}</span>
               </div>
 
-              {feedback !== 'idle' && <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-sm" role="status" style={{ color: feedback === 'correct' ? 'var(--sage-deep)' : 'var(--crimson)' }}>
-                <span>{feedback === 'correct' ? '¡Correcto! La palabra ya quedó registrada.' : 'Todavía no coincide. Revisa el orden y vuelve a intentarlo.'}</span>
+              {(feedback !== 'idle' || showAnswer) && <div className="mt-3 flex flex-wrap items-center justify-between gap-2 text-sm" role="status" style={{ color: feedback === 'correct' ? 'var(--sage-deep)' : feedback === 'wrong' ? 'var(--crimson)' : 'var(--ink-2)' }}>
+                <span>{feedback === 'correct' ? '¡Correcto! La palabra ya quedó registrada.' : feedback === 'wrong' ? 'Todavía no coincide. Revisa el orden y vuelve a intentarlo.' : 'Respuesta:'}</span>
                 {showAnswer && <span className="kr text-lg" style={{ color: 'var(--ink)' }}>{current.writing}</span>}
               </div>}
 
@@ -211,7 +252,7 @@ export function Palabras() {
 
         <footer className="mt-4 flex items-center justify-between gap-3">
           <button type="button" className="btn-ghost disabled:cursor-not-allowed disabled:opacity-40" onClick={() => move(-1)} disabled={currentIndex <= 0}><ArrowLeft size={14} /> Anterior</button>
-          <span className="mono hidden text-center text-[10px] sm:block" style={{ color: 'var(--ink-3)' }}>{current.unit.replace('topik-', 'unidad ')}</span>
+          <span className="mono hidden text-center text-[10px] sm:block" style={{ color: 'var(--ink-3)' }}>{unitLabel(collection, current.unit)}</span>
           <button type="button" className="btn-ink" onClick={() => move(1)}>{currentIndex === visibleWords.length - 1 ? 'Volver al inicio' : 'Siguiente'} <ArrowRight size={14} /></button>
         </footer>
       </> : <section className="paper-card mt-16 p-8 text-center">
